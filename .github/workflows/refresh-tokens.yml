@@ -22,7 +22,7 @@ jobs:
             new=$(curl -fsS "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$THREADS_TOKEN" | python3 -c "import json,sys;print(json.load(sys.stdin)['access_token'])")
             echo "::add-mask::$new"; gh secret set THREADS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"; echo "Threads 權杖已續期"
           fi
-          if [ -n "$IG_TOKEN" ]; then
+          if [ -n "$IG_TOKEN" ] && [ "${IG_TOKEN#EAA}" = "$IG_TOKEN" ]; then  # 系統使用者權杖（EAA）不會過期，不用續期
             new=$(curl -fsS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | python3 -c "import json,sys;print(json.load(sys.stdin)['access_token'])")
             echo "::add-mask::$new"; gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"; echo "Instagram 權杖已續期"
           fi

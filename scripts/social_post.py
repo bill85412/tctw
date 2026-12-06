@@ -6,7 +6,7 @@
 每個平台各自需要的 GitHub Secrets（沒設定的平台會自動略過）：
   Facebook 粉專：FB_PAGE_ID、FB_PAGE_TOKEN
   Threads：      THREADS_USER_ID、THREADS_TOKEN
-  Instagram：    IG_USER_ID、IG_TOKEN（Instagram API with Instagram Login，不需連結粉專）
+  Instagram：    IG_USER_ID、IG_TOKEN（Unified login 的系統使用者權杖 EAA…，或 Instagram 登入權杖 IGAA…）
   X：            X_API_KEY、X_API_SECRET、X_ACCESS_TOKEN、X_ACCESS_SECRET
 
 文章 front matter 可用的社群欄位（排程撰稿時會自動寫好）：
@@ -148,6 +148,8 @@ def post_threads(p):
 
 def post_instagram(p):
     uid, token = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
+    # EAA 開頭＝Meta 商家（系統使用者）權杖，走 graph.facebook.com；IGAA 開頭＝Instagram 登入權杖
+    GRAPH_IG = GRAPH_FB if token.startswith("EAA") else globals()["GRAPH_IG"]
     if not p["instagram_image"]:
         raise RuntimeError("沒有可用的圖片，IG 必須附圖")
     c = http("POST", f"{GRAPH_IG}/{uid}/media",
