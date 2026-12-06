@@ -177,7 +177,11 @@ def draw_airliner(img, pen, accent, wide=False, bizjet=False, gear=False):
     if bizjet:
         wing = [(0.52, bot * 0.55), (0.66, bot * 0.55), (0.50, 0.17), (0.45, 0.17)]
     else:
-        wing = [(0.47, bot * 0.55), (0.63, bot * 0.55), (0.42, 0.19 if wide else 0.165), (0.37, 0.19 if wide else 0.165)]
+        span = 0.19 if wide else 0.165
+        if gear:  # 停在地面時從側面看，機翼往後掠、不往下伸
+            wing = [(0.47, bot * 0.55), (0.63, bot * 0.55), (0.30, bot + 0.035), (0.25, bot + 0.035)]
+        else:
+            wing = [(0.47, bot * 0.55), (0.63, bot * 0.55), (0.42, span), (0.37, span)]
     d.polygon(pen(wing), fill=(226, 232, 242, 255))
     d.line(pen([wing[0], wing[3]]), fill=LINE + (255,), width=max(1, int(pen.L * 0.002)))
     # 翼尖小翼
@@ -325,14 +329,14 @@ def draw_tower(img, accent, rnd):
     draw_airliner(img, pen, accent)
 
 
-SCENES = ["narrowbody", "widebody", "fighter", "helicopter", "bizjet", "tower"]
+SCENES = ["narrowbody", "widebody", "fighter", "helicopter", "bizjet", "tower", "parked"]
 
 
 def render_scene(scene, w, h, seed, accent, fx=0.64, scale=1.0):
     rnd = random.Random(seed)
     if scene == "fighter":
         pal = rnd.choice(["dawn", "day", "dusk"])
-    elif scene == "tower":
+    elif scene in ("tower", "parked"):
         pal = rnd.choice(["dusk", "night", "dawn"])
     else:
         pal = rnd.choice(["dawn", "day", "dusk", "night"])
@@ -344,6 +348,22 @@ def render_scene(scene, w, h, seed, accent, fx=0.64, scale=1.0):
     plane = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     if scene == "tower":
         draw_tower(plane, accent, rnd)
+    elif scene == "parked":
+        # 停在機坪上的客機（停飛、停機待命、機隊閒置）
+        L = w * 0.62 * scale
+        apron = ImageDraw.Draw(img)
+        y0 = h * 0.78
+        for i in range(4):  # 機坪標線
+            yy = y0 + (h - y0) * (0.25 + i * 0.22)
+            apron.line([(0, yy), (w, yy)], fill=(214, 180, 60, 70), width=max(2, int(h * 0.004)))
+        for lx in (0.12, 0.9):  # 機坪照明燈
+            x = w * lx
+            apron.line([(x, y0 - h * 0.25), (x, y0 + h * 0.05)], fill=(40, 46, 58, 255), width=max(3, int(w * 0.004)))
+            glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            r = h * 0.09
+            ImageDraw.Draw(glow).ellipse([x - r, y0 - h * 0.25 - r, x + r, y0 - h * 0.25 + r], fill=(255, 226, 170, 120))
+            img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(h * 0.03)))
+        draw_airliner(plane, Pen(w * fx, h * 0.9 - 0.135 * L, L, 0), accent, gear=True)
     elif scene == "fighter":
         draw_fighter(plane, Pen(w * (fx + 0.02), h * 0.42, w * 0.62 * scale, rnd.uniform(-14, -6)), accent)
     elif scene == "helicopter":
