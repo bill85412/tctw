@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 06:52:02 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-air-france-af500-nantes-diversion.jpg"
-image: "/assets/img/covers/20261207-air-france-af500-nantes-diversion.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg/1280px-Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg/1280px-Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "法國航空 AF500 班機 12 月 6 日從巴黎戴高樂機場飛往秘魯利馬，起飛約 50 分鐘後機上傳出燒焦味，機組員發出 7700 緊急代碼，轉降法國西部南特機場，異味來源仍待查明。"
 description: "法國航空 AF500 巴黎飛利馬班機，波音 777-200ER 起飛約 50 分鐘後機上出現燒焦味，發出 7700 緊急代碼並轉降南特機場，異味原因尚未公布。"
 photo_query: "F-GSPO|Air France 777-228ER|Air France 777-200ER|Air France Boeing 777"
@@ -23,6 +23,8 @@ social_x: "法航 AF500 巴黎飛利馬班機傳燒焦味，起飛約 50 分鐘�
 ---
 
 法國航空（Air France）一架從巴黎飛往秘魯利馬的波音 777-200ER 客機，12 月 6 日（星期日）起飛後約 50 分鐘，機上傳出燒焦味，機組員設定代表一般緊急狀況的 7700 詢答機代碼（squawk 7700），隨後轉降法國西部的南特大西洋機場（Nantes Atlantique, NTE），飛機安全落地。異味的來源目前仍待查明。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg/1280px-Air_France_B777-228%28ER%29%2C_F-GSPO%2C_named_Saint_Germain_En_Laye%2C_MSN_320_%2802_2001%29%2C_as_AF_87_San_Francisco_%28SFO%29_-_Paris_%28CDG%29%2C_Flight_Time_9_50_%2852214461648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="法國航空波音 777" loading="lazy"><figcaption>法國航空波音 777（資料照，2022 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Air_France_B777-228(ER),_F-GSPO,_named_Saint_Germain_En_Laye,_MSN_320_(02_2001),_as_AF_87_San_Francisco_(SFO)_-_Paris_(CDG),_Flight_Time_9_50_(52214461648).jpg">Charles from Port Chester, New York / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 起飛約 50 分鐘後發出緊急代碼
 
