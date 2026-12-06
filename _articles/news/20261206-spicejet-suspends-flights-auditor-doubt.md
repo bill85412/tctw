@@ -5,7 +5,7 @@ section: news
 category: industry
 date: 2026-12-06 17:50:00 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/figures/20261206-spicejet-suspends-flights-auditor-doubt-1.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SpiceJet_Boeing_737-8AS_VT-SLF.jpg/1280px-SpiceJet_Boeing_737-8AS_VT-SLF.jpg"
 image: "/assets/img/covers/20261206-spicejet-suspends-flights-auditor-doubt.jpg"
 excerpt: "印度廉價航空香料航空（SpiceJet）自 12 月 5 日起暫停所有定期航班六天，可用飛機僅剩約 6 架；簽證會計師同日對其年度財報出具無法表示意見，直指公司能否繼續經營存在重大疑慮。"
 description: "印度香料航空 SpiceJet 停飛定期航班至 12 月 10 日，審計師對財報出具無法表示意見，示警繼續經營疑慮，租賃商求償與印度民航局（DGCA）監管壓力同步升高。"
@@ -13,7 +13,7 @@ description: "印度香料航空 SpiceJet 停飛定期航班至 12 月 10 日，
 
 印度廉價航空香料航空（SpiceJet）宣布，自 12 月 5 日（週六）起暫停所有定期航班六天，預計 12 月 11 日恢復，期間僅維持包機飛行。就在停飛期間，公司簽證會計師對其 2026 財年（截至 2026 年 3 月）財報出具「無法表示意見」，並指出公司能否繼續經營存在重大疑慮。這家曾占印度國內市場近一成五的航空公司，正面臨成立以來最嚴峻的危機。
 
-<figure><img src="/assets/img/figures/20261206-spicejet-suspends-flights-auditor-doubt-1.jpg" alt="停在機坪上的客機插畫" loading="lazy"><figcaption>香料航空停飛期間，多數飛機停在地面（真航線示意插畫，非實際照片）</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SpiceJet_Boeing_737-8AS_VT-SLF.jpg/1280px-SpiceJet_Boeing_737-8AS_VT-SLF.jpg" alt="停在印度海德拉巴機場的香料航空波音 737-800 客機，紅白塗裝，機身寫有 SpiceJet 字樣" loading="lazy"><figcaption>香料航空波音 737-800（VT-SLF）停在海德拉巴機場（資料照，2025 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:SpiceJet_Boeing_737-8AS_VT-SLF.jpg">Oleg Yunakov / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW">CC BY-SA 4.0</a></figcaption></figure>
 
 
 ## 停飛六天，機隊只剩個位數可飛
