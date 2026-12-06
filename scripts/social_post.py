@@ -89,7 +89,8 @@ def build_posts(path):
     return {
         "url": url,
         "facebook": text,                          # FB 用連結卡片（封面圖），不需照片出處
-        "threads": text[:480],                     # Threads 上限 500 字，網址用連結卡片附上
+        # Threads：附圖貼文（連結卡片常抓不到預覽圖），網址放在文字最後；上限 500 字
+        "threads": (text[:500 - len(url) - len(credit_line) - 12] + credit_line + f"\n\n完整文章：{url}"),
         "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
         "instagram_image": img,
         "x": f"{x_text}\n{url}",
@@ -129,9 +130,18 @@ def post_facebook(p):
 
 def post_threads(p):
     uid, token = os.environ["THREADS_USER_ID"], os.environ["THREADS_TOKEN"]
-    c = http("POST", f"{GRAPH_TH}/{uid}/threads",
-             {"media_type": "TEXT", "text": p["threads"], "link_attachment": p["url"], "access_token": token})
-    time.sleep(10)
+    if p["instagram_image"]:
+        data = {"media_type": "IMAGE", "image_url": p["instagram_image"], "text": p["threads"], "access_token": token}
+    else:  # 沒有圖片時退回文字＋連結卡片
+        data = {"media_type": "TEXT", "text": p["threads"], "link_attachment": p["url"], "access_token": token}
+    c = http("POST", f"{GRAPH_TH}/{uid}/threads", data)
+    for _ in range(20):  # 等 Threads 處理完圖片
+        time.sleep(6)
+        s = http("GET", f"{GRAPH_TH}/{c['id']}?fields=status,error_message&access_token={urllib.parse.quote(token)}")
+        if s.get("status") == "FINISHED":
+            break
+        if s.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Threads 圖片處理失敗：{s}")
     r = http("POST", f"{GRAPH_TH}/{uid}/threads_publish", {"creation_id": c["id"], "access_token": token})
     return r.get("id")
 
