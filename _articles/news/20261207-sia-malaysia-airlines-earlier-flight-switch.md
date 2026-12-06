@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 03:51:47 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-sia-malaysia-airlines-earlier-flight-switch.jpg"
-image: "/assets/img/covers/20261207-sia-malaysia-airlines-earlier-flight-switch.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "新加坡總理黃循財宣布，新加坡航空與馬來西亞航空計畫在 2027 年初推出新票價安排，新加坡—吉隆坡航線符合資格的旅客可改搭兩家公司任一家的較早航班。"
 description: "新加坡航空與馬來西亞航空計畫 2027 年初推出跨公司改搭早班機的票價安排，適用新加坡—吉隆坡航線，是兩家航空公司聯營合作的最新進展。"
 photo_query: "Singapore Airlines Boeing 737|Malaysia Airlines Boeing 737|Singapore Airlines Airbus A350|Malaysia Airlines Airbus A330"
@@ -23,6 +23,8 @@ social_x: "新航、馬航明年初推出跨公司改搭早班機安排，新加
 ---
 
 新加坡航空（Singapore Airlines）與馬來西亞航空（Malaysia Airlines）計畫在 2027 年初推出一項新的票價安排：在新加坡—吉隆坡航線上，符合資格的旅客如果行程有變，可以改搭兩家公司任何一家的較早航班，而不再只限原本開票的航空公司。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_%40_WSSS_2026-03-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="新加坡航空波音 737" loading="lazy"><figcaption>新加坡航空波音 737（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Singapore_Airlines_Boeing_737_MAX_8_9V-MBA_@_WSSS_2026-03-11.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 新馬領袖會談後宣布
 
