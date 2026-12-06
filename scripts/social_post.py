@@ -94,6 +94,7 @@ def build_posts(path):
         "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
         "instagram_image": img,
         "x": f"{x_text}\n{url}",
+        "og_image": absolute(fm.get("image", "")),
     }
 
 
@@ -108,12 +109,13 @@ def http(method, url, data=None, headers=None):
         raise RuntimeError(f"{e.code} {e.read().decode()[:500]}") from None
 
 
-def wait_until_live(url, minutes=10):
-    """等 GitHub Pages 把文章部署上去，社群平台才抓得到預覽圖。"""
+def wait_until_live(url, minutes=12, expect=""):
+    """等 GitHub Pages 把文章（和新的預覽圖）部署上去，社群平台才抓得到正確的預覽圖。"""
     for _ in range(minutes * 4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=20) as r:
-                if r.status == 200:
+            with urllib.request.urlopen(url, timeout=20) as r:
+                html = r.read().decode("utf-8", "ignore")
+                if r.status == 200 and (not expect or expect in html or expect.replace("&", "&amp;") in html):
                     return True
         except Exception:
             pass
@@ -204,7 +206,7 @@ def main(argv):
             for k in ("facebook", "threads", "instagram", "instagram_image", "x"):
                 print(f"--- {k} ---\n{p[k]}")
             continue
-        if not wait_until_live(p["url"]):
+        if not wait_until_live(p["url"], expect=p["og_image"]):
             print("文章 10 分鐘內沒有上線，略過這篇")
             failed = True
             continue

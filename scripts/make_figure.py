@@ -17,6 +17,14 @@
      --title "數字看香料航空危機" \
      --data "6 架|可用飛機僅剩;68%|11 月航班取消比例;181 億盧比|2026 財年淨損" --source "資料來源：Reuters、Mint"
 
+4) 時間軸（事件經過、調查進度、計畫里程碑，3～7 個節點）
+   python3 scripts/make_figure.py timeline --slug <slug> --n 4 \
+     --title "MH370 搜索歷程" --data "2014/3/8|MH370 從吉隆坡起飛後失聯;2018/1|海洋無限首次搜索;2026/12/6|海洋無限恢復搜索" --source "資料來源：…"
+
+5) 比較表（機型規格、兩家公司比較、新舊規定，最多 4 欄 7 列；第一列是表頭）
+   python3 scripts/make_figure.py table --slug <slug> --n 5 \
+     --title "A350-900 與 A350-1000 比較" --data "項目|A350-900|A350-1000;全長|66.8 公尺|73.8 公尺;典型座位數|300–350|350–410" --source "資料來源：Airbus"
+
 輸出：assets/img/figures/<slug>-<n>.jpg，並印出網站路徑。
 放進文章（情境插畫圖說要寫「示意插畫」，避免讀者誤以為是照片）：
 <figure><img src="/assets/img/figures/<slug>-1.jpg" alt="..." loading="lazy"><figcaption>……（真航線示意插畫）</figcaption></figure>
@@ -145,10 +153,62 @@ def stats(args):
     save(img, args.slug, args.n)
 
 
+# ── 4) 時間軸（事件經過、調查進度、計畫里程碑）──────────────
+def timeline(args):
+    items = [p.split("|", 1) for p in args.data.split(";") if p.strip()]
+    img, d, bold, reg = frame(args.title, args.subtitle, args.source)
+    top, bottom = 180, H - 90
+    n = len(items)
+    step = (bottom - top) / max(n, 1)
+    f_date, f_text = font(bold, 26 if n <= 5 else 22), font(reg, 26 if n <= 5 else 22)
+    x_line = 300
+    d.line([(x_line, top + 10), (x_line, bottom - step / 2 + 10)], fill=GRID, width=4)
+    for i, (date, text) in enumerate(items):
+        y = top + step * i + 10
+        last = i == n - 1
+        r = 11
+        d.ellipse([x_line - r, y + 6 - r + 10, x_line + r, y + 6 + r + 10], fill=GOLD if last else CYAN)
+        d.text((x_line - 30, y + 16), date.strip(), font=f_date, fill=TEXT, anchor="rm")
+        lines = _wrap_at(d, _tokens(text.strip()), f_text, W - x_line - 100)[:2]
+        for j, ln in enumerate(lines):
+            d.text((x_line + 36, y + 2 + j * (f_text.size + 10)), ln, font=f_text, fill=TEXT if j == 0 else DIM)
+    save(img, args.slug, args.n)
+
+
+# ── 5) 比較表（機型規格、兩家公司、新舊規定）──────────────────
+def table(args):
+    rows = [[c.strip() for c in r.split("|")] for r in args.data.split(";") if r.strip()]
+    head, body = rows[0], rows[1:]
+    img, d, bold, reg = frame(args.title, args.subtitle, args.source)
+    left, right, top = 60, W - 60, 170
+    cols = len(head)
+    first_w = (right - left) * (0.34 if cols > 2 else 0.45)
+    other_w = (right - left - first_w) / max(cols - 1, 1)
+    row_h = min(64, (H - 110 - top) / (len(body) + 1))
+    fs = 26 if row_h >= 56 else 22
+    f_h, f_c = font(bold, fs), font(reg, fs)
+    xs = [left] + [left + first_w + other_w * k for k in range(cols - 1)]
+    d.rounded_rectangle([left, top, right, top + row_h], radius=10, fill=SURFACE)
+    for k, h in enumerate(head):
+        d.text((xs[k] + 18, top + row_h / 2), h, font=f_h, fill=CYAN if k else DIM, anchor="lm")
+    for i, r in enumerate(body):
+        y = top + row_h * (i + 1)
+        d.line([(left, y + row_h), (right, y + row_h)], fill=GRID, width=1)
+        for k, c in enumerate(r[:cols]):
+            fnt = f_c
+            txt = c
+            while d.textlength(txt, font=fnt) > (first_w if k == 0 else other_w) - 30 and len(txt) > 1:
+                txt = txt[:-1]
+            if txt != c:
+                txt = txt[:-1] + "…"
+            d.text((xs[k] + 18, y + row_h / 2), txt, font=fnt, fill=DIM if k == 0 else TEXT, anchor="lm")
+    save(img, args.slug, args.n)
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     sub = p.add_subparsers(dest="cmd", required=True)
-    for name in ("scene", "bars", "stats"):
+    for name in ("scene", "bars", "stats", "timeline", "table"):
         s = sub.add_parser(name)
         s.add_argument("--slug", required=True)
         s.add_argument("--n", type=int, default=1)
@@ -163,4 +223,4 @@ if __name__ == "__main__":
             s.add_argument("--unit", default="")
             s.add_argument("--decimals", type=int, default=1)
     a = p.parse_args()
-    {"scene": scene, "bars": bars, "stats": stats}[a.cmd](a)
+    {"scene": scene, "bars": bars, "stats": stats, "timeline": timeline, "table": table}[a.cmd](a)
