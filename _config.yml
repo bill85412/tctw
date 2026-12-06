@@ -11,6 +11,8 @@ url: "https://www.truecourse.tw"
 baseurl: ""
 locale: zh_TW
 timezone: Asia/Taipei
+# 文章日期比建置時間晚幾分鐘也照樣發布（避免自動發文出現 404）
+future: true
 logo: /assets/img/logo-dark.png
 
 # ── SEO：自動產生 meta/OG/JSON-LD 與 sitemap.xml ──
