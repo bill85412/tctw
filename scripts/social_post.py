@@ -208,7 +208,11 @@ def main(argv):
             print("文章 10 分鐘內沒有上線，略過這篇")
             failed = True
             continue
+        only = [x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
         for name, keys, fn in PLATFORMS:
+            if only and name.lower() not in only:
+                print(f"{name}：本次未選，略過")
+                continue
             if not all(os.environ.get(k) for k in keys):
                 print(f"{name}：未設定，略過")
                 continue

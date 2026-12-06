@@ -9,6 +9,9 @@ on:
       file:
         description: "手動重發某篇（例如 _articles/news/20261206-xxx.md）"
         required: true
+      only:
+        description: "只發到哪些平台（例如 X，或 Facebook,Threads；留空＝全部）"
+        required: false
 
 concurrency: social-post   # 一次只跑一個，避免重複發文
 
@@ -42,4 +45,5 @@ jobs:
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          ONLY: ${{ github.event.inputs.only }}
         run: python3 scripts/social_post.py ${{ steps.files.outputs.list }}
