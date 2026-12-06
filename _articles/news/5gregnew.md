@@ -1,5 +1,6 @@
 ---
 title: "FAA公布雷達高度計新規 將全面提升抗5G干擾能力"
+slug: 5gregnew
 section: news          # 大分類：news / knowledge / safety / fanzone
 category: reg           # 小分類代碼（見下表）
 date: 2026-08-09            # 日期，新的排前面

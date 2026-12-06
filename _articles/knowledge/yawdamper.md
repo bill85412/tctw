@@ -1,5 +1,6 @@
 ---
 title: "看不見的舵手：偏航阻尼器 Yaw Damper"
+slug: yawdamper
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: aerodynamics           # 小分類代碼（見下表）
 date: 2026-08-26 20:30:00 +0900           # 日期，新的排前面

@@ -1,5 +1,6 @@
 ---
 title: "什麼是地轉風（Geostrophic Wind）？氣壓梯度力與科氏力的完美平衡"
+slug: geowind
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: weather           # 小分類代碼（見下表）
 date: 2026-08-20            # 日期，新的排前面

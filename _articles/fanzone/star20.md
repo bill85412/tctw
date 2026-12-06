@@ -1,5 +1,6 @@
 ---
 title: "星悦航空歡慶開航20週年 推出限定星空飛行體驗"
+slug: star20
 section: fanzone          # 大分類：news / knowledge / safety / fanzone
 category: events           # 小分類代碼（見下表）
 date: 2026-08-09            # 日期，新的排前面

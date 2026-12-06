@@ -1,5 +1,6 @@
 ---
 title: "自訓學飛之後，回台考轉照考"
+slug: airbnak
 section: news          # 大分類：news / knowledge / safety / fanzone
 category: industry           # 小分類代碼（見下表）
 date: 2026-10-20 14:30:00 +0800           # 日期，新的排前面

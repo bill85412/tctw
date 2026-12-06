@@ -1,5 +1,6 @@
 ---
 title: "「瑞士乳酪模型(Swiss Cheese Model)」怎麼運作？"
+slug: swiss-cheese
 section: safety
 category: concept
 date: 2026-08-06

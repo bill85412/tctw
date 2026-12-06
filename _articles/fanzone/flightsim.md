@@ -1,5 +1,6 @@
 ---
 title: "模擬飛行入門：從哪一台開始？"
+slug: flightsim
 section: fanzone
 category: sim
 date: 2026-08-19

@@ -1,5 +1,6 @@
 ---
 title: "CRM機組資源管理是什麼?從一場可以避免的空難說起"
+slug: crm-intro
 section: safety
 category: human-factors
 date: 2026-08-19

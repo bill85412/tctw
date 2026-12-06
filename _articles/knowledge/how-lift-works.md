@@ -1,5 +1,6 @@
 ---
 title: "其實飛機的升力是這麼來的！"
+slug: how-lift-works
 section: knowledge
 category: aerodynamics
 date: 2026-08-07

@@ -1,5 +1,6 @@
 ---
 title: "飛機窗外的藍色火焰：什麼是聖艾爾摩之火？"
+slug: st-elmos-fire
 section: knowledge
 category: weather
 kicker: "航空氣象 · WEATHER"
