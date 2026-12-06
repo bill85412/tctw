@@ -1,0 +1,28 @@
+# Threads 和 Instagram 的權杖 60 天會過期，這裡每週自動續期並寫回 GitHub Secrets。
+# 需要一個 Secret：GH_SECRETS_TOKEN（GitHub fine-grained token，權限 Secrets: Read and write，只限 bill85412/tctw）
+name: 社群權杖自動續期
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # 每週一 11:17（台灣時間）
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 續期並更新 Secrets
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          set -e
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::未設定 GH_SECRETS_TOKEN，無法自動續期"; exit 0; fi
+          if [ -n "$THREADS_TOKEN" ]; then
+            new=$(curl -fsS "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$THREADS_TOKEN" | python3 -c "import json,sys;print(json.load(sys.stdin)['access_token'])")
+            echo "::add-mask::$new"; gh secret set THREADS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"; echo "Threads 權杖已續期"
+          fi
+          if [ -n "$IG_TOKEN" ]; then
+            new=$(curl -fsS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | python3 -c "import json,sys;print(json.load(sys.stdin)['access_token'])")
+            echo "::add-mask::$new"; gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$new"; echo "Instagram 權杖已續期"
+          fi
