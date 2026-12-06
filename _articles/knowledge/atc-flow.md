@@ -1,5 +1,6 @@
 ---
 title: "航管在幹嘛？"
+slug: atc-flow
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: atc           # 小分類代碼（見下表）
 date: 2026-08-19            # 日期，新的排前面

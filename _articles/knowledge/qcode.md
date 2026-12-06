@@ -1,5 +1,6 @@
 ---
 title: "什麼是 ICAO Q-Code？"
+slug: qcode
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: atc           # 小分類代碼（見下表）
 date: 2026-08-21            # 日期，新的排前面

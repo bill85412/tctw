@@ -1,5 +1,6 @@
 ---
 title: "一份事故調查報告怎麼讀?以NTSB報告WPR24FA004為例"
+slug: investigation
 section: safety          # 大分類：news / knowledge / safety / fanzone
 category: accident           # 小分類代碼（見下表）
 date: 2026-08-19            # 日期，新的排前面

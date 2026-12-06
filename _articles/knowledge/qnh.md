@@ -1,5 +1,6 @@
 ---
 title: "一次搞懂QNH、QFE、QNE到底是什麼？"
+slug: qnh
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: ifr           # 小分類代碼（見下表）
 date: 2026-08-17            # 日期，新的排前面

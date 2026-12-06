@@ -1,0 +1,170 @@
+# ─────────────────────────────────────────────
+# 真航線 後台設定（Sveltia CMS）
+# 後台網址：https://www.truecourse.tw/admin/
+# 分類選項是照 _data/tax.yml 產生的；新增小分類時，兩邊都要加。
+# ─────────────────────────────────────────────
+backend:
+  name: github
+  repo: bill85412/tctw
+  branch: main
+  commit_messages:
+    create: "新增文章：{{slug}}"
+    update: "更新文章：{{slug}}"
+    delete: "刪除文章：{{slug}}"
+    uploadMedia: "上傳圖片：{{path}}"
+    deleteMedia: "刪除圖片：{{path}}"
+
+site_url: https://www.truecourse.tw
+display_url: https://www.truecourse.tw
+logo_url: /assets/img/logo-dark.png
+
+# 圖片統一放在 assets/img/，檔名自動轉成英文安全字元
+media_folder: assets/img
+public_folder: /assets/img
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: news
+    label: "航空新聞"
+    label_singular: "航空新聞文章"
+    folder: _articles/news
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    preview_path: "/news/{{filename}}/"
+    fields:
+      - { name: title, label: "標題", widget: string, hint: "把讀者會搜尋的關鍵字放前面，30 字以內最好" }
+      - name: slug
+        label: "網址代稱（英文）"
+        widget: string
+        hint: "只能用英文小寫、數字、連字號，例如 a350-delivery。會變成網址 /news/a350-delivery/。發布後就不要改了"
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "只能用英文小寫、數字、連字號（-），不能有空格或中文"]
+      - { name: section, label: "大分類", widget: hidden, default: news }
+      - name: category
+        label: "小分類"
+        widget: select
+        options:
+          - { label: "產業動態", value: "industry" }
+          - { label: "軍事要聞", value: "military" }
+          - { label: "飛行安全", value: "safety" }
+          - { label: "法規更新", value: "reg" }
+      - { name: date, label: "發布日期", widget: datetime, hint: "預設是現在，新的文章排前面" }
+      - { name: author, label: "作者", widget: string, default: "Bill Lin", required: false, hint: "留空會顯示「真航線編輯部」" }
+      - { name: thumb, label: "封面圖", widget: image, required: false, hint: "首頁、清單縮圖，也是分享到 FB / LINE 時的預覽圖" }
+      - { name: excerpt, label: "摘要", widget: text, hint: "一到兩句話，顯示在首頁與清單" }
+      - { name: description, label: "搜尋引擎摘要（選填）", widget: text, required: false, hint: "50～80 字，放 2～3 個關鍵字。留空會自動用上面的摘要" }
+      - { name: featured, label: "設為首頁封面故事", widget: boolean, default: false, required: false, hint: "同時只留一篇打開，記得把舊的那篇關掉" }
+      - { name: body, label: "內文", widget: markdown, hint: "工具列可以插入圖片、連結、小標題。內文小標題請從「標題 2」開始用" }
+
+  - name: knowledge
+    label: "航空知識"
+    label_singular: "航空知識文章"
+    folder: _articles/knowledge
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    preview_path: "/knowledge/{{filename}}/"
+    fields:
+      - { name: title, label: "標題", widget: string, hint: "把讀者會搜尋的關鍵字放前面，30 字以內最好" }
+      - name: slug
+        label: "網址代稱（英文）"
+        widget: string
+        hint: "只能用英文小寫、數字、連字號，例如 a350-delivery。會變成網址 /knowledge/a350-delivery/。發布後就不要改了"
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "只能用英文小寫、數字、連字號（-），不能有空格或中文"]
+      - { name: section, label: "大分類", widget: hidden, default: knowledge }
+      - name: category
+        label: "小分類"
+        widget: select
+        options:
+          - { label: "飛行原理", value: "aerodynamics" }
+          - { label: "航空氣象", value: "weather" }
+          - { label: "儀表飛行", value: "ifr" }
+          - { label: "航管通訊", value: "atc" }
+          - { label: "機型解析", value: "aircraft" }
+      - { name: date, label: "發布日期", widget: datetime, hint: "預設是現在，新的文章排前面" }
+      - { name: author, label: "作者", widget: string, default: "Bill Lin", required: false, hint: "留空會顯示「真航線編輯部」" }
+      - { name: thumb, label: "封面圖", widget: image, required: false, hint: "首頁、清單縮圖，也是分享到 FB / LINE 時的預覽圖" }
+      - { name: excerpt, label: "摘要", widget: text, hint: "一到兩句話，顯示在首頁與清單" }
+      - { name: description, label: "搜尋引擎摘要（選填）", widget: text, required: false, hint: "50～80 字，放 2～3 個關鍵字。留空會自動用上面的摘要" }
+      - { name: featured, label: "設為首頁封面故事", widget: boolean, default: false, required: false, hint: "同時只留一篇打開，記得把舊的那篇關掉" }
+      - { name: body, label: "內文", widget: markdown, hint: "工具列可以插入圖片、連結、小標題。內文小標題請從「標題 2」開始用" }
+
+  - name: safety
+    label: "航空安全"
+    label_singular: "航空安全文章"
+    folder: _articles/safety
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    preview_path: "/safety/{{filename}}/"
+    fields:
+      - { name: title, label: "標題", widget: string, hint: "把讀者會搜尋的關鍵字放前面，30 字以內最好" }
+      - name: slug
+        label: "網址代稱（英文）"
+        widget: string
+        hint: "只能用英文小寫、數字、連字號，例如 a350-delivery。會變成網址 /safety/a350-delivery/。發布後就不要改了"
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "只能用英文小寫、數字、連字號（-），不能有空格或中文"]
+      - { name: section, label: "大分類", widget: hidden, default: safety }
+      - name: category
+        label: "小分類"
+        widget: select
+        options:
+          - { label: "安全觀念", value: "concept" }
+          - { label: "事故與調查", value: "accident" }
+          - { label: "人因工程", value: "human-factors" }
+      - { name: date, label: "發布日期", widget: datetime, hint: "預設是現在，新的文章排前面" }
+      - { name: author, label: "作者", widget: string, default: "Bill Lin", required: false, hint: "留空會顯示「真航線編輯部」" }
+      - { name: thumb, label: "封面圖", widget: image, required: false, hint: "首頁、清單縮圖，也是分享到 FB / LINE 時的預覽圖" }
+      - { name: excerpt, label: "摘要", widget: text, hint: "一到兩句話，顯示在首頁與清單" }
+      - { name: description, label: "搜尋引擎摘要（選填）", widget: text, required: false, hint: "50～80 字，放 2～3 個關鍵字。留空會自動用上面的摘要" }
+      - { name: featured, label: "設為首頁封面故事", widget: boolean, default: false, required: false, hint: "同時只留一篇打開，記得把舊的那篇關掉" }
+      - { name: body, label: "內文", widget: markdown, hint: "工具列可以插入圖片、連結、小標題。內文小標題請從「標題 2」開始用" }
+
+  - name: fanzone
+    label: "航迷園地"
+    label_singular: "航迷園地文章"
+    folder: _articles/fanzone
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    preview_path: "/fanzone/{{filename}}/"
+    fields:
+      - { name: title, label: "標題", widget: string, hint: "把讀者會搜尋的關鍵字放前面，30 字以內最好" }
+      - name: slug
+        label: "網址代稱（英文）"
+        widget: string
+        hint: "只能用英文小寫、數字、連字號，例如 a350-delivery。會變成網址 /fanzone/a350-delivery/。發布後就不要改了"
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "只能用英文小寫、數字、連字號（-），不能有空格或中文"]
+      - { name: section, label: "大分類", widget: hidden, default: fanzone }
+      - name: category
+        label: "小分類"
+        widget: select
+        options:
+          - { label: "航空攝影", value: "photography" }
+          - { label: "航空活動", value: "events" }
+          - { label: "模擬飛行", value: "sim" }
+      - { name: date, label: "發布日期", widget: datetime, hint: "預設是現在，新的文章排前面" }
+      - { name: author, label: "作者", widget: string, default: "Bill Lin", required: false, hint: "留空會顯示「真航線編輯部」" }
+      - { name: thumb, label: "封面圖", widget: image, required: false, hint: "首頁、清單縮圖，也是分享到 FB / LINE 時的預覽圖" }
+      - { name: excerpt, label: "摘要", widget: text, hint: "一到兩句話，顯示在首頁與清單" }
+      - { name: description, label: "搜尋引擎摘要（選填）", widget: text, required: false, hint: "50～80 字，放 2～3 個關鍵字。留空會自動用上面的摘要" }
+      - { name: featured, label: "設為首頁封面故事", widget: boolean, default: false, required: false, hint: "同時只留一篇打開，記得把舊的那篇關掉" }
+      - { name: body, label: "內文", widget: markdown, hint: "工具列可以插入圖片、連結、小標題。內文小標題請從「標題 2」開始用" }

@@ -1,5 +1,6 @@
 ---
 title: "一次搞懂四種航空發動機：Turbojet、Turbofan、Turboprop、Turboshaft"
+slug: turbofan
 section: knowledge          # 大分類：news / knowledge / safety / fanzone
 category: aircraft           # 小分類代碼（見下表）
 date: 2026-08-18            # 日期，新的排前面

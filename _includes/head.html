@@ -1,6 +1,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
+{%- comment -%} 沒填 image 時，分享預覽圖自動用封面圖 thumb {%- endcomment -%}
+{%- if page.image == nil or page.image == "" -%}{%- if page.thumb and page.thumb != "" %}
+<meta property="og:image" content="{{ page.thumb | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ page.thumb | absolute_url }}">
+{%- endif -%}{%- endif %}
 {% include schema.html %}
 <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">

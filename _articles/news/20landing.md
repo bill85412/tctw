@@ -1,5 +1,6 @@
 ---
 title: "「20萬次降落」里程碑！喬治華盛頓號航母完成第20萬架次降落"
+slug: 20landing
 section: news          # 大分類：news / knowledge / safety / fanzone
 category: military           # 小分類代碼（見下表）
 date: 2026-08-21            # 日期，新的排前面
