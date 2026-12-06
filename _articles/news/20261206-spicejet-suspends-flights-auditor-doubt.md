@@ -6,7 +6,7 @@ category: industry
 date: 2026-12-06 17:50:00 +0800
 author: "真航線編輯部"
 thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SpiceJet_Boeing_737-8AS_VT-SLF.jpg/1280px-SpiceJet_Boeing_737-8AS_VT-SLF.jpg"
-image: "/assets/img/covers/20261206-spicejet-suspends-flights-auditor-doubt.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SpiceJet_Boeing_737-8AS_VT-SLF.jpg/1280px-SpiceJet_Boeing_737-8AS_VT-SLF.jpg"
 excerpt: "印度廉價航空香料航空（SpiceJet）自 12 月 5 日起暫停所有定期航班六天，可用飛機僅剩約 6 架；簽證會計師同日對其年度財報出具無法表示意見，直指公司能否繼續經營存在重大疑慮。"
 description: "印度香料航空 SpiceJet 停飛定期航班至 12 月 10 日，審計師對財報出具無法表示意見，示警繼續經營疑慮，租賃商求償與印度民航局（DGCA）監管壓力同步升高。"
 ---

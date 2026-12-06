@@ -6,7 +6,7 @@ category: safety
 date: 2026-12-06 19:21:33 +0800
 author: "真航線編輯部"
 thumb: "https://upload.wikimedia.org/wikipedia/commons/9/94/Malaysia_Airlines_Boeing_777%2C_9M-MRO%40ZRH%2C22.12.2006-442cv_-_Flickr_-_Aero_Icarus.jpg"
-image: "/assets/img/covers/20261206-mh370-search-resumes-ocean-infinity.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Malaysia_Airlines_Boeing_777%2C_9M-MRO%40ZRH%2C22.12.2006-442cv_-_Flickr_-_Aero_Icarus.jpg"
 excerpt: "馬來西亞航空 MH370 班機失蹤 12 年後，英國海洋探勘公司海洋無限（Ocean Infinity）依延長後的合約，預定 12 月 6 日在南印度洋恢復海床搜索，這是該公司近兩年來第三度出海搜尋這架波音 777。"
 description: "馬航 MH370 失蹤 12 年，海洋無限公司 12 月 6 日恢復南印度洋海床搜索，合約延長至 2027 年 6 月，採「找不到不收費」模式，家屬盼終於得到答案。"
 social: |
