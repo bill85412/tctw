@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 02:52:36 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-archer-layoffs-after-boeing-units-deal.jpg"
-image: "/assets/img/covers/20261207-archer-layoffs-after-boeing-units-deal.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wisk_Generation_5_Cora_%2810-20-2022%29.jpg/1280px-Wisk_Generation_5_Cora_%2810-20-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wisk_Generation_5_Cora_%2810-20-2022%29.jpg/1280px-Wisk_Generation_5_Cora_%2810-20-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "美國電動垂直起降飛行器業者 Archer Aviation 12 月 1 日完成收購波音旗下 Wisk、SkyGrid 與 Insitu，兩天後就通知員工將裁減合併後約 20% 人力，預計每年省下 1.5 億至 1.9 億美元。"
 description: "Archer Aviation 完成併購波音子公司 Wisk、Insitu、SkyGrid 後宣布裁員約兩成，波音成為 Archer 最大股東；本文整理裁員規模、交易條件與 eVTOL 發展進度。"
 photo_query: "Archer Midnight|Wisk Cora|Insitu ScanEagle|ScanEagle"
@@ -23,6 +23,8 @@ social_x: "Archer 完成併購波音旗下 Wisk、SkyGrid、Insitu 後，宣布�
 ---
 
 美國電動垂直起降飛行器（eVTOL, electric Vertical Take-Off and Landing）業者 Archer Aviation 在 12 月 1 日（星期二）完成收購波音（Boeing）旗下三家子公司：自主飛行空中計程車開發商 Wisk Aero、空域管理軟體公司 SkyGrid，以及無人機製造商 Insitu。交易完成才兩天，Archer 就在 12 月 3 日（星期四）通知員工，將裁減合併後公司約 20% 的人力。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wisk_Generation_5_Cora_%2810-20-2022%29.jpg/1280px-Wisk_Generation_5_Cora_%2810-20-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Archer Midnight 電動垂直起降飛行器" loading="lazy"><figcaption>Archer Midnight 電動垂直起降飛行器（資料照，2022 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Wisk_Generation_5_Cora_(10-20-2022).jpg">ZLEA / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 裁員兩成 每年省 1.5 億美元以上
 
