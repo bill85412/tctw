@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-07 07:44:20 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-sudan-army-cargo-plane-nyala.jpg"
-image: "/assets/img/covers/20261207-sudan-army-cargo-plane-nyala.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sudan_Nyala_Airport_Ilyushin-76.jpg/1280px-Sudan_Nyala_Airport_Ilyushin-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sudan_Nyala_Airport_Ilyushin-76.jpg/1280px-Sudan_Nyala_Airport_Ilyushin-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "蘇丹軍方 12 月 6 日宣布，在南達佛州尼亞拉機場摧毀一架貨機，並指這架飛機為準軍事組織快速支援部隊運送軍用物資；這項說法目前未獲獨立證實。"
 description: "蘇丹內戰持續，蘇丹軍方宣稱 12 月 6 日清晨在快速支援部隊控制的尼亞拉機場炸毀一架貨機，開源追蹤者指為 Il-76 運輸機，軍方未公布更多細節。"
 photo_query: "Nyala Airport|Ilyushin Il-76TD|Ilyushin Il-76"
@@ -23,6 +23,8 @@ social_x: "蘇丹軍方稱 12 月 6 日清晨在尼亞拉機場炸毀一架為�
 ---
 
 蘇丹軍方 12 月 6 日（星期日）宣布，部隊當天清晨在南達佛州（South Darfur）首府尼亞拉（Nyala）的機場摧毀一架貨機，並指這架飛機正在為與軍方交戰的準軍事組織快速支援部隊（RSF, Rapid Support Forces）運送軍用物資。軍方沒有公布機型、機籍或人員傷亡等細節，相關說法目前也未獲獨立證實。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sudan_Nyala_Airport_Ilyushin-76.jpg/1280px-Sudan_Nyala_Airport_Ilyushin-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="伊留申 Il-76 運輸機" loading="lazy"><figcaption>伊留申 Il-76 運輸機（資料照，2000 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Sudan_Nyala_Airport_Ilyushin-76.jpg">USAID / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 軍方：清晨摧毀一架貨機
 
