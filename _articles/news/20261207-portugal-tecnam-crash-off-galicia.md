@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 04:45:41 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-portugal-tecnam-crash-off-galicia.jpg"
-image: "/assets/img/covers/20261207-portugal-tecnam-crash-off-galicia.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg/1280px-Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg/1280px-Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "一架從葡萄牙馬亞起飛的 Tecnam P2006T 輕型機，12 月 6 日在西班牙加利西亞的 Oia 外海墜海，機上三名葡萄牙籍人員失蹤，西班牙出動海空搜救。"
 description: "葡萄牙飛行學校 Nortávia 營運的 Tecnam P2006T 輕型機在西班牙加利西亞 Oia 外海墜海，機上三人失蹤，西班牙海上救難單位持續搜索，事故原因仍在調查中。"
 photo_query: "Tecnam P2006T|Tecnam P2006"
@@ -23,6 +23,8 @@ social_x: "葡萄牙輕型機墜入西班牙加利西亞外海，機上三名葡
 ---
 
 一架從葡萄牙北部起飛的 Tecnam P2006T 輕型機，12 月 6 日（星期日）在西班牙西北部加利西亞（Galicia）的 Oia 外海墜海。葡萄牙外交部證實，機上三人都是葡萄牙籍，目前下落不明。西班牙動員海上救難、海岸巡防、警方與消防單位在海上和沿岸搜索，事故原因仍在調查中。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg/1280px-Tecnam_P2006T_%28N951GV%2C_cn_212-US%29_%2810-17-2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Tecnam P2006T 輕型機" loading="lazy"><figcaption>Tecnam P2006T 輕型機（資料照，2024 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Tecnam_P2006T_(N951GV,_cn_212-US)_(10-17-2024).jpg">ZLEA / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 回程途中失去聯繫
 
