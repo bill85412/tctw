@@ -3,10 +3,13 @@
 真航線 文章封面圖產生器
 用法：
   python3 scripts/make_cover.py --title "文章標題" --category industry --slug 20261206-xxx [--date 2026-12-06]
+  [--scene narrowbody|widebody|fighter|helicopter|bizjet|tower]（不填會依標題自動選）
 輸出：assets/img/covers/<slug>.jpg（1200x630，適合首頁縮圖與 FB/LINE 分享預覽）
 """
 import argparse, glob, hashlib, math, os, random, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from illustrations import render_scene, pick_scene, SCENES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H = 1200, 630
@@ -105,61 +108,28 @@ def wrap(draw, text, fnt, max_w, max_lines):
     return lines
 
 
-def airliner(cx, cy, s, ang):
-    """俯視客機剪影（多邊形點），s=機長的一半"""
-    pts = [(0, -1.0), (0.06, -0.92), (0.07, -0.25), (0.95, 0.12), (0.95, 0.2), (0.07, 0.08),
-           (0.055, 0.68), (0.34, 0.86), (0.34, 0.92), (0.03, 0.88), (0, 0.98)]
-    full = pts + [(-x, y) for x, y in reversed(pts[1:-1])]
-    a = math.radians(ang)
-    return [(cx + (x * math.cos(a) - y * math.sin(a)) * s, cy + (x * math.sin(a) + y * math.cos(a)) * s) for x, y in full]
-
-
-def make(title, category, slug, date=""):
+def make(title, category, slug, date="", scene=None):
     bold, reg = find_font(True), find_font(False)
     if not bold:
         sys.exit("找不到中文字型（Noto Sans CJK TC），無法產生封面")
     reg = reg or bold
     label, accent = CATS.get(category, ("航空新聞", (72, 201, 230)))
-    rnd = random.Random(int(hashlib.md5(slug.encode()).hexdigest(), 16))
 
-    img = Image.new("RGB", (W, H), BG)
-    d = ImageDraw.Draw(img)
-    # 漸層
-    for y in range(H):
-        t = y / H
-        d.line([(0, y), (W, y)], fill=tuple(int(BG[i] * (1 - t) + SURFACE[i] * t) for i in range(3)))
-    # 雷達同心圓 + 方位刻度（右側）
-    ox, oy = 930 + rnd.randint(-40, 40), 300 + rnd.randint(-40, 40)
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ld = ImageDraw.Draw(layer)
-    for r in range(70, 520, 70):
-        ld.ellipse([ox - r, oy - r, ox + r, oy + r], outline=accent + (38,), width=2)
-    for k in range(0, 360, 10):
-        a = math.radians(k)
-        r1, r2 = 420, 420 + (18 if k % 30 == 0 else 8)
-        ld.line([(ox + r1 * math.sin(a), oy - r1 * math.cos(a)), (ox + r2 * math.sin(a), oy - r2 * math.cos(a))],
-                fill=accent + (70,), width=2)
-    # 航跡虛線
-    ang = rnd.choice([30, 45, 60, -30, -45, 120, 135])
-    a = math.radians(ang)
-    for i in range(-14, 6):
-        x1, y1 = ox + i * 40 * math.sin(a), oy - i * 40 * math.cos(a)
-        x2, y2 = ox + (i * 40 + 22) * math.sin(a), oy - (i * 40 + 22) * math.cos(a)
-        ld.line([(x1, y1), (x2, y2)], fill=GOLD + (120,), width=3)
-    # 飛機
-    plane = airliner(ox + 120 * math.sin(a), oy - 120 * math.cos(a), 120, ang)
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).polygon(plane, fill=accent + (160,))
-    glow = glow.filter(ImageFilter.GaussianBlur(14))
-    layer = Image.alpha_composite(layer, glow)
-    ImageDraw.Draw(layer).polygon(plane, fill=TEXT + (255,))
-    # 左側遮罩讓文字清楚
+    # 原創插畫背景（2 倍解析度繪製再縮小，邊緣較平滑）
+    sc = scene or pick_scene(title, category)
+    seed = int(hashlib.md5(slug.encode()).hexdigest(), 16) % (2 ** 31)
+    art = render_scene(sc, W * 2, H * 2, seed, accent, fx=0.77, scale=0.56)
+    img = art.resize((W, H), Image.LANCZOS)
+    # 左側漸層遮罩讓文字清楚
     mask = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     md = ImageDraw.Draw(mask)
-    for x in range(0, 820):
-        alpha = int(235 * max(0, 1 - x / 820) ** 0.8)
+    for x in range(0, 900):
+        alpha = int(240 * max(0, 1 - x / 900) ** 0.7)
         md.line([(x, 0), (x, H)], fill=BG + (alpha,))
-    img = Image.alpha_composite(Image.alpha_composite(img.convert("RGBA"), layer), mask)
+    for y in range(H - 150, H):
+        alpha = int(200 * ((y - (H - 150)) / 150) ** 1.5)
+        md.line([(0, y), (W, y)], fill=BG + (alpha,))
+    img = Image.alpha_composite(img, mask)
     d = ImageDraw.Draw(img)
 
     # 分類標籤
@@ -205,6 +175,7 @@ if __name__ == "__main__":
     p.add_argument("--category", required=True)
     p.add_argument("--slug", required=True)
     p.add_argument("--date", default="")
+    p.add_argument("--scene", choices=SCENES, help="插畫場景；不填會依標題自動選")
     a = p.parse_args()
-    path = make(a.title, a.category, a.slug, a.date)
+    path = make(a.title, a.category, a.slug, a.date, a.scene)
     print("/" + os.path.relpath(path, ROOT))
