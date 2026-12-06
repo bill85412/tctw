@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""
+真航線 社群自動發文：把新文章貼到 Facebook 粉專、Threads、Instagram、X。
+
+由 GitHub Actions（.github/workflows/social.yml）在新文章推上 main 後自動執行。
+每個平台各自需要的 GitHub Secrets（沒設定的平台會自動略過）：
+  Facebook 粉專：FB_PAGE_ID、FB_PAGE_TOKEN
+  Threads：      THREADS_USER_ID、THREADS_TOKEN
+  Instagram：    IG_USER_ID、IG_TOKEN（Instagram API with Instagram Login，不需連結粉專）
+  X：            X_API_KEY、X_API_SECRET、X_ACCESS_TOKEN、X_ACCESS_SECRET
+
+文章 front matter 可用的社群欄位（排程撰稿時會自動寫好）：
+  social: |            # FB / Threads / IG 共用貼文（標題一行 + 兩小段摘要 + hashtag，不含網址）
+  social_x: "..."      # X 專用短文（不含網址，約 100 字以內）
+  social_image: URL    # IG 用的圖片（預設用內文第一張真實照片，沒有就用封面）
+  social_credit: "..." # 照片出處（CC 授權照片必須標註），會加在 IG / FB 貼文最後
+沒有 social 欄位時，會用 title + excerpt 自動組成。
+
+本機測試（不會真的發文）：python3 scripts/social_post.py --dry-run _articles/news/xxx.md
+"""
+import base64, hashlib, hmac, json, os, re, secrets, sys, time, urllib.parse, urllib.request
+
+SITE = "https://www.truecourse.tw"
+GRAPH_FB = "https://graph.facebook.com/v25.0"
+GRAPH_IG = "https://graph.instagram.com/v25.0"
+GRAPH_TH = "https://graph.threads.net/v1.0"
+
+
+# ── 讀文章 ───────────────────────────────────────
+def parse_front_matter(path):
+    text = open(path, encoding="utf-8").read()
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        raise SystemExit(f"{path} 沒有 front matter")
+    fm, body = m.group(1), text[m.end():]
+    data, key, block = {}, None, []
+    lines = fm.split("\n")
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        mm = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+        if mm:
+            key, val = mm.group(1), mm.group(2)
+            if val in ("|", "|-", ">", ">-"):
+                block = []
+                i += 1
+                while i < len(lines) and (lines[i].startswith("  ") or lines[i] == ""):
+                    block.append(lines[i][2:] if lines[i].startswith("  ") else "")
+                    i += 1
+                data[key] = "\n".join(block).strip()
+                continue
+            val = re.sub(r"\s+#.*$", "", val) if not val.startswith('"') else val
+            if len(val) >= 2 and val[0] == val[-1] and val[0] in "\"'":
+                val = val[1:-1].replace('\\"', '"')
+            data[key] = val.strip()
+        i += 1
+    return data, body
+
+
+def article_url(path, fm):
+    section = fm.get("section") or path.split("/")[-2]
+    slug = os.path.splitext(os.path.basename(path))[0]
+    return f"{SITE}/{section}/{slug}/"
+
+
+def absolute(u):
+    if not u:
+        return ""
+    return u if u.startswith("http") else SITE + (u if u.startswith("/") else "/" + u)
+
+
+def build_posts(path):
+    fm, body = parse_front_matter(path)
+    url = article_url(path, fm)
+    text = fm.get("social") or f"{fm.get('title', '')}\n\n{fm.get('excerpt', '')}"
+    credit = fm.get("social_credit", "")
+    # IG 圖片：social_image → 內文第一張外部照片 → 封面
+    img = fm.get("social_image")
+    if not img:
+        m = re.search(r'<img src="(https://[^"]+)"', body)
+        img = m.group(1) if m else ""
+        if img and not credit:
+            cap = re.search(r"<figcaption>.*?照片：(.*?)</figcaption>", body[body.find(img):], re.S)
+            if cap:
+                credit = "照片：" + re.sub(r"<[^>]+>", "", cap.group(1)).strip()
+    img = absolute(img or fm.get("image") or fm.get("thumb"))
+    credit_line = f"\n\n{credit}" if credit else ""
+    x_text = fm.get("social_x") or fm.get("title", "")
+    return {
+        "url": url,
+        "facebook": text,                          # FB 用連結卡片（封面圖），不需照片出處
+        "threads": text[:480],                     # Threads 上限 500 字，網址用連結卡片附上
+        "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
+        "instagram_image": img,
+        "x": f"{x_text}\n{url}",
+    }
+
+
+# ── HTTP ─────────────────────────────────────────
+def http(method, url, data=None, headers=None):
+    body = urllib.parse.urlencode(data).encode() if isinstance(data, dict) else data
+    req = urllib.request.Request(url, data=body, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code} {e.read().decode()[:500]}") from None
+
+
+def wait_until_live(url, minutes=10):
+    """等 GitHub Pages 把文章部署上去，社群平台才抓得到預覽圖。"""
+    for _ in range(minutes * 4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=20) as r:
+                if r.status == 200:
+                    return True
+        except Exception:
+            pass
+        time.sleep(15)
+    return False
+
+
+# ── 各平台 ───────────────────────────────────────
+def post_facebook(p):
+    page, token = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    r = http("POST", f"{GRAPH_FB}/{page}/feed", {"message": p["facebook"], "link": p["url"], "access_token": token})
+    return r.get("id")
+
+
+def post_threads(p):
+    uid, token = os.environ["THREADS_USER_ID"], os.environ["THREADS_TOKEN"]
+    c = http("POST", f"{GRAPH_TH}/{uid}/threads",
+             {"media_type": "TEXT", "text": p["threads"], "link_attachment": p["url"], "access_token": token})
+    time.sleep(10)
+    r = http("POST", f"{GRAPH_TH}/{uid}/threads_publish", {"creation_id": c["id"], "access_token": token})
+    return r.get("id")
+
+
+def post_instagram(p):
+    uid, token = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
+    if not p["instagram_image"]:
+        raise RuntimeError("沒有可用的圖片，IG 必須附圖")
+    c = http("POST", f"{GRAPH_IG}/{uid}/media",
+             {"image_url": p["instagram_image"], "caption": p["instagram"], "access_token": token})
+    for _ in range(20):
+        s = http("GET", f"{GRAPH_IG}/{c['id']}?fields=status_code&access_token={urllib.parse.quote(token)}")
+        if s.get("status_code") == "FINISHED":
+            break
+        if s.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"IG 圖片處理失敗：{s}")
+        time.sleep(6)
+    r = http("POST", f"{GRAPH_IG}/{uid}/media_publish", {"creation_id": c["id"], "access_token": token})
+    return r.get("id")
+
+
+def _oauth1_header(method, url, key, secret, token, token_secret):
+    q = lambda s: urllib.parse.quote(str(s), safe="~")
+    params = {"oauth_consumer_key": key, "oauth_nonce": secrets.token_hex(16),
+              "oauth_signature_method": "HMAC-SHA1", "oauth_timestamp": str(int(time.time())),
+              "oauth_token": token, "oauth_version": "1.0"}
+    base = "&".join([method, q(url), q("&".join(f"{q(k)}={q(v)}" for k, v in sorted(params.items())))])
+    sig = base64.b64encode(hmac.new(f"{q(secret)}&{q(token_secret)}".encode(), base.encode(), hashlib.sha1).digest()).decode()
+    params["oauth_signature"] = sig
+    return "OAuth " + ", ".join(f'{q(k)}="{q(v)}"' for k, v in sorted(params.items()))
+
+
+def post_x(p):
+    url = "https://api.x.com/2/tweets"
+    auth = _oauth1_header("POST", url, os.environ["X_API_KEY"], os.environ["X_API_SECRET"],
+                          os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_SECRET"])
+    r = http("POST", url, json.dumps({"text": p["x"]}).encode(),
+             {"Authorization": auth, "Content-Type": "application/json"})
+    return (r.get("data") or {}).get("id")
+
+
+PLATFORMS = [
+    ("Facebook", ["FB_PAGE_ID", "FB_PAGE_TOKEN"], post_facebook),
+    ("Threads", ["THREADS_USER_ID", "THREADS_TOKEN"], post_threads),
+    ("Instagram", ["IG_USER_ID", "IG_TOKEN"], post_instagram),
+    ("X", ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"], post_x),
+]
+
+
+def main(argv):
+    dry = "--dry-run" in argv
+    files = [a for a in argv if a.endswith(".md")]
+    failed = False
+    for path in files:
+        p = build_posts(path)
+        print(f"\n=== {path}\n網址：{p['url']}")
+        if dry:
+            for k in ("facebook", "threads", "instagram", "instagram_image", "x"):
+                print(f"--- {k} ---\n{p[k]}")
+            continue
+        if not wait_until_live(p["url"]):
+            print("文章 10 分鐘內沒有上線，略過這篇")
+            failed = True
+            continue
+        for name, keys, fn in PLATFORMS:
+            if not all(os.environ.get(k) for k in keys):
+                print(f"{name}：未設定，略過")
+                continue
+            try:
+                print(f"{name}：已發文 {fn(p)}")
+            except Exception as e:  # 一個平台失敗不影響其他平台
+                print(f"{name}：失敗 {e}")
+                failed = True
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

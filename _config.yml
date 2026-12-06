@@ -37,4 +37,5 @@ exclude:
   - vendor
   - README.md
   - 如何新增文章.md
+  - 社群自動發文設定.md
   - scripts
