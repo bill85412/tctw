@@ -35,3 +35,4 @@ exclude:
   - vendor
   - README.md
   - 如何新增文章.md
+  - scripts
