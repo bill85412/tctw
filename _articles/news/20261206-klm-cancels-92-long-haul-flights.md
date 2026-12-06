@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-06 23:24:06 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261206-klm-cancels-92-long-haul-flights.jpg"
-image: "/assets/img/covers/20261206-klm-cancels-92-long-haul-flights.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg/1280px-KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg/1280px-KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg"
 excerpt: "荷蘭皇家航空證實，因部分飛機受損、備用零件庫存不足，12 月下半月將取消 92 班長程航班，抵達與出發各 46 班。"
 description: "荷蘭皇家航空因可用飛機不足，12 月下半月取消 92 班長程航班，優先刪減每日多班的航線；荷航維修部門自 5 月起受荷蘭監理機關加強監督，官方與荷航都表示飛安未受影響。"
 social: |
@@ -22,9 +22,9 @@ social_x: "荷航機隊吃緊，12 月下半月取消 92 班長程航班，抵�
 
 荷蘭皇家航空（KLM Royal Dutch Airlines，簡稱荷航）12 月 4 日（週五）證實，12 月下半月將取消 92 班長程航班，其中抵達與出發各 46 班。荷航表示，部分飛機受損、備用零件庫存有限，幾項問題在耶誕旅遊旺季同時出現，可用飛機已不足以執行原訂班表。
 
-這項消息最早由荷蘭《電訊報》（De Telegraaf）披露，荷航女發言人隨後證實，荷蘭國家通訊社（ANP）也引述荷航說法報導。
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg/1280px-KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg" alt="荷蘭皇家航空藍色塗裝的波音 777-300ER 在史基浦機場跑道上" loading="lazy"><figcaption>荷蘭皇家航空波音 777-300ER（PH-BVK）在阿姆斯特丹史基浦機場（資料照，2021 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVK_at_Schiphol_27-08-2021.jpg">Robbie Klinkenberg / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW">CC BY-SA 4.0</a></figcaption></figure>
 
-<figure><img src="/assets/img/figures/20261206-klm-cancels-92-long-haul-flights-2.jpg" alt="資料圖表：荷航 12 月下半月取消 92 班長程航班，其中抵達航班 46 班、出發航班 46 班" loading="lazy"><figcaption>荷航 12 月下半月取消的長程航班數（真航線製圖）</figcaption></figure>
+這項消息最早由荷蘭《電訊報》（De Telegraaf）披露，荷航女發言人隨後證實，荷蘭國家通訊社（ANP）也引述荷航說法報導。
 
 ## 優先刪減每日多班的航線
 
