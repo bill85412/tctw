@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-07 01:49:37 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-ukraine-first-gripens-early-2027.jpg"
-image: "/assets/img/covers/20261207-ukraine-first-gripens-early-2027.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg/1280px-Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg/1280px-Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "烏克蘭總統澤倫斯基 12 月 6 日表示，首批瑞典 JAS 39 獅鷲戰機將在 2027 年初抵達並投入防空任務；他也宣稱烏軍今年已摧毀 29 架俄軍戰機。"
 description: "澤倫斯基在烏克蘭武裝部隊日宣布，瑞典援助的首批 JAS 39 獅鷲戰機將於 2027 年初加入防空，烏方並把流星空對空飛彈列為優先取得的武器。"
 photo_query: "Swedish Air Force Gripen|JAS 39C Gripen|Gripen"
@@ -23,6 +23,8 @@ social_x: "澤倫斯基：首批瑞典 JAS 39 獅鷲戰機 2027 年初抵達烏�
 ---
 
 烏克蘭總統澤倫斯基（Volodymyr Zelensky）12 月 6 日（星期日）在烏克蘭武裝部隊日（Armed Forces Day）的致詞中表示，首批瑞典製 JAS 39 獅鷲（Gripen）戰機將在 2027 年初運抵烏克蘭，並投入保衛烏克蘭領空的任務。他在同一場致詞中宣稱，烏軍今年已摧毀 29 架俄羅斯軍機。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg/1280px-Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="瑞典空軍 JAS 39C 獅鷲戰機" loading="lazy"><figcaption>瑞典空軍 JAS 39C 獅鷲戰機（資料照，2023 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Swedish_Air_Force_Saab_JAS_39C_Gripen_RIAT_2023_Silhouette.jpg">Julian Herzog (Website) / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 武裝部隊日宣布「新的翅膀」
 
