@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-06 22:19:16 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261206-egyptair-resumes-syria-flights.jpg"
-image: "/assets/img/covers/20261206-egyptair-resumes-syria-flights.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg/1280px-Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg/1280px-Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg"
 excerpt: "埃及航空 12 月 4 日恢復開羅—大馬士革每日航班，12 月 6 日再開航開羅—阿勒坡，結束約 14 年的敘利亞停航；兩條航線都以波音 737-800 執飛。"
 description: "埃及航空恢復敘利亞航線，開羅飛大馬士革每日一班、飛阿勒坡每週四班，結束約 14 年停航；國際民航組織撤銷敘利亞空域安全通告後，多家航空公司陸續重返。"
 social: |
@@ -21,6 +21,8 @@ social_x: "埃及航空睽違約 14 年重返敘利亞，12 月 6 日開羅—�
 ---
 
 埃及航空（EgyptAir）12 月 4 日（週五）恢復開羅—大馬士革直飛航班，兩天後的 12 月 6 日（週日）再開航開羅—阿勒坡（Aleppo），正式結束在敘利亞約 14 年的停航。兩條航線都以波音 737-800 執飛，大馬士革每日一班，阿勒坡依航空公司公布為每週 4 班。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg/1280px-Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg" alt="埃及航空白色塗裝、藍色尾翼的波音 737-800 在機坪滑行" loading="lazy"><figcaption>埃及航空波音 737-800（SU-GDX）在柏林舍訥費爾德機場滑行（資料照，2013 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Egypt_Air_Boeing_737-800%3B_SU-GDX%40SXF%3B12.04.2013_703ba_%288661976149%29.jpg">Aero Icarus / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh_TW">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 先飛大馬士革，再開阿勒坡
 
