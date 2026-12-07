@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 12:44:51 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-canada-pal-porter-pilots-strike-mandate.jpg"
-image: "/assets/img/covers/20261207-canada-pal-porter-pilots-strike-mandate.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg/1280px-C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg/1280px-C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "加拿大東部區域航空 PAL 航空的機師 12 月 6 日冷靜期屆滿後暫未發出 72 小時罷工通知，談判仍在進行；多倫多的波特航空約 900 名機師也以 93% 支持率取得罷工授權，最快 12 月 14 日起可合法罷工。"
 description: "加拿大 PAL 航空與波特航空機師相繼取得罷工授權，PAL 機師冷靜期已過但暫未發出罷工通知，波特航空機師最快 12 月 14 日可合法罷工，耶誕旅遊旺季航班受關注。"
 photo_query: "PAL Airlines Dash 8|PAL Airlines Q400"
@@ -23,6 +23,8 @@ social_x: "加拿大 PAL 航空機師暫未發罷工通知，波特航空約 900
 ---
 
 加拿大耶誕旅遊旺季前，兩家航空公司的機師勞資談判同時進入緊要關頭。加拿大東部區域航空公司 PAL 航空（PAL Airlines）機師，在 12 月 6 日聯邦規定的冷靜期屆滿後，暫未發出 72 小時罷工通知，原本最早可能在 12 月 7 日展開的罷工因此不會發生；另一方面，以多倫多為基地的波特航空（Porter Airlines）約 900 名機師也已取得罷工授權，最快 12 月 14 日起可合法罷工。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg/1280px-C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_%2854608526762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="PAL 航空德哈維蘭 Dash 8-400" loading="lazy"><figcaption>PAL 航空德哈維蘭 Dash 8-400（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:C-FPQI_Bombardier_DHC-8-402Q_Dash_8_PAL_Airlines_Halifax_YHZ_17.6.25_(54608526762).jpg">Colin Cooke Photo / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## PAL 機師：冷靜期已過，仍留在談判桌
 
