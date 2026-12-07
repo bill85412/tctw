@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 20:49:59 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-eva-air-foreign-pilots-seniority-dispute.jpg"
-image: "/assets/img/covers/20261207-eva-air-foreign-pilots-seniority-dispute.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg/1280px-EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg/1280px-EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg"
 excerpt: "桃園市機師職業工會 12 月 7 日赴勞動部陳情，指控長榮航空不採計部分外籍機師最初 3 年多的年資；勞動部查核 9 名機師紀錄後認為與工會主張大致相符，長榮則表示已與 7 成受影響機師達成協議。"
 description: "長榮航空外籍機師年資爭議延燒，桃園市機師職業工會赴勞動部陳情，勞動部將邀勞資協商並配合稽查，長榮航空回應已與七成受影響外籍機師達成協議。"
 photo_query: "EVA Air Boeing 777-300ER|EVA Air Boeing 777|EVA Air Boeing 787"
@@ -23,6 +23,8 @@ social_x: "長榮航空遭工會控不認外籍機師最初 3 年多年資，勞
 ---
 
 桃園市機師職業工會 12 月 7 日前往勞動部陳情，指控長榮航空不採計部分外籍機師到職初期的僱傭年資，影響退休金、特休與升遷等權益。勞動部查核相關紀錄後表示，與工會的主張大致相符，將邀集勞資雙方再次協商；長榮航空則回應，自今年 8 月起已主動與受影響機師溝通，目前已和其中 7 成達成協議。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg/1280px-EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg" alt="長榮航空波音 777-300ER" loading="lazy"><figcaption>長榮航空波音 777-300ER（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:EVA_Air_Boeing_777-300ER_B-16708_departing_Taoyuan_February_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 爭議核心：最初 3 年多算不算長榮員工
 
