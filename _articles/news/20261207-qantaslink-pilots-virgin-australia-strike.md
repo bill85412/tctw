@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 10:52:24 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-qantaslink-pilots-virgin-australia-strike.jpg"
-image: "/assets/img/covers/20261207-qantaslink-pilots-virgin-australia-strike.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg/1280px-QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg/1280px-QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "澳洲航空旗下 QantasLink 約 250 名 A220 機師因薪資談判僵持，表態將採取受保護的勞資行動；同一時間，維珍澳洲航空空服員撤回原定 12 月 7 日的停工。"
 description: "澳洲航空 QantasLink 約 250 名空中巴士 A220 機師與公司薪資談判僵持，工會表態將採取勞資行動，耶誕旅遊旺季恐受影響；維珍澳洲航空空服員則撤回原定 12 月 7 日的停工。"
 photo_query: "QantasLink Airbus A220|QantasLink A220|Qantas Airbus A220"
@@ -23,6 +23,8 @@ social_x: "QantasLink 約 250 名 A220 機師揚言採取勞資行動，耶誕�
 ---
 
 澳洲耶誕旅遊旺季前，兩家主要航空集團的勞資爭議出現不同走向。澳洲廣播公司（ABC, Australian Broadcasting Corporation）12 月 7 日報導，澳洲航空（Qantas，澳航）旗下區域品牌 QantasLink 約 250 名機師因薪資談判陷入僵局，已表態將採取受保護的勞資行動（protected industrial action）；而維珍澳洲航空（Virgin Australia）的空服員工會則撤回原定同一天的停工。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg/1280px-QantasLink_Airbus_A220_VH-X4C_Canberra_2026_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="QantasLink 空中巴士 A220-300" loading="lazy"><figcaption>QantasLink 空中巴士 A220-300（資料照，2026 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:QantasLink_Airbus_A220_VH-X4C_Canberra_2026_(01).jpg">Bahnfrend / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## QantasLink A220 機師：行動時間未定
 
