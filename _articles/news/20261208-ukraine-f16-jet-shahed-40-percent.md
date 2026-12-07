@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-08 07:52:48 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-ukraine-f16-jet-shahed-40-percent.jpg"
-image: "/assets/img/covers/20261208-ukraine-f16-jet-shahed-40-percent.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/F-16AM_Ukrainian_Air_Force_during_take_off.jpg/1280px-F-16AM_Ukrainian_Air_Force_during_take_off.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/F-16AM_Ukrainian_Air_Force_during_take_off.jpg/1280px-F-16AM_Ukrainian_Air_Force_during_take_off.jpg"
 excerpt: "烏克蘭武裝部隊總司令德拉帕蒂 12 月 6 日表示，俄軍發射的噴射動力見證者無人機約有四成是由烏軍 F-16 擊落，整體攔截率至少八成，但戰機與防空飛彈仍然短缺。"
 description: "烏克蘭總司令德拉帕蒂稱 F-16 戰機擊落約 40% 噴射動力見證者無人機，整體攔截率至少 80%，並坦言防空飛彈與戰機飛彈短缺，比利時 8 架 F-16 轉移案也在美國國會審查中。"
 photo_query: "F-16AM Ukrainian Air Force|F-16 UAF|Ukrainian F-16|Belgian Air Component F-16"
@@ -22,6 +22,8 @@ social: |
 social_x: "烏軍總司令：俄軍噴射動力見證者無人機約四成由 F-16 擊落，但飛彈仍短缺。#烏克蘭 #F16戰機"
 ---
 烏克蘭武裝部隊總司令德拉帕蒂（Mykhailo Drapatyi）12 月 6 日（星期日）表示，俄羅斯對烏克蘭發動空襲時使用的噴射動力「見證者」（Shahed）無人機，約有 40% 是由烏克蘭空軍的 F-16 戰機擊落。他同時坦言，烏軍的地對空飛彈與戰機使用的飛彈都仍然短缺。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/F-16AM_Ukrainian_Air_Force_during_take_off.jpg/1280px-F-16AM_Ukrainian_Air_Force_during_take_off.jpg" alt="烏克蘭空軍 F-16 戰機" loading="lazy"><figcaption>烏克蘭空軍 F-16 戰機（資料照，2025 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:F-16AM_Ukrainian_Air_Force_during_take_off.jpg">Ukrainian Air Force / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 武裝部隊日首度對媒體說明
 
