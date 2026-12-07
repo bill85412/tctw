@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 21:49:51 +0800
 author: "真航線編輯部"
-thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg"
-image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg"
 excerpt: "英國航空 12 月 6 日有兩架空巴 A320 從倫敦希斯洛機場起飛後先後宣告緊急狀況：飛索非亞的 BA892 巡航時客艙失壓，緊急下降後轉降慕尼黑；飛紐卡索的 BA1336 起飛不久發出 7700 代碼折返希斯洛。兩班都安全落地。"
 description: "英國航空兩架空巴 A320 於 12 月 6 日同日宣告緊急狀況，BA892 客艙失壓緊急下降轉降慕尼黑，BA1336 起飛後折返希斯洛機場，原因均未公布。"
 photo_query: "British Airways G-EUUU|British Airways G-EUYM|British Airways A320|British Airways Airbus A320"
@@ -24,7 +24,7 @@ social_x: "英航兩架 A320 同日宣告緊急狀況：BA892 客艙失壓轉降
 
 英國航空（British Airways）12 月 6 日（星期日）有兩架空巴 A320 從倫敦希斯洛機場（LHR）起飛後，在幾個小時內先後宣告緊急狀況。飛往保加利亞首都索非亞的 BA892 班機在巡航高度發生客艙失壓，機組員緊急下降後轉降德國慕尼黑；當天傍晚飛往英格蘭東北部紐卡索的 BA1336 班機，則在起飛後不久發出 7700 緊急代碼，折返希斯洛。兩班飛機都安全落地，目前沒有人員受傷的報導，英航也尚未公開說明原因。
 
-<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg" alt="英國航空空巴 A320" loading="lazy"><figcaption>英國航空空巴 A320（資料照，2023 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_(LHR_EGLL)_(52677680134).jpg">Mitchul Hope / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg/1280px-British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_%28LHR_EGLL%29_%2852677680134%29.jpg" alt="英國航空空巴 A320" loading="lazy"><figcaption>英國航空空巴 A320（資料照，2023 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:British_Airways_G-EUUU_Airbus_A320-232_London_Heathrow_Airport_(LHR_EGLL)_(52677680134).jpg">Mitchul Hope / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## BA892：巡航中客艙失壓 緊急下降轉降慕尼黑
 

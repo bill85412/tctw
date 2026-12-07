@@ -86,6 +86,9 @@ def build_posts(path):
     img = absolute(img or fm.get("image") or fm.get("thumb"))
     credit_line = f"\n\n{credit}" if credit else ""
     x_text = fm.get("social_x") or fm.get("title", "")
+    # Instagram／FB 抓不到 thumb.wikimedia.org 的圖，一律換成 upload.wikimedia.org（同一張圖）
+    if img:
+        img = img.split("?")[0].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
     return {
         "url": url,
         # FB：照片貼文（文字＋照片），文章連結放在第一則留言
