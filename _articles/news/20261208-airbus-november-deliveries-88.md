@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 03:51:14 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-airbus-november-deliveries-88.jpg"
-image: "/assets/img/covers/20261208-airbus-november-deliveries-88.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg"
 excerpt: "空中巴士 11 月交機 88 架，前 11 個月累計 709 架；若要達成全年 870 架目標，12 月必須交出 161 架，超過 2019 年 12 月創下的單月紀錄 138 架。"
 description: "空中巴士公布 11 月交機 88 架、累計 709 架，距全年 870 架交機目標還差 161 架；11 月新訂單 23 架，來自國泰與菲律賓航空。"
 photo_query: "Finkenwerder Cathay Pacific A321|Cathay Pacific A321|Finkenwerder Airbus A321"
@@ -22,6 +22,8 @@ social: |
 social_x: "空巴 11 月交機 88 架，累計 709 架，12 月需交 161 架才能達成全年 870 架目標。 #空中巴士"
 ---
 歐洲飛機製造商空中巴士（Airbus）12 月 7 日公布 11 月訂單與交機數據：當月交付 88 架民航機給 54 家客戶，今年前 11 個月累計交機 709 架。空巴今年的目標是交機約 870 架，換算下來 12 月必須交出 161 架，遠高於公司在 2019 年 12 月創下的單月紀錄 138 架。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_%28DSC00251%29.jpg" alt="國泰航空空巴 A321neo" loading="lazy"><figcaption>國泰航空空巴 A321neo（資料照，2023 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_Cathay_Pacific_Airbus_A321-251NX_B-HPJ_(DSC00251).jpg">MarcelX42 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 11 月交機創今年次高
 
