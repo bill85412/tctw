@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 23:49:57 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-airbus-toshiba-superconducting-motor-mou.jpg"
-image: "/assets/img/covers/20261207-airbus-toshiba-superconducting-motor-mou.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Toulouse_Si%C3%A8ge_Airbus.jpg/1280px-Toulouse_Si%C3%A8ge_Airbus.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Toulouse_Si%C3%A8ge_Airbus.jpg/1280px-Toulouse_Si%C3%A8ge_Airbus.jpg"
 excerpt: "東芝 12 月 7 日宣布與空中巴士簽署合作備忘錄，雙方 2 MW 級超導馬達的共同研究將進入共同設計與可行性研究階段，目標在 2030 年代初期讓這項技術成熟。"
 description: "空中巴士與東芝簽署超導技術合作備忘錄，2 MW 級超導馬達研究進入共同設計階段，瞄準未來氫動力飛機的電動推進系統，目標 2030 年代初期技術成熟。"
 photo_query: "Siège Airbus|Airbus headquarters"
@@ -22,6 +22,8 @@ social: |
 social_x: "空巴與東芝簽備忘錄，2 MW 級超導馬達合作進入共同設計階段，瞄準未來氫動力飛機。#空中巴士 #東芝"
 ---
 日本東芝（Toshiba）12 月 7 日宣布，已與歐洲飛機製造商空中巴士（Airbus）簽署合作備忘錄（MoU, Memorandum of Understanding），擴大雙方在超導（superconducting）技術上的合作，目標是替未來的氫動力飛機發展超導電動推進系統。根據東芝發布的新聞稿，簽約儀式於 12 月 3 日（星期四）在法國巴黎舉行，東芝核能事業部技師長奧田健與空巴研發與技術（R&T）負責人 Mark Bentall 出席。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Toulouse_Si%C3%A8ge_Airbus.jpg/1280px-Toulouse_Si%C3%A8ge_Airbus.jpg" alt="空中巴士位於法國土魯斯的總部" loading="lazy"><figcaption>空中巴士位於法國土魯斯的總部（資料照，2024 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Toulouse_Si%C3%A8ge_Airbus.jpg">Nemausensis Asinus / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 從共同研究走向共同設計
 
