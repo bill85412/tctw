@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 19:45:27 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-zagreb-airport-turkish-airlines-bomb-threat.jpg"
-image: "/assets/img/covers/20261207-zagreb-airport-turkish-airlines-bomb-threat.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/d/de/Turkish_Airlines%2C_TC-JYA%2C_Boeing_737-9F2_ER_%2822815374205%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Turkish_Airlines%2C_TC-JYA%2C_Boeing_737-9F2_ER_%2822815374205%29.jpg"
 excerpt: "一架由伊斯坦堡飛往札格瑞布的土耳其航空 TK1054 班機 12 月 7 日遭電話炸彈威脅，班機安全降落後停到隔離機位由警方處理，札格瑞布機場關閉所有航空交通，當地時間中午 12 點 30 分才恢復營運。"
 description: "土耳其航空伊斯坦堡飛札格瑞布 TK1054 班機 12 月 7 日遭電話炸彈威脅，克羅埃西亞札格瑞布機場關閉約三小時，瑞安航空班機轉降普拉、奧地利航空航班取消。"
 photo_query: "Turkish Airlines TC-JYA|Turkish Airlines 737-900|Turkish Airlines Boeing 737"
@@ -22,6 +22,8 @@ social: |
 social_x: "土航 TK1054 遭炸彈威脅，克羅埃西亞札格瑞布機場關閉約三小時後恢復營運。#土耳其航空 #札格瑞布"
 ---
 一架由伊斯坦堡飛往克羅埃西亞首都札格瑞布的土耳其航空（Turkish Airlines）班機，12 月 7 日星期一上午遭到電話炸彈威脅。班機安全降落後被引導到隔離機位，由警方接手處理，札格瑞布法蘭約・圖季曼機場（Franjo Tuđman Airport）隨即關閉所有航空交通，直到當地時間中午 12 點 30 分才恢復營運，前後約三小時。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Turkish_Airlines%2C_TC-JYA%2C_Boeing_737-9F2_ER_%2822815374205%29.jpg" alt="土耳其航空波音 737-900ER" loading="lazy"><figcaption>土耳其航空波音 737-900ER（資料照，2015 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Turkish_Airlines,_TC-JYA,_Boeing_737-9F2_ER_(22815374205).jpg">Anna Zvereva from Tallinn, Estonia / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 威脅電話與降落經過
 
