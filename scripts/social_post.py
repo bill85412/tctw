@@ -131,8 +131,13 @@ def post_facebook(p):
     if not p["instagram_image"]:  # 沒有圖片時退回連結貼文
         r = http("POST", f"{GRAPH_FB}/{page}/feed", {"message": p["facebook"], "link": p["url"], "access_token": token})
         return r.get("id")
-    r = http("POST", f"{GRAPH_FB}/{page}/photos",
-             {"url": p["instagram_image"], "message": p["facebook"], "published": "true", "access_token": token})
+    try:
+        r = http("POST", f"{GRAPH_FB}/{page}/photos",
+                 {"url": p["instagram_image"], "message": p["facebook"], "published": "true", "access_token": token})
+    except Exception as e:  # 圖片格式不被接受時，退回連結貼文，至少把文章發出去
+        print(f"  Facebook 照片貼文失敗，改發連結貼文：{e}")
+        r = http("POST", f"{GRAPH_FB}/{page}/feed", {"message": p["facebook"], "link": p["url"], "access_token": token})
+        return r.get("id")
     post_id = r.get("post_id") or f'{page}_{r.get("id")}'
     try:  # 文章連結放在第一則留言
         http("POST", f"{GRAPH_FB}/{post_id}/comments", {"message": p["url"], "access_token": token})

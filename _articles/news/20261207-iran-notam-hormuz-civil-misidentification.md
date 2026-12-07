@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 17:51:46 +0800
 author: "真航線編輯部"
-thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Strait_of_Hormuz_Transits.webp/1280px-Strait_of_Hormuz_Transits.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Strait_of_Hormuz_Transits.webp/1280px-Strait_of_Hormuz_Transits.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Iss064e046338.jpg/1280px-Iss064e046338.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Iss064e046338.jpg/1280px-Iss064e046338.jpg"
 excerpt: "伊朗 12 月 6 日發布飛航公告，警告荷莫茲海峽附近公海上空的民航機可能被誤認為軍機，效期到明年 1 月 10 日；伊朗半官方媒體強調這不是空域關閉。"
 description: "伊朗發布飛航公告（NOTAM），警告荷莫茲海峽附近民航機恐遭誤認為軍機，並列出電子干擾、軍機攔截等風險，效期至 2027 年 1 月 10 日；同日伊朗革命衛隊展示新型巡弋飛彈。"
 photo_query: "Strait of Hormuz|Persian Gulf Gulf of Oman|Strait of Hormuz MODIS"
@@ -24,7 +24,7 @@ social_x: "伊朗發布飛航公告，警告荷莫茲海峽附近民航機可能
 
 伊朗 12 月 6 日（星期日）透過一份飛航公告（NOTAM, Notice to Air Missions）發出警告，指在荷莫茲海峽（Strait of Hormuz）附近飛行的民航機，可能被誤認為軍用航空器。據福斯新聞（Fox News）報導，這份公告的效期到 2027 年 1 月 10 日，範圍涵蓋國際水域上空、從海平面到約 1 萬呎的高度。
 
-<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Strait_of_Hormuz_Transits.webp/1280px-Strait_of_Hormuz_Transits.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="荷莫茲海峽" loading="lazy"><figcaption>荷莫茲海峽（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_Transits.webp">Wikideas1 / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Iss064e046338.jpg/1280px-Iss064e046338.jpg" alt="從國際太空站俯瞰荷莫茲海峽，海峽分隔伊朗與阿拉伯聯合大公國" loading="lazy"><figcaption>國際太空站拍攝的荷莫茲海峽（資料照，2021 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Iss064e046338.jpg">NASA / Wikimedia Commons</a>，公有領域</figcaption></figure>
 
 ## 公告列出的風險
 
