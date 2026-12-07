@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 13:54:34 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-doj-boeing-757-moscow-vnukovo.jpg"
-image: "/assets/img/covers/20261207-doj-boeing-757-moscow-vnukovo.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/N874TW_FLL_02.12.22_%2852603070831%29.jpg/1280px-N874TW_FLL_02.12.22_%2852603070831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/N874TW_FLL_02.12.22_%2852603070831%29.jpg/1280px-N874TW_FLL_02.12.22_%2852603070831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "一架由美國司法部營運、註冊編號 N874TW 的波音 757-200，12 月 6 日晚間從拉脫維亞里加飛抵莫斯科伏努科沃機場，停留約一小時後飛回里加；美俄雙方都未事先宣布任何訪問，機上人員與任務目的不明。"
 description: "美國司法部波音 757（N874TW）12 月 6 日從里加飛抵莫斯科伏努科沃機場，停留約一小時即離開，美俄均未宣布訪問，政府專機赴俄相當罕見。"
 photo_query: "N874TW|Department of Justice Boeing 757|Vnukovo Airport"
@@ -23,6 +23,8 @@ social_x: "美國司法部波音 757（N874TW）12 月 6 日從里加飛抵莫�
 ---
 
 一架由美國司法部（U.S. Department of Justice）營運的波音 757-200，莫斯科時間 12 月 6 日（週日）晚間降落在莫斯科伏努科沃機場（Vnukovo, VKO），地面停留約一小時後便起飛離開。路透社根據航班追蹤資料率先披露這趟飛行，美國與俄羅斯官方事前都沒有宣布任何訪問行程，機上載了哪些人、此行目的為何，至今仍不清楚。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/N874TW_FLL_02.12.22_%2852603070831%29.jpg/1280px-N874TW_FLL_02.12.22_%2852603070831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="美國司法部波音 757-200（N874TW）" loading="lazy"><figcaption>美國司法部波音 757-200（N874TW）（資料照，2023 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N874TW_FLL_02.12.22_(52603070831).jpg">Michael Steffen from Schweiz / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 從里加起飛 停留約一小時折返
 
