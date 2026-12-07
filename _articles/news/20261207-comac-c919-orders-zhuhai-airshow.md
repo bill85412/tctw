@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 18:49:40 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-comac-c919-orders-zhuhai-airshow.jpg"
-image: "/assets/img/covers/20261207-comac-c919-orders-zhuhai-airshow.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg/1280px-Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg/1280px-Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg"
 excerpt: "珠海航展 12 月 7 日開幕，中國商飛首日簽下 210 架 C919 與 10 架 C909 確認訂單，另有 30 架 C909 意向，其中 100 架 C919 由浦銀金租訂購；香港的大灣區航空母公司東海集團也訂購 20 架 C919。"
 description: "中國商飛在 2026 珠海航展首日獲 210 架 C919 確認訂單，浦銀金租訂 100 架，國航、川航各訂 20 架 C919 高原型，東海集團訂 20 架供東海航空與香港大灣區航空使用。"
 photo_query: "Air China C919|China Eastern Airlines C919|Comac C919"
@@ -22,6 +22,8 @@ social: |
 social_x: "中國商飛珠海航展首日獲 210 架 C919 確認訂單，浦銀金租獨訂 100 架。#中國商飛 #C919"
 ---
 第 16 屆中國國際航空航天博覽會（Airshow China，通稱珠海航展）12 月 7 日在廣東珠海開幕，中國商用飛機公司（COMAC，中國商飛）在開幕首日宣布一批新訂單。據路透社與台灣民視新聞報導，中國商飛當天獲得 210 架 C919 窄體客機與 10 架 C909 區域客機的確認訂單，另有 30 架 C909 屬於意向性質。所有訂單都沒有公布金額與交機時程。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg/1280px-Air_China_C919_seat_demonstration_at_CATA_%2820260917135525%29.jpg" alt="中國商飛 C919 客機" loading="lazy"><figcaption>中國商飛 C919 客機（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Air_China_C919_seat_demonstration_at_CATA_(20260917135525).jpg">N509FZ / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 彭博社指出，這批訂單中包含中國商飛首次來自中國大陸以外航空公司的 C919 正式訂單：總部位於香港的大灣區航空（Greater Bay Airlines）將因此可望成為第一家以香港為基地營運 C919 的航空公司。
 
