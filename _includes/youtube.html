@@ -1,0 +1,9 @@
+{%- comment -%}
+嵌入 YouTube 影片。用法：
+{% include youtube.html id="影片ID" channel="頻道名稱" caption="影片說明" %}
+可加 start="秒數" 從指定時間開始播放。
+{%- endcomment -%}
+<figure class="video">
+  <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}{% if include.start %}?start={{ include.start }}{% endif %}" title="{{ include.caption | default: 'YouTube 影片' | strip_html | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <figcaption>{% if include.caption %}{{ include.caption }}｜{% endif %}影片：<a href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener">{{ include.channel | default: "YouTube" }}</a>{% if include.channel %} / YouTube{% endif %}</figcaption>
+</figure>
