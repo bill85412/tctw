@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 14:48:19 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-havana-leaflet-pilot-missing-everglades.jpg"
-image: "/assets/img/covers/20261207-havana-leaflet-pilot-missing-everglades.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif/lossy-page1-1280px-El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif/lossy-page1-1280px-El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "4 日駕駛水陸兩用超輕型機飛越古巴首都哈瓦那撒傳單的加拿大籍飛行員 Steven Mylrea，6 日再度起飛後在佛州大沼澤地國家公園墜機，目前下落不明。"
 description: "加拿大飛行員駕水陸兩用超輕型機飛越古巴哈瓦那空投傳單，兩天後在佛州大沼澤地國家公園墜機失蹤，古巴批評侵犯領空，美方調查中。"
 photo_query: "El Capitolio Havana|Capitolio Habana|Everglades National Park"
@@ -23,6 +23,8 @@ social_x: "飛越哈瓦那撒傳單的加拿大飛行員，兩天後在佛州大
 ---
 
 一名駕駛水陸兩用超輕型機、12 月 4 日（星期五）飛越古巴首都哈瓦那上空空投傳單的加拿大籍飛行員，6 日（星期日）再度起飛後，在美國佛羅里達州大沼澤地國家公園（Everglades National Park）墜機，截至當地 6 日深夜仍下落不明。美國門羅郡（Monroe County）警長 Rick Ramsay 引述美國聯邦航空總署（FAA, Federal Aviation Administration）說法向《邁阿密先驅報》表示，由於飛機飛行高度低於雷達涵蓋範圍，確切墜落地點並不清楚，搜索工作因此相當困難。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif/lossy-page1-1280px-El_Capitolio%2C_Havana%2C_Cuba_LCCN2010638642.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="古巴哈瓦那國會大廈" loading="lazy"><figcaption>古巴哈瓦那國會大廈（資料照，2010 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:El_Capitolio,_Havana,_Cuba_LCCN2010638642.tif">Carol M. Highsmith / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 低空飛越哈瓦那 空投傳單與食物
 
