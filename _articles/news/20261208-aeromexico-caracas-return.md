@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 05:45:19 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-aeromexico-caracas-return.jpg"
-image: "/assets/img/covers/20261208-aeromexico-caracas-return.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg/1280px-N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg/1280px-N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg"
 excerpt: "墨西哥航空宣布 2027 年 4 月 2 日起恢復墨西哥城—卡拉卡斯直飛航線，每週四班、使用波音 737 MAX 8，這是該公司 2016 年 6 月因委內瑞拉經濟危機停飛以來首度重返。"
 description: "墨西哥航空 2027 年 4 月 2 日恢復墨西哥城飛委內瑞拉卡拉卡斯直飛，每週四班波音 737 MAX 8，結束 2016 年以來近 11 年停飛。"
 photo_query: "Aeromexico 737 MAX|Aeromexico Boeing 737|Aeromexico 737|Aeromexico"
@@ -23,6 +23,8 @@ social_x: "墨西哥航空 2027 年 4 月 2 日恢復墨西哥城—卡拉卡斯
 ---
 
 墨西哥航空（Aeroméxico）12 月 7 日發布聲明，宣布將從 2027 年 4 月 2 日起，恢復墨西哥城國際機場（AICM）直飛委內瑞拉首都卡拉卡斯（Caracas）的航線。這是墨西哥航空自 2016 年 6 月停飛以來，睽違近 11 年重返委內瑞拉市場。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg/1280px-N769AM_B737_MAX_9%2C_AeroMexico%2C_Cancun_03-08-26_%2855173532877%29.jpg" alt="墨西哥航空波音 737" loading="lazy"><figcaption>墨西哥航空波音 737（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N769AM_B737_MAX_9,_AeroMexico,_Cancun_03-08-26_(55173532877).jpg">DUNCAN KIRK from Coeur d'Alene, United States / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 每週四班 737 MAX 8
 
