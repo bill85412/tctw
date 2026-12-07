@@ -42,11 +42,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/find_photo.py ${{ steps.files.outputs.list }} | tee photo.log
-          if git status --porcelain -- _articles | grep -q .; then
+          # Instagram 只接受 4:5～1.91:1，比例不合時裁切一張 IG 專用圖
+          pip install -q pillow && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
+          if git status --porcelain -- _articles assets/img/social | grep -q .; then
             git config user.name "True Course Bot"
             git config user.email "noreply@anthropic.com"
-            git add _articles
-            git commit -m "自動補上文章照片（Wikimedia Commons）"
+            git add _articles assets/img/social
+            git commit -m "自動補上文章照片／Instagram 裁切圖"
             git pull --rebase --depth=10 origin main || true
             git push origin HEAD:main
             # GITHUB_TOKEN 推送不會自動觸發 Pages，手動要求重新建置

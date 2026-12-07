@@ -93,11 +93,12 @@ def build_posts(path):
         "url": url,
         # FB：照片貼文（文字＋照片），文章連結放在第一則留言
         "facebook": text + credit_line,
-        # Threads：附圖貼文（連結卡片常抓不到預覽圖），網址放在文字最後；上限 500 字
         # Threads：照片貼文（文字＋照片），文章連結放在第一則回覆；上限 500 字
         "threads": text[:500 - len(credit_line)] + credit_line,
         "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
         "instagram_image": img,
+        # IG 只接受 4:5～1.91:1，比例不合時由 scripts/ig_image.py 裁切另存，只給 IG 用
+        "ig_image": absolute(fm.get("ig_image")) or img,
         "x": f"{x_text}\n{url}",
         "og_image": absolute(fm.get("image", "")),
     }
@@ -179,10 +180,19 @@ def post_instagram(p):
     GRAPH_IG = GRAPH_FB if token.startswith("EAA") else globals()["GRAPH_IG"]
     if not p["instagram_image"]:
         raise RuntimeError("沒有可用的圖片，IG 必須附圖")
+    if p["ig_image"] != p["instagram_image"]:  # 裁切圖剛推上去，等網站部署好
+        for _ in range(40):
+            try:
+                with urllib.request.urlopen(p["ig_image"], timeout=20) as r:
+                    if r.status == 200:
+                        break
+            except Exception:
+                pass
+            time.sleep(15)
     for attempt in range(3):  # Instagram 偶爾抓圖失敗，等一下再試
         try:
             c = http("POST", f"{GRAPH_IG}/{uid}/media",
-                     {"image_url": p["instagram_image"], "caption": p["instagram"], "access_token": token})
+                     {"image_url": p["ig_image"], "caption": p["instagram"], "access_token": token})
             break
         except Exception as e:
             if attempt == 2:
