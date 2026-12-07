@@ -1,0 +1,27 @@
+{%- comment -%}
+嵌入社群貼文（X、Threads、Instagram、Facebook）。用法：
+{% include post.html url="貼文網址" author="帳號名稱" caption="說明（選填）" %}
+網址會自動判斷平台。外掛腳本載不出來時，會顯示一個連到原貼文的連結。
+{%- endcomment -%}
+{%- assign u = include.url | strip -%}
+{%- assign who = include.author | default: "原貼文" -%}
+<figure class="social-embed">
+{%- if u contains "x.com/" or u contains "twitter.com/" -%}
+{%- assign tw = u | replace: "https://x.com/", "https://twitter.com/" | replace: "https://www.x.com/", "https://twitter.com/" | replace: "https://mobile.twitter.com/", "https://twitter.com/" | split: "?" | first -%}
+<blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-lang="zh-tw"><a href="{{ tw }}">查看 {{ who }} 在 X 的貼文</a></blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+{%- elsif u contains "threads.net/" or u contains "threads.com/" -%}
+{%- assign th = u | replace: "threads.net/", "threads.com/" | split: "?" | first -%}
+<blockquote class="text-post-media" data-text-post-permalink="{{ th }}" data-text-post-version="0"><a href="{{ th }}">查看 {{ who }} 在 Threads 的貼文</a></blockquote>
+<script async src="https://www.threads.com/embed.js"></script>
+{%- elsif u contains "instagram.com/" -%}
+{%- assign ig = u | split: "?" | first -%}
+<blockquote class="instagram-media" data-instgrm-permalink="{{ ig }}" data-instgrm-version="14"><a href="{{ ig }}">查看 {{ who }} 在 Instagram 的貼文</a></blockquote>
+<script async src="https://www.instagram.com/embed.js"></script>
+{%- elsif u contains "facebook.com/" -%}
+<div class="fb-frame"><iframe src="https://www.facebook.com/plugins/post.php?href={{ u | url_encode }}&show_text=true&width=500" width="500" height="600" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" title="{{ who }} 的 Facebook 貼文"></iframe></div>
+{%- else -%}
+<a href="{{ u }}">查看 {{ who }} 的貼文</a>
+{%- endif -%}
+{%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif -%}
+</figure>
