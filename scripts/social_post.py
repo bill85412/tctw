@@ -179,8 +179,16 @@ def post_instagram(p):
     GRAPH_IG = GRAPH_FB if token.startswith("EAA") else globals()["GRAPH_IG"]
     if not p["instagram_image"]:
         raise RuntimeError("沒有可用的圖片，IG 必須附圖")
-    c = http("POST", f"{GRAPH_IG}/{uid}/media",
-             {"image_url": p["instagram_image"], "caption": p["instagram"], "access_token": token})
+    for attempt in range(3):  # Instagram 偶爾抓圖失敗，等一下再試
+        try:
+            c = http("POST", f"{GRAPH_IG}/{uid}/media",
+                     {"image_url": p["instagram_image"], "caption": p["instagram"], "access_token": token})
+            break
+        except Exception as e:
+            if attempt == 2:
+                raise
+            print(f"  Instagram 抓圖失敗，60 秒後重試：{e}")
+            time.sleep(60)
     for _ in range(20):
         s = http("GET", f"{GRAPH_IG}/{c['id']}?fields=status_code&access_token={urllib.parse.quote(token)}")
         if s.get("status_code") == "FINISHED":
