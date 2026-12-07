@@ -5,8 +5,8 @@ section: news
 category: reg
 date: 2026-12-08 00:49:22 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-rotor-act-ads-b-in-deal.jpg"
-image: "/assets/img/covers/20261208-rotor-act-ads-b-in-deal.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg/1280px-American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg/1280px-American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg"
 excerpt: "美國參眾兩院相關委員會就 ROTOR 法案達成最終協議，要求已裝 ADS-B Out 的航空器在 2031 年底前加裝 ADS-B In，並收緊軍機關閉訊號的例外。"
 description: "美國國會就 ROTOR 法案與 ALERT 法案達成協議，要求航空器 2031 年底前加裝 ADS-B In、收緊軍方 ADS-B Out 例外，回應 2025 年華府空中相撞事故的飛安建議。"
 photo_query: "American Eagle CRJ-700|American Eagle CRJ700|Reagan National Airport"
@@ -23,6 +23,8 @@ social_x: "美國國會就 ROTOR 飛安法案達成協議，已裝 ADS-B Out 的
 ---
 
 美國參議院商業、科學暨運輸委員會（Senate Commerce Committee）資深民主黨議員坎特威爾（Maria Cantwell）美國時間 12 月 7 日（星期一）宣布，參眾兩院共四個相關委員會已就《ROTOR 法案》（S. 2503）達成最終協議，條文將與眾議院通過的《ALERT 法案》（H.R. 7613）合併。法案核心是要求航空器在 2031 年底前加裝「廣播式自動回報監視－接收」（ADS-B In, Automatic Dependent Surveillance–Broadcast In）設備，並收緊軍機關閉位置訊號的例外。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg/1280px-American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg" alt="美國鷹航空（American Eagle）CRJ700 客機" loading="lazy"><figcaption>美國鷹航空（American Eagle）CRJ700 客機（資料照，2025 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Eagle_CRJ-700_N709PS_at_Charlotte,_2022.jpg">Colin Brown / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 這項立法是為了回應 2025 年 1 月 29 日美國航空 5342 號班機（AA5342）與美國陸軍 UH-60 黑鷹直升機在華府雷根國家機場（DCA）附近相撞的事故。路透社指出，該事故造成 67 人罹難，美國國家運輸安全委員會（NTSB）事後提出數十項改善建議，這份法案涵蓋其中多項。
 
