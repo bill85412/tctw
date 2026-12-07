@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 06:52:12 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-indigo-riyadh-dammam-suspension.jpg"
-image: "/assets/img/covers/20261208-indigo-riyadh-dammam-suspension.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Indigo_A320neo.jpg/1280px-Indigo_A320neo.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Indigo_A320neo.jpg/1280px-Indigo_A320neo.jpg"
 excerpt: "葉門胡塞組織 12 月 6 日以無人機擊中沙烏地阿拉伯首都利雅德地標法伊薩利亞塔，印度靛藍航空隔天宣布，往返利雅德與達曼的航班停飛延長到 12 月 31 日。"
 description: "胡塞組織無人機擊中利雅德法伊薩利亞塔，印度靛藍航空宣布利雅德、達曼航班停飛延長至 2026 年 12 月 31 日，國泰航空、荷蘭皇家航空也持續暫停沙烏地航線。"
 photo_query: "IndiGo A320neo|IndiGo A321neo|IndiGo Airbus|IndiGo"
@@ -23,6 +23,8 @@ social_x: "胡塞無人機擊中利雅德法伊薩利亞塔，印度靛藍航空
 ---
 
 印度靛藍航空（IndiGo）12 月 7 日在 X 發布旅遊公告，宣布往返沙烏地阿拉伯首都利雅德（Riyadh）與東部城市達曼（Dammam）的航班，將繼續停飛到 2026 年 12 月 31 日（含當天）。就在前一天（12 月 6 日，星期日），葉門胡塞組織（Houthis）的無人機擊中利雅德市中心的地標建築法伊薩利亞塔（Al Faisaliah Tower）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Indigo_A320neo.jpg/1280px-Indigo_A320neo.jpg" alt="印度靛藍航空空巴 A320neo" loading="lazy"><figcaption>印度靛藍航空空巴 A320neo（資料照，2023 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Indigo_A320neo.jpg">AryanBhutani / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 停飛期限從 12 月 7 日延到年底
 
