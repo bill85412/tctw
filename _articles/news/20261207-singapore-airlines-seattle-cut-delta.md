@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-07 09:52:03 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-singapore-airlines-seattle-cut-delta.jpg"
-image: "/assets/img/covers/20261207-singapore-airlines-seattle-cut-delta.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg/1280px-Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg/1280px-Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "新加坡航空新加坡—西雅圖航線將在 2027 年 10 月 31 日至 2028 年 2 月 5 日暫停週日航班，由每週五班減為四班；同一時期，達美航空預計開航每日一班的同航線直飛。"
 description: "新加坡航空削減新加坡—西雅圖 A350 航班，2027 年底起由每週五班減為四班，正好遇上達美航空預定 2027 年第四季開航的每日直飛，兩家航空公司將在這條航線正面競爭。"
 photo_query: "Singapore Airlines Airbus A350|Singapore Airlines A350|Delta Air Lines Airbus A350|Singapore Airlines"
@@ -23,6 +23,8 @@ social_x: "新航 2027 年底起削減西雅圖週日航班，由每週五班減
 ---
 
 新加坡航空（Singapore Airlines，新航）將在 2027 年底削減新加坡—西雅圖直飛航班。根據新加坡航空常客部落格 Mainly Miles 12 月 6 日的報導，新航在全球訂位系統（GDS, Global Distribution System）更新的時刻表顯示，SQ28（新加坡飛西雅圖）與 SQ27（西雅圖飛新加坡）將在 2027 年 10 月 31 日至 2028 年 2 月 5 日取消雙向的週日航班，每週由五班減為四班。巧合的是，達美航空（Delta Air Lines）幾天前才宣布，預計在 2027 年第四季開航同一條航線的每日直飛。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg/1280px-Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport%2C_September_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="新加坡航空空中巴士 A350" loading="lazy"><figcaption>新加坡航空空中巴士 A350（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Airbus_A350_9V-SHJ_at_Perth_Airport,_September_2026_01.jpg">Calistemon / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 停飛 14 個週日班次
 
