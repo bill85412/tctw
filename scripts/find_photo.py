@@ -64,7 +64,7 @@ def candidates(query):
         year = int(ym.group(0)) if ym else 0
         mm = re.search(r"(19|20)\d{2}[-/.年 ](\d{1,2})", date)
         out.append({
-            "title": title, "url": (ii.get("thumburl") or ii.get("url") or "").split("?")[0], "page": ii.get("descriptionurl"),
+            "title": title, "url": (ii.get("thumburl") or ii.get("url") or "").split("?")[0].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/"), "page": ii.get("descriptionurl"),
             "license": lic, "license_url": strip_html((m.get("LicenseUrl") or {}).get("value")),
             "artist": strip_html((m.get("Artist") or {}).get("value"))[:80] or "Unknown",
             "year": year, "month": int(mm.group(2)) if mm and 1 <= int(mm.group(2)) <= 12 else 0,
