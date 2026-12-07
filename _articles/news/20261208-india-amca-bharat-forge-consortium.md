@@ -1,12 +1,13 @@
 ---
+ig_image: "/assets/img/social/20261208-india-amca-bharat-forge-consortium.jpg"
 title: "印度匿蹤戰機 AMCA 原型機案 巴拉特鍛造聯盟勝出"
 slug: 20261208-india-amca-bharat-forge-consortium
 section: news
 category: military
 date: 2026-12-08 01:49:44 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-india-amca-bharat-forge-consortium.jpg"
-image: "/assets/img/covers/20261208-india-amca-bharat-forge-consortium.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMCA_model_displayed_during_Aero_India_2021.jpg/1280px-AMCA_model_displayed_during_Aero_India_2021.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMCA_model_displayed_during_Aero_India_2021.jpg/1280px-AMCA_model_displayed_during_Aero_India_2021.jpg"
 excerpt: "據印度媒體引述國防官員，由巴拉特鍛造領軍、BEML 與 Data Patterns 組成的聯盟，拿下印度第五代匿蹤戰機 AMCA 原型機開發案，金額 1,500 億盧比，將與航空發展局合作打造五架原型機。"
 description: "印度先進中型戰鬥機（AMCA）原型機開發案由巴拉特鍛造聯盟勝出，金額 1,500 億盧比、打造五架原型機，首架預計 2029 年首飛。"
 photo_query: "AMCA model|HAL AMCA|HAL Tejas"
@@ -23,6 +24,8 @@ social_x: "印度第五代匿蹤戰機 AMCA 原型機案由巴拉特鍛造聯盟
 ---
 
 據亞洲國際新聞社（ANI, Asian News International）12 月 7 日（星期一）引述印度國防官員報導，由印度鍛造大廠巴拉特鍛造（Bharat Forge）領軍、結合國營企業 BEML 與國防電子公司 Data Patterns 的聯盟，在印度第五代匿蹤戰機「先進中型戰鬥機」（AMCA, Advanced Medium Combat Aircraft）原型機開發案中勝出。這項計畫金額 1,500 億盧比（15,000 crore），聯盟將與印度國防研究與發展組織（DRDO）轄下的航空發展局（ADA, Aeronautical Development Agency）合作，打造五架原型機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMCA_model_displayed_during_Aero_India_2021.jpg/1280px-AMCA_model_displayed_during_Aero_India_2021.jpg" alt="印度先進中型戰鬥機 AMCA 模型" loading="lazy"><figcaption>印度先進中型戰鬥機 AMCA 模型（資料照，2021 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:AMCA_model_displayed_during_Aero_India_2021.jpg">FlyingDaggers45SQUADRON / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 三組競標者 塔塔、拉森圖博未獲選
 
