@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 02:48:57 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-air-europa-a350-order-40.jpg"
-image: "/assets/img/covers/20261208-air-europa-a350-order-40.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg/1280px-Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg/1280px-Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg"
 excerpt: "西班牙 Air Europa 行使剩餘 20 架空中巴士 A350-900 的購機選擇權，確認訂單增至 40 架，首架預計 2028 年交機；這家長程機隊目前全由波音 787 組成的航空公司，將首度引進空巴廣體客機。"
 description: "西班牙 Air Europa 行使 20 架空中巴士 A350-900 選擇權，確認訂單增至 40 架，2028 年起交機，將取代部分波音 787 長程機隊。"
 photo_query: "Air Europa Boeing 787-9|Air Europa Boeing 787|Air Europa Dreamliner|Air Europa"
@@ -23,6 +23,8 @@ social_x: "西班牙 Air Europa 行使 20 架 A350-900 選擇權，訂單增至 
 ---
 
 西班牙航空公司 Air Europa 12 月 7 日宣布，已在 12 月 3 日與空中巴士（Airbus）簽約，行使剩餘 20 架 A350-900 的購機選擇權（purchase rights），讓這款廣體客機的確認訂單從 20 架增加到 40 架。Air Europa 的長程機隊目前全由波音 787 組成，這批 A350 將是該公司首度引進的空巴廣體客機，首架預計 2028 年交機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg/1280px-Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_%28DSC00196%29.jpg" alt="Air Europa 波音 787" loading="lazy"><figcaption>Air Europa 波音 787（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Hannover_Airport_Air_Europa_Boeing_787-9_Dreamliner_EC-OMB_(DSC00196).jpg">MarcelX42 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 從備忘錄到 40 架確認訂單
 
