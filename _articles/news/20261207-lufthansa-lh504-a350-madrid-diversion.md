@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-07 16:53:38 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261207-lufthansa-lh504-a350-madrid-diversion.jpg"
-image: "/assets/img/covers/20261207-lufthansa-lh504-a350-madrid-diversion.jpg"
+thumb: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg/1280px-%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg/1280px-%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 excerpt: "漢莎航空 LH504 班機 12 月 6 日從慕尼黑飛往巴西聖保羅，飛行約 1 小時 50 分鐘後在西班牙上空發出 7700 緊急代碼，轉降馬德里機場，當天下午再度起飛前往聖保羅。緊急狀況的原因官方尚未說明。"
 description: "漢莎航空 LH504 慕尼黑飛聖保羅班機，空中巴士 A350-900 在西班牙上空發出 7700 緊急代碼轉降馬德里，當天下午續飛聖保羅，原因未公布。"
 photo_query: "D-AIXY|Lufthansa A350-941|Lufthansa A350-900|Lufthansa Airbus A350"
@@ -23,6 +23,8 @@ social_x: "漢莎航空 LH504 慕尼黑飛聖保羅班機在西班牙上空發�
 ---
 
 德國漢莎航空（Lufthansa）一架從慕尼黑飛往巴西聖保羅的空中巴士 A350-900 客機，12 月 6 日（星期日）飛行約 1 小時 50 分鐘後，在西班牙中部上空設定代表一般緊急狀況的 7700 詢答機代碼（squawk 7700），隨後轉降馬德里巴拉哈斯機場（Madrid-Barajas, MAD）並安全落地，當天下午再度起飛繼續飛往聖保羅。緊急狀況的原因，漢莎航空與西班牙當局至今都沒有對外說明。
+
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg/1280px-%28SGP-Singapore%29_Lufthansa_Airbus_A350-941_D-AIXL_%40_WSSS_2026-09-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="漢莎航空空中巴士 A350-900" loading="lazy"><figcaption>漢莎航空空中巴士 A350-900（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Lufthansa_Airbus_A350-941_D-AIXL_@_WSSS_2026-09-03.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 巡航途中在西班牙上空轉向
 
