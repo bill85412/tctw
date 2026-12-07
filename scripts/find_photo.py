@@ -51,7 +51,10 @@ def candidates(query):
             continue
         if not all(w in norm(title) for w in words):          # 檔名要包含所有關鍵字
             continue
-        if re.search(r"logo|livery[ _]?drawing|seat[ _]?map|diagram|\.svg$", title, re.I):
+        # 只要 JPEG 實拍照片：WebP／PNG／GIF 多半是地圖、圖表或繪圖，FB 也不接受 WebP
+        if not re.search(r"\.jpe?g$", title, re.I):
+            continue
+        if re.search(r"logo|livery[ _]?drawing|seat[ _]?map|diagram|\bmap\b|chart|graph|infographic|transits", title, re.I):
             continue
         w, h = ii.get("width", 0), ii.get("height", 1)
         if w < 1000 or not (1.2 <= w / h <= 2.1):              # 夠大、橫式
@@ -61,7 +64,7 @@ def candidates(query):
         year = int(ym.group(0)) if ym else 0
         mm = re.search(r"(19|20)\d{2}[-/.年 ](\d{1,2})", date)
         out.append({
-            "title": title, "url": ii.get("thumburl") or ii.get("url"), "page": ii.get("descriptionurl"),
+            "title": title, "url": (ii.get("thumburl") or ii.get("url") or "").split("?")[0], "page": ii.get("descriptionurl"),
             "license": lic, "license_url": strip_html((m.get("LicenseUrl") or {}).get("value")),
             "artist": strip_html((m.get("Artist") or {}).get("value"))[:80] or "Unknown",
             "year": year, "month": int(mm.group(2)) if mm and 1 <= int(mm.group(2)) <= 12 else 0,
