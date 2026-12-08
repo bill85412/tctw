@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 13:51:20 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-allegiant-sun-country-international-2028.jpg"
-image: "/assets/img/covers/20261208-allegiant-sun-country-international-2028.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg/1280px-Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg/1280px-Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg"
 excerpt: "美國休閒型廉航 Allegiant 在 12 月 7 日投資人日宣布，計畫 2028 年底前從美國基地開飛國際線，並把併購 Sun Country 航空的年度綜效預估從 1.4 億美元上調到約 1.8 億美元。"
 description: "Allegiant 航空投資人日公布併購 Sun Country 航空後的計畫：2028 年底前開飛墨西哥、加勒比海國際線，年度綜效上調至約 1.8 億美元，2029 年營業利益率目標 15% 左右以上。"
 photo_query: "Allegiant Boeing 737 MAX|Allegiant Airbus A320|Allegiant A320|Allegiant Air"
@@ -23,6 +23,8 @@ social_x: "Allegiant 投資人日：2028 年底前從美國基地飛國際線，
 ---
 
 以拉斯維加斯為基地的美國休閒型廉價航空 Allegiant（Allegiant Air，母公司為 Allegiant Travel Company）12 月 7 日（星期一）舉行投資人日，說明今年 5 月完成併購明尼蘇達州 Sun Country 航空（Sun Country Airlines）之後的路線與財務目標。Allegiant 表示，計畫在 2028 年底前開始從自家美國基地飛國際航線，同時把這樁併購案的年度綜效預估，從原本的 1.4 億美元上調到約 1.8 億美元。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg/1280px-Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg" alt="Allegiant 航空客機" loading="lazy"><figcaption>Allegiant 航空客機（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Allegiant_Air_Airbus_A320_N278NV_on_final_approach_to_Boston_June_2026_01.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 先飛 Sun Country 已有的冬季度假航點
 
