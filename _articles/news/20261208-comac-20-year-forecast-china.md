@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 14:44:34 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-comac-20-year-forecast-china.jpg"
-image: "/assets/img/covers/20261208-comac-20-year-forecast-china.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg/1280px-China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg/1280px-China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg"
 excerpt: "中國商飛在珠海航展發布 2026 至 2045 年市場預測，估計中國將接收 9,706 架噴射客機，2045 年客機機隊達 10,306 架，各類機型的交機預估都高於波音上月的預測。"
 description: "中國商飛珠海航展發布 20 年市場預測：中國將接收 9,706 架噴射客機、185 架貨機，客機機隊 2045 年達 10,306 架，與波音中國市場展望對照。"
 photo_query: "Comac C919|COMAC C919|C919"
@@ -23,6 +23,8 @@ social_x: "中國商飛預測未來 20 年中國將接收 9,706 架噴射客機�
 ---
 
 中國商用飛機公司（中國商飛，COMAC, Commercial Aircraft Corporation of China）12 月 7 日（星期一）在珠海舉行的第 16 屆中國國際航空航天博覽會（珠海航展）上，發布《中國商飛公司市場預測年報（2026—2045）》。年報估計，未來 20 年中國將接收 9,706 架噴射客機，到 2045 年中國客機機隊將達到 10,306 架，占全球客機機隊的 19.9%。中國商飛認為，中國有望成為全球最大的單一航空運輸市場。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg/1280px-China_Eastern_Airlines_Comac_C919_%28B-657S%29_on_final_approach_towards_SHA.jpg" alt="中國商飛 C919 客機" loading="lazy"><figcaption>中國商飛 C919 客機（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:China_Eastern_Airlines_Comac_C919_(B-657S)_on_final_approach_towards_SHA.jpg">Benlisquare / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 <figure><img src="/assets/img/figures/20261208-comac-20-year-forecast-china-1.jpg" alt="比較表：中國商飛預測 2026 至 2045 年中國支線客機交機 756 架、單通道 7,300 架、雙通道 1,650 架、貨機 185 架，旅客運量年增 5.8%，2045 年客機機隊 10,306 架；波音預測分別為 405 架、7,215 架、1,460 架、160 架、5%，機隊逾 9,800 架" loading="lazy"><figcaption>中國商飛與波音對中國市場的 20 年預測對照；兩家公司的統計口徑略有不同，數字不宜直接相減（真航線製圖）</figcaption></figure>
 
