@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 05:50:56 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-american-airlines-route-cuts-provo-exit.jpg"
-image: "/assets/img/covers/20261209-american-airlines-route-cuts-provo-exit.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg"
 excerpt: "美國航空最新班表顯示，7 條國內與國際點對點航線將在 2027 年 4 月 5 日後停飛，達拉斯—普若佛航線停飛後，美國航空將完全撤出猶他州普若佛。"
 description: "美國航空 2027 年春季停飛達拉斯—普若佛、波士頓—水牛城、奧斯汀—坎昆等 7 條航線，並稱調整是為了配合 Starlink 機上網路與頭等艙改裝。"
 photo_query: "American Eagle Embraer 175|American Eagle E175|American Eagle Embraer 170"
@@ -23,6 +23,8 @@ social_x: "美國航空 2027 年 4 月 5 日後停飛 7 條航線，並將完全
 ---
 
 美國航空（American Airlines）將在明年春季停飛一批點對點航線。根據航空排班資料商 Cirium Diio 上週更新的班表，以及多家美國航空媒體 12 月 7 日至 8 日的報導，共有 7 條國內與國際航線將在 2027 年 4 月 5 日後停飛，其中達拉斯—沃斯堡往返猶他州普若佛（Provo）的航線停飛後，美國航空將完全退出普若佛機場。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg" alt="美國鷹航空巴西航空工業 E175" loading="lazy"><figcaption>美國鷹航空巴西航空工業 E175（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 另有 3 條航線明年也將從美國航空的班表上消失。
 
