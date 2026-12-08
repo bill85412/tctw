@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 10:51:44 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-china-southern-cfm-leap-1a-63-airbus.jpg"
-image: "/assets/img/covers/20261208-china-southern-cfm-leap-1a-63-airbus.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg/1280px-China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg/1280px-China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg"
 excerpt: "中國南方航空 12 月 7 日在珠海航展與 CFM 國際簽約，為 63 架新購的空巴 A320neo 系列客機選用 LEAP-1A 引擎，共 126 具裝機引擎，另加備用引擎。"
 description: "中國南方航空在珠海航展選定 CFM LEAP-1A 引擎，配裝 63 架空巴 A320neo、A321neo 與 A321XLR，共 126 具裝機引擎，南航自稱是中國最大的 CFM 引擎用戶。"
 photo_query: "China Southern Airlines A321neo|China Southern A321neo|China Southern Airlines A320neo|China Southern A320neo|China Southern Airlines Airbus A321|China Southern Airlines Airbus A320"
@@ -22,6 +22,8 @@ social: |
 social_x: "南航在珠海航展選定 CFM LEAP-1A，配裝 63 架空巴 A320neo 系列客機，共 126 具引擎。#中國南方航空"
 ---
 中國南方航空（China Southern Airlines，南航）12 月 7 日在第 16 屆中國國際航空航天博覽會（Airshow China，通稱珠海航展）與引擎製造商 CFM 國際（CFM International）簽約，為 63 架新的空中巴士 A320neo 系列客機選用 LEAP-1A 引擎。依 CFM 發布的新聞稿，這批飛機共需 126 具裝機引擎，另外還有數量未公布的備用引擎。合約金額與交機時程都沒有公開。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg/1280px-China_Southern_Airlines_Airbus_A321neo_%28B-30E6%29_on_final_approach_towards_SHA.jpg" alt="中國南方航空空巴 A320 系列客機" loading="lazy"><figcaption>中國南方航空空巴 A320 系列客機（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:China_Southern_Airlines_Airbus_A321neo_(B-30E6)_on_final_approach_towards_SHA.jpg">Benlisquare / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 涵蓋 A320neo、A321neo 與 A321XLR
 
