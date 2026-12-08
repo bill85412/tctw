@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 00:48:33 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-boeing-november-deliveries-45.jpg"
-image: "/assets/img/covers/20261209-boeing-november-deliveries-45.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg"
 excerpt: "波音 11 月交付 45 架民航機，少於 10 月的 49 架；今年前 11 個月累計交機 569 架，是 2018 年以來同期最多，但仍落後空中巴士的 709 架。"
 description: "波音公布 11 月交機 45 架，737 MAX 交付 31 架、787 從 11 架降至 7 架；前 11 個月累計交機 569 架，11 月另取得 86 架總訂單。"
 photo_query: "Boeing 737 MAX Renton|Boeing 737 MAX Boeing Field|Boeing 737 MAX 8"
@@ -22,6 +22,8 @@ social: |
 social_x: "波音 11 月交機 45 架，前 11 個月累計 569 架，為 2018 年以來同期最多。 #波音"
 ---
 美國飛機製造商波音（Boeing）12 月 8 日（美國時間，星期二）公布 11 月交機數據：當月共交付 45 架民航機，比 10 月的 49 架減少 4 架，和去年 11 月的 44 架大致持平。路透社指出，主力單走道機 737 MAX 與廣體機 787 夢幻客機的交付量都比上個月少。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg" alt="波音 737 MAX" loading="lazy"><figcaption>波音 737 MAX（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:A6-FPM_B737_MAX_8,_flydubai,_Boeing_Field_09-15-26.jpg">DUNCAN KIRK / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 737 MAX 交付 31 架
 
