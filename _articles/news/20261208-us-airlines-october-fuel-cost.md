@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 16:59:05 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-us-airlines-october-fuel-cost.jpg"
-image: "/assets/img/covers/20261208-us-airlines-october-fuel-cost.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg/1280px-American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg/1280px-American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg"
 excerpt: "美國運輸統計局公布，美國航空業者 10 月燃油支出 70.8 億美元，比去年同月增加 88%；每加侖成本 4.39 美元，用油量則和去年同月幾乎持平。"
 description: "美國運輸統計局 BTS 公布 10 月航空燃油數據：美國航空業者燃油支出 70.8 億美元、年增 88%，每加侖油價 4.39 美元，創 2000 年以來名目新高。"
 photo_query: "American Airlines Boeing 737-800|Delta Air Lines Boeing 737|United Airlines Boeing 737"
@@ -22,6 +22,8 @@ social: |
 social_x: "美國航空業者 10 月燃油支出 70.8 億美元，年增 88%，每加侖 4.39 美元。 #航空燃油"
 ---
 美國運輸統計局（BTS, Bureau of Transportation Statistics）美東時間 12 月 7 日（星期一）公布最新航空燃油數據：美國航空業者 10 月的定期航班燃油支出達 70.8 億美元，比 9 月的 59 億美元增加 20.1%，比去年 10 月的 37.7 億美元增加 88%。同一時間，用油量和去年同月幾乎沒有差別，支出暴增幾乎全部來自油價。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg/1280px-American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg" alt="美國航空波音 737-800" loading="lazy"><figcaption>美國航空波音 737-800（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_737-800_N895NN_departing_Boston_July_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 每加侖 4.39 美元
 
