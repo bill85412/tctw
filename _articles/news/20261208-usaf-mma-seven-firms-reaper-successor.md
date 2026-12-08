@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-08 09:51:28 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-usaf-mma-seven-firms-reaper-successor.jpg"
-image: "/assets/img/covers/20261208-usaf-mma-seven-firms-reaper-successor.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Assembling_an_MQ-9_Reaper_%288846051%29.jpg/1280px-Assembling_an_MQ-9_Reaper_%288846051%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Assembling_an_MQ-9_Reaper_%288846051%29.jpg/1280px-Assembling_an_MQ-9_Reaper_%288846051%29.jpg"
 excerpt: "美國空軍與國防創新小組宣布，安杜里爾、通用原子等七家公司進入「大量模組化飛機」計畫初期設計階段，目標以每架約 1,000 萬美元的機身，接替 MQ-9 死神無人機。"
 description: "美國空軍與國防創新小組選出七家廠商參與大量模組化飛機（MMA）計畫，設計 MQ-9 死神無人機接班機，目標 2029 年部署 100 架、2032 年 500 架，機身單價約 1,000 萬美元。"
 photo_query: "MQ-9 Reaper|MQ-9A Reaper|Reaper UAV"
@@ -22,6 +22,8 @@ social: |
 social_x: "美空軍選出七家廠商設計 MQ-9 死神無人機接班機，目標 2032 年部署 500 架。#美國空軍 #無人機"
 ---
 美國空軍與國防部國防創新小組（DIU, Defense Innovation Unit）12 月 5 日（星期六）宣布，選出七家公司進入「大量模組化飛機」（MMA, Massed Modular Aircraft）計畫的初期設計階段。這項計畫要以較便宜、可大量生產的無人機，接替通用原子公司的 MQ-9A「死神」（Reaper）無人機，執行偵察與打擊任務。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Assembling_an_MQ-9_Reaper_%288846051%29.jpg/1280px-Assembling_an_MQ-9_Reaper_%288846051%29.jpg" alt="美國空軍 MQ-9 死神無人機" loading="lazy"><figcaption>美國空軍 MQ-9 死神無人機（資料照，2024 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Assembling_an_MQ-9_Reaper_(8846051).jpg">U.S. Air Force AFCENT by Staff Sgt. Zachary Rufus / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 七家廠商入選 新興公司占多數
 
