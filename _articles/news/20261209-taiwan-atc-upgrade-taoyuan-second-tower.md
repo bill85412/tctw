@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 06:50:03 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-taiwan-atc-upgrade-taoyuan-second-tower.jpg"
-image: "/assets/img/covers/20261209-taiwan-atc-upgrade-taoyuan-second-tower.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg/1280px-Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg/1280px-Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg"
 excerpt: "民航局 12 月 8 日說明，行政院已核定總經費 191.98 億元的新一代航管系統建置計畫，以及 21.91 億元的桃園機場第二塔台建設計畫，兩案合計逾 213 億元。"
 description: "行政院核定新一代航管系統建置計畫 191.98 億元，2027 至 2034 年更新全台 12 座塔台與南北飛航服務園區；配合第三跑道興建的桃園機場第二塔台 21.91 億元，預計 2033 年完工。"
 photo_query: "Taoyuan Airport control tower|Taoyuan International Airport tower|Taoyuan International Airport"
@@ -22,6 +22,8 @@ social: |
 social_x: "行政院核定 191.98 億元新一代航管系統，桃園機場也將以 21.91 億元興建第二塔台。#民航局 #桃園機場"
 ---
 交通部民航局 12 月 8 日（星期二）召開記者會表示，行政院已核定「新一代航管系統建置計畫」與「桃園機場第二塔台建設計畫」，兩案總經費分別為新台幣 191.98 億元與 21.91 億元，合計逾 213 億元。新航管系統預計 2027 年至 2034 年建置，第二塔台則預計 2027 年至 2033 年推動，配合桃園機場第三跑道啟用。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg/1280px-Control_Tower_and_Terminal_2%2C_Taiwan_Taoyuan_International_Airport_20230708.jpg" alt="桃園國際機場塔台" loading="lazy"><figcaption>桃園國際機場塔台（資料照，2023 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Control_Tower_and_Terminal_2,_Taiwan_Taoyuan_International_Airport_20230708.jpg">Heeheemalu / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 新一代航管系統 八年 191.98 億元
 
