@@ -5,8 +5,8 @@ section: news
 category: reg
 date: 2026-12-08 12:54:44 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-pal-clark-tarmac-delay-fine.jpg"
-image: "/assets/img/covers/20261208-pal-clark-tarmac-delay-fine.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg/1280px-Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg/1280px-Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg"
 excerpt: "菲律賓交通部長迪松 12 月 8 日表示，將對菲律賓航空處以最高 200 萬披索罰款，原因是一班轉降克拉克機場的班機讓旅客在機上等了約六小時才下機，超過三小時上限。"
 description: "菲律賓航空 PR1454 班機 11 月 29 日轉降克拉克機場，旅客受困機上約六小時，菲律賓交通部依旅客權利規定開出最高 200 萬披索罰款。"
 photo_query: "Philippine Airlines Airbus A350|Philippine Airlines A350|Philippine Airlines Airbus|Philippine Airlines"
@@ -23,6 +23,8 @@ social_x: "菲航 PR1454 轉降克拉克，旅客機上等約六小時才下機�
 ---
 
 菲律賓交通部（DOTr, Department of Transportation）部長迪松（Vince Dizon）12 月 8 日（星期二）對媒體表示，將對菲律賓航空（Philippine Airlines, PAL）處以最高額度 200 萬披索罰款，並說處分命令將在當天公布。原因是 11 月 29 日一班轉降克拉克國際機場（Clark International Airport）的菲航班機，讓旅客在機上等了約六小時才下機，遠超過菲律賓規定的三小時上限。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg/1280px-Philippine_Airlines_Airbus_A350-900_%28RP-C3501%29_landing_at_Davao_International_Airport.jpg" alt="菲律賓航空空中巴士 A350" loading="lazy"><figcaption>菲律賓航空空中巴士 A350（資料照，2024 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Philippine_Airlines_Airbus_A350-900_(RP-C3501)_landing_at_Davao_International_Airport.jpg">James.cgs / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 跑道關閉引發連鎖轉降
 
