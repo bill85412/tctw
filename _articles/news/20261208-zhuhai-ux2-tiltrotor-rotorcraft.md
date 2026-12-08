@@ -1,12 +1,13 @@
 ---
+ig_image: "/assets/img/social/20261208-zhuhai-ux2-tiltrotor-rotorcraft.jpg"
 title: "珠海航展直升機新品 UX2 無人機號稱時速近 400 公里"
 slug: 20261208-zhuhai-ux2-tiltrotor-rotorcraft
 section: news
 category: military
 date: 2026-12-08 11:49:24 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-zhuhai-ux2-tiltrotor-rotorcraft.jpg"
-image: "/assets/img/covers/20261208-zhuhai-ux2-tiltrotor-rotorcraft.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Z-20_Airshow_China_2022_ground.jpg/1280px-Z-20_Airshow_China_2022_ground.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Z-20_Airshow_China_2022_ground.jpg/1280px-Z-20_Airshow_China_2022_ground.jpg"
 excerpt: "中國航空工業集團在珠海航展首度公開 UX2 高速無人直升機、8 噸級民用傾轉旋翼機與複合翼高速直升機；官媒稱 UX2 最大空速接近每小時 400 公里，但酬載、續航時間等規格都未公布。"
 description: "珠海航展中國航空工業集團展出 UX2 共軸高速無人直升機、首型 8 噸級民用傾轉旋翼機與複合翼高速直升機，UX2 時速近 400 公里的說法來自環球時報，尚未經獨立證實。"
 photo_query: "Z-20 Airshow China|Harbin Z-20|Z-20 helicopter|Airshow China Zhuhai"
@@ -22,6 +23,8 @@ social: |
 social_x: "珠海航展：中國展出 UX2 高速無人直升機，官媒稱時速近 400 公里，另有 8 噸級民用傾轉旋翼機首度亮相。#珠海航展 #無人機"
 ---
 第 16 屆中國國際航空航天博覽會（Airshow China，通稱珠海航展）12 月 7 日在廣東珠海開幕，中國航空工業集團（AVIC，簡稱航空工業）在靜態展示區推出三款首度公開的旋翼機：UX2 高速無人直升機、8 噸級民用傾轉旋翼機，以及一架複合翼高速直升機。航空工業在開展前一天表示，這次共帶來 370 多項產品，其中近四成是首次亮相。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Z-20_Airshow_China_2022_ground.jpg/1280px-Z-20_Airshow_China_2022_ground.jpg" alt="直-20 直升機" loading="lazy"><figcaption>直-20 直升機（資料照，2022 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Z-20_Airshow_China_2022_ground.jpg">中国新闻社 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## UX2：共軸雙旋翼加推進螺旋槳
 
