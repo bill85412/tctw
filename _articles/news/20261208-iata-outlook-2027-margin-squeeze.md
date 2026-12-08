@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 17:44:16 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-iata-outlook-2027-margin-squeeze.jpg"
-image: "/assets/img/covers/20261208-iata-outlook-2027-margin-squeeze.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg/1280px-B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg/1280px-B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg"
 excerpt: "IATA 預測全球航空公司 2027 年淨利 139 億美元，比今年預估的 216 億美元再減少；淨利率只剩 1.1%，每載一名旅客約賺 2.7 美元，燃油支出將創 4,380 億美元新高。"
 description: "國際航空運輸協會 IATA 公布產業展望：全球航空公司 2027 年淨利預測 139 億美元、淨利率 1.1%，燃油支出創新高，營收則上看 1.315 兆美元。"
 photo_query: "A320 refueling|A320 refuelling|737 refueling|737 refuelling|777 refueling|Embraer refueling|A320 fuel truck"
@@ -22,6 +22,8 @@ social: |
 social_x: "IATA 預測全球航空公司 2027 年淨利 139 億美元，淨利率僅 1.1%，燃油支出創 4,380 億美元新高。 #IATA"
 ---
 國際航空運輸協會（IATA, International Air Transport Association）12 月 8 日（星期二）在瑞士日內瓦公布最新產業展望，預測全球航空公司 2027 年合計淨利 139 億美元，比 2026 年預估的 216 億美元再少約三分之一；淨利率從今年的 1.8% 降到 1.1%，平均每載一名旅客只賺約 2.7 美元。路透社指出，今明兩年的獲利下滑是 COVID-19 疫情以來首見；2025 年全球航空公司淨利約 450 億美元。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg/1280px-B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg" alt="客機在機場進行加油作業" loading="lazy"><figcaption>客機在機場進行加油作業（資料照，2024 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:B737-800_-_F-HUYM_from_Transavia_during_refueling.jpg">Hugo LUC / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 營收創新高，獲利卻縮水
 
