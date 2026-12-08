@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-08 18:48:18 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-ryanair-737-max-wake-turbulence-bea.jpg"
-image: "/assets/img/covers/20261208-ryanair-737-max-wake-turbulence-bea.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg/1280px-Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg/1280px-Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg"
 excerpt: "法國調查機關 BEA 公布去年底瑞安航空 737 MAX 亂流事故調查報告，認定客機爬升途中「極可能」遇上前方約 7 浬同型機的尾流，造成兩名乘客重傷。"
 description: "法國 BEA 公布瑞安航空波音 737 MAX（EI-HGO）亂流事故報告，認定極可能是前機尾流造成，兩名乘客重傷，飛機折返伯明罕。"
 photo_query: "Ryanair EI-HGO|Ryanair 737 MAX 8-200|Ryanair Boeing 737 MAX|Ryanair Boeing 737"
@@ -23,6 +23,8 @@ social_x: "法國 BEA：瑞安航空 737 MAX 去年底爬升時極可能遭前�
 ---
 
 法國航空事故調查機關 BEA（Bureau d'Enquêtes et d'Analyses）12 月 8 日公布最終報告，針對瑞安航空（Ryanair）一架波音 737 MAX 8-200（註冊編號 EI-HGO）去年 12 月 28 日（星期日）在法國西部上空遭遇強烈亂流、造成兩名乘客重傷的事故，認定亂流「極可能」來自前方一架同型客機的尾流（wake turbulence）。這架客機當天從英國伯明罕（BHX）飛往西班牙加那利群島的特內里費島（Tenerife），事發後折返伯明罕。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg/1280px-Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_%28ARN_ESSA%29_%2852711416527%29.jpg" alt="瑞安航空波音 737 MAX" loading="lazy"><figcaption>瑞安航空波音 737 MAX（資料照，2023 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Ryanair_EI-HGO_Boeing_737-MAX_8200_Stockholm-Arlanda_Airport_(ARN_ESSA)_(52711416527).jpg">Mitchul Hope / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 爬升到 3 萬 6,600 呎時突遇亂流
 
