@@ -5,8 +5,8 @@ section: news
 category: reg
 date: 2026-12-08 08:48:31 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-alpa-embraer-e2ts-auto-takeoff.jpg"
-image: "/assets/img/covers/20261208-alpa-embraer-e2ts-auto-takeoff.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg/1280px-Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg/1280px-Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg"
 excerpt: "巴西航空工業 E195-E2 的自動起飛系統剛在巴西取得認證，美國最大機師工會 ALPA 卻向 FAA 表態反對，要求先拿出數據證明這套系統確實能提升安全。"
 description: "美國航空公司機師協會（ALPA）反對 FAA 為巴西航空工業 E195-E2 自動起飛系統 E2TS 擬定的特殊條件，質疑安全效益與故障應變；巴西 ANAC 已率先認證。"
 photo_query: "Embraer E195-E2|Embraer 195-E2|E195-E2"
@@ -22,6 +22,8 @@ social: |
 social_x: "美國機師工會 ALPA 反對 FAA 為 E195-E2 自動起飛系統擬定的認證條件，要求拿出安全數據。#巴西航空工業 #自動起飛"
 ---
 巴西航空工業（Embraer）為 E195-E2 噴射客機開發的自動起飛功能，才在巴西取得認證，就在美國遇到阻力。美國機師工會「航空公司機師協會」（ALPA, Air Line Pilots Association）向美國聯邦航空總署（FAA）遞交意見書，反對 FAA 為這套系統擬定的特殊認證條件，要求先證明它確實能提升飛航安全。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg/1280px-Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg" alt="巴西航空工業 E195-E2" loading="lazy"><figcaption>巴西航空工業 E195-E2（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Azul_Embraer_E195-E2_Brazilian_Flag_Livery_%E2%80%93_2026_FIFA_World_Cup_Promotion.jpg">Guilherme Borges dos Santos / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## FAA 擬定特殊條件 11 月底截止意見
 
