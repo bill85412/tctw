@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 22:45:51 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-china-airlines-uber-partnership.jpg"
-image: "/assets/img/covers/20261208-china-airlines-uber-partnership.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg"
 excerpt: "中華航空 12 月 8 日宣布與 Uber、Uber Eats 合作，明年起叫車、外送消費可累積華航哩程，並將在 2027 年下半年推出聯名彩繪機；華航也表示，訂購的 24 架波音 787 近期有望開始交付。"
 description: "華航與 Uber、Uber Eats 宣布合作，華夏會員可用叫車與外送消費累積哩程，2027 年下半年推出全球首架航空聯名彩繪機；華航波音 787 近期有望交付，首架先飛首爾。"
 photo_query: "China Airlines Airbus A350|China Airlines A350|China Airlines Boeing 777|China Airlines"
@@ -23,6 +23,8 @@ social_x: "華航攜手 Uber、Uber Eats 推哩程合作，2027 年下半年推�
 ---
 
 中華航空 12 月 8 日在台北宣布與叫車平台 Uber 及外送平台 Uber Eats 合作，把華航「華夏會員」哩程計畫延伸到地面交通與外送消費。雙方預計在 2027 年下半年推出全球首架航空公司與 Uber 的聯名彩繪機。華航同日也透露，訂購的 24 架波音 787 近期有望開始交付，首架將先投入首爾航線。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg" alt="中華航空客機" loading="lazy"><figcaption>中華航空客機（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_China_Airlines_Airbus_A350-941_B-18903_@_WSSS_2026-03-11.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 合作內容：從機場接送到外送累積哩程
 
