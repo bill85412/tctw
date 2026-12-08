@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 15:50:42 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-lufthansa-tap-full-takeover-offer.jpg"
-image: "/assets/img/covers/20261208-lufthansa-tap-full-takeover-offer.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg/1280px-CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg/1280px-CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg"
 excerpt: "葡萄牙基礎建設國務秘書表示，漢莎航空集團對葡萄牙航空（TAP）100% 股權的提案金額為 25.52 億歐元，政府希望立即完成全面民營化；漢莎則強調目前只是不具約束力的提案。"
 description: "漢莎航空集團收購葡萄牙航空（TAP）案再起波瀾：葡萄牙官員公開 100% 股權提案金額 25.52 億歐元並呼籲立即全面民營化，漢莎強調尚未提出具約束力報價，反對黨要求政府說明。"
 photo_query: "TAP Air Portugal Airbus A330-900|TAP Air Portugal A330|TAP Air Portugal A321|TAP Air Portugal"
@@ -23,6 +23,8 @@ social_x: "葡萄牙官員：漢莎對葡萄牙航空 100% 股權提案達 25.52
 ---
 
 葡萄牙政府與德國漢莎航空集團（Lufthansa Group）之間的葡萄牙航空（TAP Air Portugal）民營化案再起波瀾。葡萄牙基礎建設國務秘書埃斯皮里托桑托（Hugo Espírito Santo）12 月 6 日（星期日）公開表示，漢莎對 TAP 100% 股權的提案金額為 25.52 億歐元，並呼籲政府立即推動全面民營化。漢莎 12 月 7 日（星期一）證實有意全面收購 TAP，但強調目前提出的只是不具約束力的提案。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg/1280px-CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg" alt="葡萄牙航空空巴客機" loading="lazy"><figcaption>葡萄牙航空空巴客機（資料照，2023 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:CS-TUI_TAP_Air_Portugal_Airbus_A330-900_in_GIG.jpg">Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 葡萄牙官員：錢「現在」就能到位
 
