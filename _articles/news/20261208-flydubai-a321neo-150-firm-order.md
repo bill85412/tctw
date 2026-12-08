@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-08 20:49:54 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-flydubai-a321neo-150-firm-order.jpg"
-image: "/assets/img/covers/20261208-flydubai-a321neo-150-firm-order.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg"
 excerpt: "杜拜廉航杜拜航空（flydubai）12 月 8 日與空中巴士簽約，確認訂購 150 架 A321neo，價值 240 億美元，2031 年起交機；這是機隊全為波音 737 的杜拜航空第一筆空巴訂單。"
 description: "杜拜航空（flydubai）確認訂購 150 架空中巴士 A321neo，含 A321LR 與 A321XLR，價值 240 億美元，2031 年起交機，打破全波音 737 機隊。"
 photo_query: "Flydubai 737 MAX|Flydubai Boeing 737|Flydubai"
@@ -23,6 +23,8 @@ social_x: "杜拜航空確認訂購 150 架空巴 A321neo，價值 240 億美元
 ---
 
 阿拉伯聯合大公國的廉價航空杜拜航空（flydubai）12 月 8 日在杜拜與空中巴士（Airbus）簽約，確認訂購 150 架 A321neo 窄體客機，價值 240 億美元，預計 2031 年開始交機。這筆訂單把杜拜航空在 2025 年 11 月杜拜航展上簽下的合作備忘錄（MoU, Memorandum of Understanding）轉為確認訂單，也是這家機隊至今全由波音 737 組成的航空公司，第一次向空巴購買客機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg/1280px-A6-FPM_B737_MAX_8%2C_flydubai%2C_Boeing_Field_09-15-26.jpg" alt="杜拜航空波音 737" loading="lazy"><figcaption>杜拜航空波音 737（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:A6-FPM_B737_MAX_8,_flydubai,_Boeing_Field_09-15-26.jpg">DUNCAN KIRK / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 訂單內容
 
