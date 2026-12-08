@@ -5,8 +5,8 @@ section: news
 category: reg
 date: 2026-12-08 23:51:28 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261208-faa-part-108-bvlos-deadline-missed.jpg"
-image: "/assets/img/covers/20261208-faa-part-108-bvlos-deadline-missed.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg/1280px-ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg/1280px-ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg"
 excerpt: "美國國會要求 FAA 在 12 月 7 日前發布無人機超視距飛行（BVLOS）的 Part 108 最終規則，但草案自 7 月起仍在白宮審查，期限已過。業界團體 AUVSI 呼籲政府盡快定案。"
 description: "美國 FAA 未能在國會設定的 12 月 7 日期限前發布 Part 108 無人機超視距飛行最終規則，草案仍在白宮管理及預算局審查，無人機業界呼籲盡快定案。"
 photo_query: "Amazon Prime Air|Zipline drone|Wing drone|delivery drone"
@@ -23,6 +23,8 @@ social_x: "FAA 未能在 12 月 7 日國會期限前發布 Part 108 無人機超
 ---
 
 美國國會設定的期限已經過了，但美國聯邦航空總署（FAA, Federal Aviation Administration）仍未發布讓無人機能例行進行超視距飛行（BVLOS, Beyond Visual Line of Sight）的最終規則。依 2024 年 FAA 授權法，這項俗稱 Part 108 的規則最晚應在 2026 年 12 月 7 日（星期一）定案，但據無人機產業媒體 DroneLife 與 Unmanned Airspace 報導，規則草案至今仍在白宮審查，政府也還沒有宣布新的發布時間。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg/1280px-ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg" alt="無人機送貨" loading="lazy"><figcaption>無人機送貨（資料照，2026 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:ATI_-_Amazon_Prime_Air_Boeing_767-300ER_N607AZ_BWI_MD1.jpg">Acroterion / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 國會訂下 16 個月期限
 
