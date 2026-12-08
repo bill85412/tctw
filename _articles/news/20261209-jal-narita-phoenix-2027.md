@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 04:49:36 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-jal-narita-phoenix-2027.jpg"
-image: "/assets/img/covers/20261209-jal-narita-phoenix-2027.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg/1280px-%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg/1280px-%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg"
 excerpt: "日本航空 12 月 8 日宣布，2027 年 9 月初起以波音 787 每日直飛東京成田與美國亞利桑那州鳳凰城，是日本與鳳凰城之間首條定期直飛航線，並與美國航空共掛班號。"
 description: "日本航空宣布 2027 年 9 月初開航成田—鳳凰城每日直飛，以波音 787 執飛、與美國航空共掛班號，是繼華航、星宇之後第三家飛鳳凰城的亞洲航空公司。"
 photo_query: "Japan Airlines Boeing 787-9|Japan Airlines Boeing 787|Japan Airlines 787"
@@ -22,6 +22,8 @@ social: |
 social_x: "日航 2027 年 9 月初開航成田—鳳凰城每日直飛，與美國航空共掛班號。 #日本航空 #鳳凰城"
 ---
 日本航空（JAL, Japan Airlines）12 月 8 日宣布，將從 2027 年 9 月初起開闢東京成田（NRT）飛往美國亞利桑那州鳳凰城天港國際機場（PHX）的直飛航線，每天一班，使用波音 787 執飛。這是日本與鳳凰城之間第一條定期直飛航線，鳳凰城也將成為日航第 10 個北美航點。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg/1280px-%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-9_JA869J_%40_RJTT_2026-06-10.jpg" alt="日本航空波音 787" loading="lazy"><figcaption>日本航空波音 787（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(JPN-Tokyo)_Japan_Airlines_Boeing_787-9_JA869J_@_RJTT_2026-06-10.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 每日一班 波音 787 執飛
 
