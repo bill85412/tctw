@@ -44,6 +44,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          python3 scripts/fix_md.py ${{ steps.files.outputs.list }}
           python3 scripts/find_photo.py ${{ steps.files.outputs.list }} | tee photo.log
           # 做社群圖卡（需要中文字型），存到 assets/img/social/
           sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null 2>&1 || true
