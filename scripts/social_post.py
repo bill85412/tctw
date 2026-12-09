@@ -96,9 +96,10 @@ def build_posts(path):
         # Threads：照片貼文（文字＋照片），文章連結放在第一則回覆；上限 500 字
         "threads": text[:500 - len(credit_line)] + credit_line,
         "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
-        "instagram_image": img,
-        # IG 只接受 4:5～1.91:1，比例不合時由 scripts/ig_image.py 裁切另存，只給 IG 用
-        "ig_image": absolute(fm.get("ig_image")) or img,
+        # 社群照片：優先用 scripts/ig_image.py 存到本站的副本（Meta 常抓不到 Wikimedia 的圖）
+        "instagram_image": absolute(fm.get("share_image")) or img,
+        # IG 只接受 4:5～1.91:1，比例不合時另裁一張，只給 IG 用
+        "ig_image": absolute(fm.get("ig_image")) or absolute(fm.get("share_image")) or img,
         "x": f"{x_text}\n{url}",
         "og_image": absolute(fm.get("image", "")),
     }
@@ -122,6 +123,18 @@ def wait_until_live(url, minutes=12, expect=""):
             with urllib.request.urlopen(url, timeout=20) as r:
                 html = r.read().decode("utf-8", "ignore")
                 if r.status == 200 and (not expect or expect in html or expect.replace("&", "&amp;") in html):
+                    return True
+        except Exception:
+            pass
+        time.sleep(15)
+    return False
+
+
+def wait_url_ok(url, minutes=10):
+    for _ in range(minutes * 4):
+        try:
+            with urllib.request.urlopen(url, timeout=20) as r:
+                if r.status == 200:
                     return True
         except Exception:
             pass
@@ -166,7 +179,15 @@ def post_threads(p):
     uid, token = os.environ["THREADS_USER_ID"], os.environ["THREADS_TOKEN"]
     if not p["instagram_image"]:  # 沒有圖片時退回文字＋連結卡片
         return _threads_publish(uid, token, {"media_type": "TEXT", "text": p["threads"], "link_attachment": p["url"]})
-    mid = _threads_publish(uid, token, {"media_type": "IMAGE", "image_url": p["instagram_image"], "text": p["threads"]})
+    for attempt in range(3):  # Threads 偶爾抓圖失敗，等一下再試
+        try:
+            mid = _threads_publish(uid, token, {"media_type": "IMAGE", "image_url": p["instagram_image"], "text": p["threads"]})
+            break
+        except Exception as e:
+            if attempt == 2:
+                raise
+            print(f"  Threads 抓圖失敗，60 秒後重試：{e}")
+            time.sleep(60)
     try:  # 文章連結放在第一則回覆（需要 threads_manage_replies 權限）
         _threads_publish(uid, token, {"media_type": "TEXT", "text": p["url"], "reply_to_id": mid})
     except Exception as e:
@@ -180,15 +201,6 @@ def post_instagram(p):
     GRAPH_IG = GRAPH_FB if token.startswith("EAA") else globals()["GRAPH_IG"]
     if not p["instagram_image"]:
         raise RuntimeError("沒有可用的圖片，IG 必須附圖")
-    if p["ig_image"] != p["instagram_image"]:  # 裁切圖剛推上去，等網站部署好
-        for _ in range(40):
-            try:
-                with urllib.request.urlopen(p["ig_image"], timeout=20) as r:
-                    if r.status == 200:
-                        break
-            except Exception:
-                pass
-            time.sleep(15)
     for attempt in range(3):  # Instagram 偶爾抓圖失敗，等一下再試
         try:
             c = http("POST", f"{GRAPH_IG}/{uid}/media",
@@ -249,6 +261,9 @@ def main(argv):
             for k in ("facebook", "threads", "instagram", "instagram_image", "x"):
                 print(f"--- {k} ---\n{p[k]}")
             continue
+        for u in {p["instagram_image"], p["ig_image"]}:  # 本站的社群照片剛推上去，等部署好
+            if u and "truecourse.tw/" in u:
+                wait_url_ok(u)
         if not wait_until_live(p["url"], expect=p["og_image"]):
             print("文章 10 分鐘內沒有上線，略過這篇")
             failed = True
