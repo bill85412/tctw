@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261210-taic-airbus-fire-switch-engine-shutdown-card.jpg"
+share_image: "/assets/img/social/20261210-taic-airbus-fire-switch-engine-shutdown-card.jpg"
 title: "空巴火警開關恐自行關掉引擎 紐西蘭籲更換有風險開關"
 slug: 20261210-taic-airbus-fire-switch-engine-shutdown
 section: news
 category: safety
 date: 2026-12-10 07:57:18 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261210-taic-airbus-fire-switch-engine-shutdown.jpg"
-image: "/assets/img/covers/20261210-taic-airbus-fire-switch-engine-shutdown.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg/1280px-Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg/1280px-Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg"
 excerpt: "紐西蘭運輸事故調查委員會公布最終報告，認定紐西蘭航空一架 A320neo 2024 年在巡航途中單發停車，幾乎可確定是引擎火警開關自行彈出所致。全球有 13,651 架空巴飛機裝有同款設計的開關。"
 description: "紐西蘭航空 A320neo 引擎空中停車調查出爐，TAIC 認定火警開關自行彈出，籲 EASA 要求更換有風險的開關，全球 13,651 架空中巴士飛機採用同款設計。"
 photo_query: "Air New Zealand A320-271N|Air New Zealand A320neo|Air New Zealand A320"
@@ -25,6 +27,8 @@ social: |
 social_x: "紐西蘭調查：紐航 A320neo 空中停車，幾乎可確定是火警開關自行彈出，全球 13,651 架空巴飛機裝有同款設計 #空中巴士 #飛航安全"
 ---
 紐西蘭運輸事故調查委員會（TAIC, Transport Accident Investigation Commission）12 月 10 日（星期四）公布最終報告，認定紐西蘭航空（Air New Zealand）一架空中巴士 A320neo 2024 年在巡航途中一具引擎停止運轉，「幾乎可確定」是駕駛艙內的引擎火警開關自行彈出所致。全球有 13,651 架空巴飛機裝有同款設計的開關，TAIC 呼籲歐洲航空安全總署（EASA）找出有風險的開關，並要求業者盡快更換。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg/1280px-Air_New_Zealand_%28ZK-NHA%29_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg" alt="紐西蘭航空空中巴士 A320 系列客機" loading="lazy"><figcaption>紐西蘭航空空中巴士 A320 系列客機（資料照，2025 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Air_New_Zealand_(ZK-NHA)_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg">Bidgee / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/au/deed.en">CC BY-SA 3.0 au</a></figcaption></figure>
 
 ## 36,000 呎高空失去一具引擎
 
