@@ -69,6 +69,35 @@ def absolute(u):
     return u if u.startswith("http") else SITE + (u if u.startswith("/") else "/" + u)
 
 
+def article_plaintext(body):
+    """把文章內文轉成社群用的純文字：小標題改成【】、拿掉照片／圖表／影片／嵌入貼文，
+    連結只留文字，「資料來源」改成一行媒體名稱。"""
+    body = re.sub(r"<figure.*?</figure>", "", body, flags=re.S)
+    body = re.sub(r"\{%.*?%\}", "", body, flags=re.S)
+    parts = re.split(r"^##\s*資料來源\s*$", body, maxsplit=1, flags=re.M)
+    main, src = parts[0], (parts[1] if len(parts) > 1 else "")
+    main = re.sub(r"^#{2,4}\s*(.+?)\s*$", r"【\1】", main, flags=re.M)
+    main = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", main)
+    main = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", main)
+    main = re.sub(r"<[^>]+>", "", main)
+    main = re.sub(r"\*\*(.+?)\*\*", r"\1", main)
+    main = re.sub(r"^\s*[-*]\s+", "・", main, flags=re.M)
+    main = re.sub(r"\n{3,}", "\n\n", main).strip()
+    names = []
+    for m in re.finditer(r"\[([^\]]+)\]\(", src):
+        n = re.split(r"[：:｜|—–-]", m.group(1))[0].strip()
+        if n and n not in names:
+            names.append(n)
+    if names:
+        main += "\n\n資料來源：" + "、".join(names[:6])
+    return main
+
+
+def hashtags_of(social):
+    tags = [ln.strip() for ln in (social or "").splitlines() if ln.strip().startswith("#")]
+    return tags[-1] if tags else ""
+
+
 def build_posts(path):
     fm, body = parse_front_matter(path)
     url = article_url(path, fm)
@@ -89,13 +118,30 @@ def build_posts(path):
     # Instagram／FB 抓不到 thumb.wikimedia.org 的圖，一律換成 upload.wikimedia.org（同一張圖）
     if img:
         img = img.split("?")[0].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
+    # 社群貼文寫完整文章：標題 → 全文 → hashtag → 照片出處（連結放留言）
+    full = article_plaintext(body)
+    tags = hashtags_of(fm.get("social"))
+    tag_line = f"\n\n{tags}" if tags else ""
+    long_post = f"{fm.get('title', '')}\n\n{full}{tag_line}{credit_line}"
+    ig_tail = f"{tag_line}{credit_line}"
+    ig_body = f"{fm.get('title', '')}\n\n{full}"
+    if len(ig_body) + len(ig_tail) > 2150:  # IG 說明文字上限 2,200 字
+        more = "\n\n（完整文章請點個人檔案連結）"
+        cut = ig_body[:2150 - len(ig_tail) - len(more)]
+        cut = cut[:cut.rfind("\n")] if "\n" in cut[-400:] else cut
+        ig_body = cut.rstrip() + more
+    else:
+        ig_body += "\n\n完整文章與資料來源：truecourse.tw（個人檔案連結）"
     return {
         "url": url,
-        # FB：照片貼文（文字＋照片），文章連結放在第一則留言
-        "facebook": text + credit_line,
-        # Threads：照片貼文（文字＋照片），文章連結放在第一則回覆；上限 500 字
+        "title": fm.get("title", ""),
+        "credit": credit,
+        # FB：圖卡＋完整文章，文章連結放在第一則留言
+        "facebook": long_post,
+        # Threads：圖卡＋摘要（500 字上限），完整文章放在第一則回覆的「附加文字」（上限 1 萬字），連結也在那裡
         "threads": text[:500 - len(credit_line)] + credit_line,
-        "instagram": f"{text}\n\n完整文章：truecourse.tw（個人檔案連結）{credit_line}"[:2150],
+        "threads_full": f"{fm.get('title', '')}\n\n{full}"[:9900],
+        "instagram": ig_body + ig_tail,
         # 社群照片：優先用 scripts/ig_image.py 存到本站的副本（Meta 常抓不到 Wikimedia 的圖）
         "instagram_image": absolute(fm.get("share_image")) or img,
         # IG 只接受 4:5～1.91:1，比例不合時另裁一張，只給 IG 用
@@ -188,10 +234,16 @@ def post_threads(p):
                 raise
             print(f"  Threads 抓圖失敗，60 秒後重試：{e}")
             time.sleep(60)
-    try:  # 文章連結放在第一則回覆（需要 threads_manage_replies 權限）
-        _threads_publish(uid, token, {"media_type": "TEXT", "text": p["url"], "reply_to_id": mid})
+    try:  # 第一則回覆：完整文章（附加文字）＋網站連結（需要 threads_manage_replies 權限）
+        _threads_publish(uid, token, {
+            "media_type": "TEXT", "text": f"完整報導：{p['url']}", "reply_to_id": mid,
+            "text_attachment": json.dumps({"plaintext": p["threads_full"]}, ensure_ascii=False)})
     except Exception as e:
-        print(f"  Threads 回覆連結失敗（貼文已發出，請確認權杖有 threads_manage_replies 權限）：{e}")
+        print(f"  Threads 附加全文失敗，改只回覆連結：{e}")
+        try:
+            _threads_publish(uid, token, {"media_type": "TEXT", "text": p["url"], "reply_to_id": mid})
+        except Exception as e2:
+            print(f"  Threads 回覆連結失敗（貼文已發出，請確認權杖有 threads_manage_replies 權限）：{e2}")
     return mid
 
 

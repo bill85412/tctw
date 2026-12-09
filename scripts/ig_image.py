@@ -1,4 +1,6 @@
-"""把社群貼文要用的照片下載一份放到本站（assets/img/social/），FB／Threads／IG 都改抓本站的圖。
+"""把文章照片下載下來，做成社群圖卡（scripts/make_card.py，1080×1350）放到本站，
+FB／Threads／IG 都發這張圖卡。做圖卡失敗時，退回只存照片本身。
+另一個原因：Meta 的伺服器常常抓不到 Wikimedia 的圖片，放在本站比較穩。
 原因：Meta 的伺服器常常抓不到 Wikimedia 的圖片（Threads、IG 會回「無法從這個網址擷取」）。
 
 - <slug>.jpg     ：社群照片（寬度最多 1440px），front matter 寫入 share_image，FB／Threads 用
@@ -46,6 +48,18 @@ def process(path):
         return False
     slug = os.path.splitext(os.path.basename(path))[0]
     os.makedirs("assets/img/social", exist_ok=True)
+    try:  # 社群圖卡（4:5，IG 也直接能用）
+        from make_card import make_card
+        card = f"assets/img/social/{slug}-card.jpg"
+        make_card(fm, im, card, credit=build_posts(path)["credit"])
+        text = open(path, encoding="utf-8").read()
+        text = set_field(text, "share_image", "/" + card)
+        text = set_field(text, "ig_image", "/" + card)
+        open(path, "w", encoding="utf-8").write(text)
+        print(f"{path}：社群圖卡 → {card}")
+        return True
+    except Exception as e:
+        print(f"{path}：圖卡製作失敗（{e}），改用照片")
     out = f"assets/img/social/{slug}.jpg"
     shrink(im).save(out, "JPEG", quality=88)
     text = open(path, encoding="utf-8").read()
