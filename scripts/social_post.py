@@ -121,6 +121,8 @@ def build_posts(path):
     # 社群貼文寫完整文章：（標題）→ 全文 → hashtag → 照片出處（連結放留言）
     # 有圖卡時標題已經在圖卡上，貼文就不再寫標題；資料來源只放在網站文章
     has_card = "-card.jpg" in (fm.get("share_image") or "")
+    if has_card:  # 圖卡上已經印了照片出處，貼文就不再重複
+        credit_line = ""
     head = "" if has_card else f"{fm.get('title', '')}\n\n"
     full = article_plaintext(body, with_sources=False)
     tags = hashtags_of(fm.get("social"))
