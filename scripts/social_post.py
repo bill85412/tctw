@@ -69,7 +69,7 @@ def absolute(u):
     return u if u.startswith("http") else SITE + (u if u.startswith("/") else "/" + u)
 
 
-def article_plaintext(body):
+def article_plaintext(body, with_sources=True):
     """把文章內文轉成社群用的純文字：小標題改成【】、拿掉照片／圖表／影片／嵌入貼文，
     連結只留文字，「資料來源」改成一行媒體名稱。"""
     body = re.sub(r"<figure.*?</figure>", "", body, flags=re.S)
@@ -88,7 +88,7 @@ def article_plaintext(body):
         n = re.split(r"[：:｜|—–-]", m.group(1))[0].strip()
         if n and n not in names:
             names.append(n)
-    if names:
+    if names and with_sources:
         main += "\n\n資料來源：" + "、".join(names[:6])
     return main
 
@@ -122,7 +122,8 @@ def build_posts(path):
     full = article_plaintext(body)
     tags = hashtags_of(fm.get("social"))
     tag_line = f"\n\n{tags}" if tags else ""
-    long_post = f"{fm.get('title', '')}\n\n{full}{tag_line}{credit_line}"
+    # FB 不放資料來源（資料來源留在網站文章裡）
+    long_post = f"{fm.get('title', '')}\n\n{article_plaintext(body, with_sources=False)}{tag_line}{credit_line}"
     ig_tail = f"{tag_line}{credit_line}"
     ig_body = f"{fm.get('title', '')}\n\n{full}"
     if len(ig_body) + len(ig_tail) > 2150:  # IG 說明文字上限 2,200 字
@@ -138,9 +139,8 @@ def build_posts(path):
         "credit": credit,
         # FB：圖卡＋完整文章，文章連結放在第一則留言
         "facebook": long_post,
-        # Threads：圖卡＋摘要（500 字上限），完整文章放在第一則回覆的「附加文字」（上限 1 萬字），連結也在那裡
+        # Threads：圖卡＋social 摘要（500 字上限），文章連結放在第一則回覆
         "threads": text[:500 - len(credit_line)] + credit_line,
-        "threads_full": f"{fm.get('title', '')}\n\n{full}"[:9900],
         "instagram": ig_body + ig_tail,
         # 社群照片：優先用 scripts/ig_image.py 存到本站的副本（Meta 常抓不到 Wikimedia 的圖）
         "instagram_image": absolute(fm.get("share_image")) or img,
@@ -234,16 +234,10 @@ def post_threads(p):
                 raise
             print(f"  Threads 抓圖失敗，60 秒後重試：{e}")
             time.sleep(60)
-    try:  # 第一則回覆：完整文章（附加文字）＋網站連結（需要 threads_manage_replies 權限）
-        _threads_publish(uid, token, {
-            "media_type": "TEXT", "text": f"完整報導：{p['url']}", "reply_to_id": mid,
-            "text_attachment": json.dumps({"plaintext": p["threads_full"]}, ensure_ascii=False)})
+    try:  # 文章連結放在第一則回覆（需要 threads_manage_replies 權限）
+        _threads_publish(uid, token, {"media_type": "TEXT", "text": p["url"], "reply_to_id": mid})
     except Exception as e:
-        print(f"  Threads 附加全文失敗，改只回覆連結：{e}")
-        try:
-            _threads_publish(uid, token, {"media_type": "TEXT", "text": p["url"], "reply_to_id": mid})
-        except Exception as e2:
-            print(f"  Threads 回覆連結失敗（貼文已發出，請確認權杖有 threads_manage_replies 權限）：{e2}")
+        print(f"  Threads 回覆連結失敗（貼文已發出，請確認權杖有 threads_manage_replies 權限）：{e}")
     return mid
 
 
