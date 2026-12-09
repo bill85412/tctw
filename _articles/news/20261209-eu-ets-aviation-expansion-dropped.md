@@ -5,8 +5,8 @@ section: news
 category: reg
 date: 2026-12-09 09:44:08 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-eu-ets-aviation-expansion-dropped.jpg"
-image: "/assets/img/covers/20261209-eu-ets-aviation-expansion-dropped.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg/1280px-Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg/1280px-Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg"
 excerpt: "路透與彭博報導，歐盟輪值主席國愛爾蘭在碳交易制度修法的妥協文本中，刪除將距法蘭克福 5,000 公里內國際航線納入碳排放付費的規定。"
 description: "歐盟碳交易制度（EU ETS）修法，輪值主席國愛爾蘭妥協文本擬刪除擴大納管國際航班，杜拜、伊斯坦堡等航線可望不必為碳排付費，環境部長 12 月 11 日開會。"
 photo_query: "Lufthansa Airbus A320neo|Frankfurt Airport Lufthansa|Lufthansa Airbus A320"
@@ -23,6 +23,8 @@ social_x: "歐盟碳交易擴大至國際航班恐喊卡：輪值主席國愛爾
 ---
 
 歐盟碳排放交易制度（EU ETS, Emissions Trading System）原本準備擴大到部分歐洲以外的國際航線，現在可能喊卡。路透社與彭博社 12 月 8 日（星期二）分別報導，兩家媒體取得的妥協文本顯示，目前擔任歐盟理事會輪值主席國的愛爾蘭，已把擴大航空業納管範圍的條文從碳交易制度修法中刪除。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg/1280px-Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_%28Unna%29.jpg" alt="漢莎航空空中巴士 A320neo" loading="lazy"><figcaption>漢莎航空空中巴士 A320neo（資料照，2026 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_A320NEO_Lufthansa_100_Years_-_D-AIND_(Unna).jpg">Mees Jansen / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 原提案：杜拜、伊斯坦堡航線將納入
 
