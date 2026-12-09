@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261210-american-aa1049-engine-failure-dfw-card.jpg"
+share_image: "/assets/img/social/20261210-american-aa1049-engine-failure-dfw-card.jpg"
 title: "美航 737-800 通報引擎故障 發 Mayday 後安降達拉斯"
 slug: 20261210-american-aa1049-engine-failure-dfw
 section: news
