@@ -1,7 +1,7 @@
 """社群圖卡（1080×1350，4:5，FB／Threads／IG 通用）。
 
 版面：上方實拍照片（漸層融入深藍底），左上分類標籤、右上 logo；
-下方大標題（第二行金色）、副標、最多 3 個重點數字，底部品牌列與照片出處。
+下方大標題（第二行金色）、副標、最多 3 個重點數字，底部照片出處與日期。
 
 文章 front matter 可選欄位（自動寫新聞的流程會填）：
   card_title:    "第一行｜第二行"   圖卡大標，用 ｜ 分行，每行約 12 字內；沒填就用 title
@@ -125,7 +125,7 @@ def make_card(fm, photo, out_path, credit=""):
     sub = (fm.get("card_subtitle") or "").strip()
 
     # 由下往上排：底部品牌列 → 重點數字 → 副標 → 標題
-    y_footer = H - 110
+    y_footer = H - 80
     y = y_footer - 40
     if points:
         y -= 170
@@ -162,20 +162,20 @@ def make_card(fm, photo, out_path, credit=""):
             d.text((x0 + 22, y_points + 22), num, font=nf, fill=GOLD_B)
             d.text((x0 + 22, y_points + 104), cap[:14], font=cf, fill=DIM)
 
-    # 底部品牌列：左邊品牌與日期，下一行照片出處
+    # 底部：左邊照片出處、右邊日期
     d.line((PAD, y_footer - 18, W - PAD, y_footer - 18), fill=(40, 62, 92), width=2)
-    bf = heavy(30)
-    d.text((PAD, y_footer + 18), "真航線 TRUE COURSE", font=bf, fill=GOLD, anchor="lm")
     date = str(fm.get("date", ""))[:10].replace("-", ".")
-    d.text((W - PAD, y_footer + 18), date, font=regular(26), fill=DIM, anchor="rm")
+    df = regular(26)
+    d.text((W - PAD, y_footer + 30), date, font=df, fill=DIM, anchor="rm")
     if credit:
-        cf2 = regular(21)
+        cf2 = regular(22)
+        room = W - 2 * PAD - d.textlength(date, font=df) - 30
         c = credit
-        while d.textlength(c, font=cf2) > W - 2 * PAD and len(c) > 10:
+        while d.textlength(c, font=cf2) > room and len(c) > 10:
             c = c[:-2]
         if c != credit:
             c = c.rstrip("，, ") + "…"
-        d.text((PAD, y_footer + 64), c, font=cf2, fill=DIM, anchor="lm")
+        d.text((PAD, y_footer + 30), c, font=cf2, fill=DIM, anchor="lm")
 
     card.save(out_path, "JPEG", quality=90)
     return out_path
