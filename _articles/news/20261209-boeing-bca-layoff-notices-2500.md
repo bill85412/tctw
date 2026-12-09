@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261209-boeing-bca-layoff-notices-2500-card.jpg"
+share_image: "/assets/img/social/20261209-boeing-bca-layoff-notices-2500-card.jpg"
 title: "波音民機部門 9 日起發裁員通知 約 2,500 職位受影響"
 slug: 20261209-boeing-bca-layoff-notices-2500
 section: news
 category: industry
 date: 2026-12-09 21:51:45 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-boeing-bca-layoff-notices-2500.jpg"
-image: "/assets/img/covers/20261209-boeing-bca-layoff-notices-2500.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Boeing_Company%2C_N7201S%2C_Boeing_737-7_MAX_%2830416417438%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Boeing_Company%2C_N7201S%2C_Boeing_737-7_MAX_%2830416417438%29.jpg"
 excerpt: "路透社報導，波音計畫在美國時間 12 月 9 日開始對民用飛機部門員工發出裁員通知，落實 11 月宣布、透過裁員與自然離職縮減約 5% 人力的計畫，約 2,500 個職位受影響。"
 description: "波音民用飛機集團 9 日起發出裁員通知，透過裁員與自然離職縮減約 5%、約 2,500 個職位；737 MAX 增產受倫頓機翼與威奇托機身瓶頸拖累，月產量仍低於 47 架目標。"
 photo_query: "Boeing Company 737-7 MAX|Boeing 737 MAX Renton|Boeing 737 MAX Boeing Field"
@@ -26,6 +28,8 @@ social_x: "波音民機部門 9 日起發出裁員通知，透過裁員與自然
 ---
 
 路透社（Reuters）報導，波音（Boeing）計畫在美國時間 12 月 9 日（週三）開始對旗下民用飛機集團（BCA, Boeing Commercial Airplanes）員工發出裁員通知。這是波音 11 月宣布的人力縮減計畫的一部分：民用飛機部門將透過裁員與自然離職，減少約 5% 人力，約 2,500 個職位。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Boeing_Company%2C_N7201S%2C_Boeing_737-7_MAX_%2830416417438%29.jpg" alt="波音 737 MAX" loading="lazy"><figcaption>波音 737 MAX（資料照，2018 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Boeing_Company,_N7201S,_Boeing_737-7_MAX_(30416417438).jpg">Anna Zvereva from Tallinn, Estonia / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 波音拒絕說明裁員會集中在哪些地點，也沒有回答生產線職位是否會受到保護。路透社引述工會發言人說法指出，波音已告知工程師工會，裁員可能落在民用飛機部門的任何一個廠區；公司不會提供自願離職或優退方案，也沒有排除未來再裁員的可能。
 
