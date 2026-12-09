@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 10:45:09 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-delta-dl581-augusta-diversion-17-hours.jpg"
-image: "/assets/img/covers/20261209-delta-dl581-augusta-diversion-17-hours.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg/1280px-Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg/1280px-Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg"
 excerpt: "達美航空阿魯巴飛亞特蘭大的 DL581 班機 12 月 6 日因惡劣天候轉降喬治亞州奧古斯塔，兩批組員先後超過值勤時間上限，旅客在地面受困超過 17 小時，達美已向旅客致歉。"
 description: "達美航空 DL581 阿魯巴—亞特蘭大班機因天候轉降奧古斯塔區域機場，組員接連超過值勤時間上限，旅客受困逾 17 小時，機長錄影致歉，達美稱原因是天候與組員調度。"
 photo_query: "Delta Air Lines Boeing 737|Delta Air Lines Airbus A321|Delta Air Lines Airbus A320"
@@ -23,6 +23,8 @@ social_x: "達美航空 DL581 因天候轉降奧古斯塔，組員接連超時�
 ---
 
 達美航空（Delta Air Lines）一架從加勒比海阿魯巴（Aruba）飛往亞特蘭大的班機，12 月 6 日星期日晚間因惡劣天候轉降喬治亞州奧古斯塔區域機場（Augusta Regional Airport，AGS），之後兩批組員先後超過值勤時間上限，旅客在奧古斯塔受困超過 17 小時，直到 7 日星期一下午才抵達亞特蘭大。達美事後已向旅客致歉。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg/1280px-Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg" alt="達美航空客機" loading="lazy"><figcaption>達美航空客機（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Boeing_737-900ER_-_Delta_Air_Lines_-_N812DZ.jpg">Oleg Yunakov / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 天候轉降後一路延誤
 
