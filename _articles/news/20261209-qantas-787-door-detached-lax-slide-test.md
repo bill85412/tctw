@@ -5,8 +5,8 @@ section: news
 category: safety
 date: 2026-12-09 11:50:32 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-qantas-787-door-detached-lax-slide-test.jpg"
-image: "/assets/img/covers/20261209-qantas-787-door-detached-lax-slide-test.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg/1280px-Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg/1280px-Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg"
 excerpt: "澳洲航空一架波音 787-9（VH-ZNB）12 月 4 日在洛杉磯國際機場進行定期維修時，在緊急逃生滑梯測試中一扇艙門脫離鉸鏈，澳航證實沒有人受傷。加上另外兩架已在停場，澳航 14 架 787 有 3 架無法執行任務。"
 description: "澳洲航空波音 787-9 VH-ZNB 在洛杉磯機場定期維修、測試緊急逃生滑梯時艙門脫落，無人受傷；另有兩架 787 因維修與雷擊停場，澳航 787 機隊約兩成暫停服勤。"
 photo_query: "VH-ZNB|Qantas Boeing 787-9|Qantas 787-9|Qantas Boeing 787"
@@ -23,6 +23,8 @@ social_x: "澳航 787-9 在洛杉磯維修測試逃生滑梯時艙門脫落，�
 ---
 
 澳洲航空（Qantas）一架波音 787-9 夢幻客機（註冊編號 VH-ZNB），12 月 4 日星期五在美國洛杉磯國際機場（LAX）進行定期維修時，在緊急逃生滑梯測試過程中一扇艙門脫離鉸鏈。澳航證實這扇艙門是在定期維修中受損，當時機上沒有乘客，也沒有人受傷。這起事件的畫面隨後在社群媒體上流傳。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg/1280px-Qantas_%28VH-ZNB%29_Boeing_787-9_Dreamliner_departing_Sydney_Airport_%283%29.jpg" alt="澳洲航空波音 787-9" loading="lazy"><figcaption>澳洲航空波音 787-9（資料照，2024 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Qantas_(VH-ZNB)_Boeing_787-9_Dreamliner_departing_Sydney_Airport_(3).jpg">Bidgee / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/au/deed.en">CC BY-SA 3.0 au</a></figcaption></figure>
 
 ## 測試滑梯時艙門脫離
 
