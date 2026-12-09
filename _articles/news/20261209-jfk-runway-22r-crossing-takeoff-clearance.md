@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261209-jfk-runway-22r-crossing-takeoff-clearance-card.jpg"
+share_image: "/assets/img/social/20261209-jfk-runway-22r-crossing-takeoff-clearance-card.jpg"
 title: "紐約甘迺迪機場同一跑道 塔台約 22 秒內准穿越又准起飛"
 slug: 20261209-jfk-runway-22r-crossing-takeoff-clearance
 section: news
