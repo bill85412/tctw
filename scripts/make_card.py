@@ -164,7 +164,7 @@ def card_frame(fm, photo, credit):
     lines = [x.strip() for x in re.split(r"[｜|\n]", raw) if x.strip()]
     tf, tlines = fit_title(d, lines, W - 2 * PAD)
     lh = int(tf.size * 1.22)
-    y = 96
+    y = 110
     for i, ln in enumerate(tlines):
         color = GOLD_B if (len(tlines) > 1 and i == len(tlines) - 1) else WHITE
         d.text((PAD, y + i * lh), ln, font=tf, fill=color)
@@ -176,8 +176,10 @@ def card_frame(fm, photo, credit):
         sf = regular(40)
         sub_lines = _wrap_at(d, _tokens(sub), sf, W - 2 * PAD)[:2]
         sub_h = len(sub_lines) * 58 + 40
-    ph_h = yf - 50 - sub_h - y
     pw = W - 2 * PAD
+    avail = yf - 50 - sub_h - y
+    ph_h = min(avail, int(pw / max(1.3, min(photo.width / photo.height, 1.6))))  # 盡量貼近原照片比例，少裁切
+    y += (avail - ph_h) // 2
     ph = cover(photo.convert("RGB"), pw, ph_h)
     mask = Image.new("L", (pw, ph_h), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, pw, ph_h), radius=24, fill=255)
