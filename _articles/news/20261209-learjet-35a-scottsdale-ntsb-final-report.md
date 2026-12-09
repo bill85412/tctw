@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261209-learjet-35a-scottsdale-ntsb-final-report-card.jpg"
+share_image: "/assets/img/social/20261209-learjet-35a-scottsdale-ntsb-final-report-card.jpg"
 title: "NTSB：Learjet 35A 起落架插銷未裝到位釀死亡事故"
 slug: 20261209-learjet-35a-scottsdale-ntsb-final-report
 section: news
 category: safety
 date: 2026-12-09 20:48:22 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-learjet-35a-scottsdale-ntsb-final-report.jpg"
-image: "/assets/img/covers/20261209-learjet-35a-scottsdale-ntsb-final-report.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Learjet_35A.jpg/1280px-Learjet_35A.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Learjet_35A.jpg/1280px-Learjet_35A.jpg"
 excerpt: "美國 NTSB 公布 2025 年 2 月亞利桑那州斯科茨代爾機場 Learjet 35A 事故最終報告，認定維修技師安裝左主起落架後耳軸插銷不當，導致起落架在降落時失效，機長罹難。"
 description: "NTSB 公布斯科茨代爾機場 Learjet 35A 事故最終報告：起落架後耳軸插銷未裝到位、維修紀錄不全，飛機帶著隱患持續飛行數個月，約 1,883 架 Learjet 受影響。"
 photo_query: "Learjet 35A|Learjet 35"
@@ -25,6 +27,8 @@ social: |
 social_x: "NTSB 公布斯科茨代爾 Learjet 35A 事故報告：左主起落架插銷沒裝到位，降落時失效撞上灣流，機長罹難 #飛航安全 #NTSB"
 ---
 美國國家運輸安全委員會（NTSB, National Transportation Safety Board）12 月 8 日（星期二）公布 2025 年 2 月亞利桑那州斯科茨代爾（Scottsdale）機場 Learjet 35A 事故的最終報告。NTSB 認定，事故是維修技師安裝左主起落架後耳軸插銷（aft trunnion pin）不當所致：插銷沒有推到定位，固定螺栓因此沒有穿過插銷，起落架在降落時失效，飛機失控衝出跑道，撞上一架停放的灣流 G200，機長罹難。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Learjet_35A.jpg/1280px-Learjet_35A.jpg" alt="Learjet 35A 商務噴射機" loading="lazy"><figcaption>Learjet 35A 商務噴射機（資料照，2026 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Learjet_35A.jpg">Rjcastillo / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 這架飛機屬於美國重金屬樂團克魯小丑（Mötley Crüe）主唱文斯尼爾（Vince Neil）。尼爾本人當時不在機上，但他當時的女友與一名友人在機上。
 
