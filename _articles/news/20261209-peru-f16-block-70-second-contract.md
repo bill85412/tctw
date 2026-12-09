@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261209-peru-f16-block-70-second-contract-card.jpg"
+share_image: "/assets/img/social/20261209-peru-f16-block-70-second-contract-card.jpg"
 title: "秘魯再簽 12 架 F-16 Block 70 合約 戰機採購增至 24 架"
 slug: 20261209-peru-f16-block-70-second-contract
 section: news
