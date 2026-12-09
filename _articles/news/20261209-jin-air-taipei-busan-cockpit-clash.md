@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261209-jin-air-taipei-busan-cockpit-clash-card.jpg"
+share_image: "/assets/img/social/20261209-jin-air-taipei-busan-cockpit-clash-card.jpg"
 title: "真航空台北飛釜山班機 機長副機長駕駛艙起衝突"
 slug: 20261209-jin-air-taipei-busan-cockpit-clash
 section: news
 category: safety
 date: 2026-12-09 22:49:45 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-jin-air-taipei-busan-cockpit-clash.jpg"
-image: "/assets/img/covers/20261209-jin-air-taipei-busan-cockpit-clash.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg/1280px-%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg/1280px-%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg"
 excerpt: "南韓廉航真航空一架從台北飛往釜山、載有 187 名旅客的班機，據韓媒報導在下降接近金海機場時，機長與副機長在駕駛艙內發生肢體衝突。真航空證實雙方有衝突，相關組員落地後即被隔離並排除班表，公司正在調查。"
 description: "南韓真航空台北飛釜山班機傳機長與副機長在駕駛艙發生肢體衝突，機上 187 名旅客，飛機安全降落金海機場；真航空證實有衝突並展開調查，相關組員已停飛。"
 photo_query: "Jin Air Boeing 737|Jin Air 737|Jin Air"
@@ -26,6 +28,8 @@ social_x: "真航空台北飛釜山班機傳機長與副機長在駕駛艙起衝
 ---
 
 南韓廉價航空真航空（Jin Air）一架從台北飛往釜山的班機，傳出機長與副機長在駕駛艙內發生肢體衝突。根據南韓 JTBC 與多家韓國媒體報導，這班飛機於 12 月 5 日從台北起飛，機上載有 187 名旅客，衝突發生在飛機下降到約 8,000 呎（約 2,400 公尺）、準備降落釜山金海國際機場（PUS）的階段。飛機最後安全落地。真航空證實兩名飛行員之間有衝突，相關組員已停飛，公司正在調查詳細經過。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg/1280px-%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg" alt="真航空波音 737" loading="lazy"><figcaption>真航空波音 737（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(KOR-Incheon)_Jin_Air_Boeing_737_MAX_8_HL8353_@_RKSI_2026-06-04.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 匿名貼文率先爆料
 
