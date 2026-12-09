@@ -1,12 +1,13 @@
 ---
+share_image: "/assets/img/social/20261209-united-ua875-fairbanks-diversion.jpg"
 title: "聯合航空飛羽田班機轉降費爾班克斯 旅客折返舊金山"
 slug: 20261209-united-ua875-fairbanks-diversion
 section: news
 category: safety
 date: 2026-12-09 13:53:12 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-united-ua875-fairbanks-diversion.jpg"
-image: "/assets/img/covers/20261209-united-ua875-fairbanks-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/6/60/United_Airlines%2C_N223UA%2C_Boeing_777-222_ER_%2849597546542%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/United_Airlines%2C_N223UA%2C_Boeing_777-222_ER_%2849597546542%29.jpg"
 excerpt: "聯合航空舊金山飛東京羽田的 UA875 班機 12 月 8 日據報在太平洋上空宣告緊急狀況，轉降地點從安克拉治、King Salmon 一路改到費爾班克斯，組員超過值勤時間上限，旅客最後被送回舊金山。"
 description: "聯合航空 UA875 舊金山—東京羽田班機宣告緊急狀況，波音 777-200 兩度更換轉降機場後降落阿拉斯加費爾班克斯，原因未公布，旅客改搭替代班機返回舊金山。"
 photo_query: "United Airlines Boeing 777-222|United Airlines Boeing 777-200|United Airlines Boeing 777"
@@ -23,6 +24,8 @@ social_x: "聯合航空 UA875 舊金山飛羽田班機宣告緊急狀況，兩�
 ---
 
 聯合航空（United Airlines）一架從舊金山（SFO）飛往東京羽田（HND）的 UA875 班機，12 月 8 日星期二（美國時間）據報在太平洋上空宣告緊急狀況後折返北美，轉降地點先後從阿拉斯加安克拉治（Anchorage）改到 King Salmon，最後在當地時間下午約 3 點 41 分降落阿拉斯加內陸的費爾班克斯（Fairbanks，FAI）。聯合航空至今沒有說明緊急狀況的原因。由於機組員之後超過法定值勤時間，旅客沒有繼續飛往日本，而是改搭替代班機回到舊金山。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/6/60/United_Airlines%2C_N223UA%2C_Boeing_777-222_ER_%2849597546542%29.jpg" alt="聯合航空波音 777-200" loading="lazy"><figcaption>聯合航空波音 777-200（資料照，2020 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:United_Airlines,_N223UA,_Boeing_777-222_ER_(49597546542).jpg">Anna Zvereva from Tallinn, Estonia / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 轉降地點兩度更換
 
