@@ -42,13 +42,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/find_photo.py ${{ steps.files.outputs.list }} | tee photo.log
-          # Instagram 只接受 4:5～1.91:1，比例不合時裁切一張 IG 專用圖
-          pip install -q pillow && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
+          # 做社群圖卡（需要中文字型），存到 assets/img/social/
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null 2>&1 || true
+          pip install -q pillow matplotlib basemap airportsdata && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
           if git status --porcelain -- _articles assets/img/social | grep -q .; then
             git config user.name "True Course Bot"
             git config user.email "noreply@anthropic.com"
             git add -A -- _articles assets/img
-            git commit -m "自動補上文章照片／Instagram 裁切圖"
+            git commit -m "自動補上文章照片／社群圖卡"
             git pull --rebase --depth=10 origin main || true
             git push origin HEAD:main
             # GITHUB_TOKEN 推送不會自動觸發 Pages，手動要求重新建置
