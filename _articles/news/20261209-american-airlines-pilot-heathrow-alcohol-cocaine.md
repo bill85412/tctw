@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261209-american-airlines-pilot-heathrow-alcohol-cocaine-card.jpg"
+share_image: "/assets/img/social/20261209-american-airlines-pilot-heathrow-alcohol-cocaine-card.jpg"
 title: "美航機長酒後報到希斯洛 身藏古柯鹼判緩刑"
 slug: 20261209-american-airlines-pilot-heathrow-alcohol-cocaine
 section: news
