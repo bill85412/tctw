@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 14:52:23 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-southwest-737-max-7-schedule.jpg"
-image: "/assets/img/covers/20261209-southwest-737-max-7-schedule.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg/1280px-Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg/1280px-Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg"
 excerpt: "西南航空內部備忘錄指出，737 MAX 7 已首度排進對外公布的班表；首架飛機最快 12 月 14 日交機，但首航日期仍未公布。"
 description: "西南航空將波音 737 MAX 7 首度排進對外班表，首架最快 12 月 14 日交機、目標 2027 年春季載客；MAX 7 原訂 2019 年投入服務，延宕近 8 年。"
 photo_query: "Southwest Airlines 737-7 MAX|Southwest 737-7 MAX|Southwest Airlines 737 MAX|Southwest Airlines Boeing 737"
@@ -26,6 +26,8 @@ social_x: "西南航空 737 MAX 7 首度排進對外班表，波音最快 12 月
 ---
 
 美國西南航空（Southwest Airlines）把延宕多年的波音 737 MAX 7 首度排進對外公布的班表。根據航空部落格 View from the Wing 取得、12 月 7 日（星期一）發給員工的內部備忘錄，商務長賈斯汀．瓊斯（Justin Jones）與營運長安德魯．瓦特森（Andrew Watterson）表示，公開班表已經安排多架 MAX 7 每天在公司幾個最大的基地執飛。不過到目前為止，西南航空還沒有接收任何一架 MAX 7，首航日期與航線也還沒公布。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg/1280px-Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg" alt="西南航空波音 737" loading="lazy"><figcaption>西南航空波音 737（資料照，2026 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-8_MAX_N8779Q_landing_at_San_Francisco_January_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 先排在 737-700 的航線上
 
