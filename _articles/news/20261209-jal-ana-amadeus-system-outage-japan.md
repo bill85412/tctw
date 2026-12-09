@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261209-jal-ana-amadeus-system-outage-japan-card.jpg"
+share_image: "/assets/img/social/20261209-jal-ana-amadeus-system-outage-japan-card.jpg"
 title: "日本 5 家航空公司系統故障 日航取消 84 班國內線"
 slug: 20261209-jal-ana-amadeus-system-outage-japan
 section: news
