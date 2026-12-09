@@ -118,21 +118,31 @@ def build_posts(path):
     # Instagram／FB 抓不到 thumb.wikimedia.org 的圖，一律換成 upload.wikimedia.org（同一張圖）
     if img:
         img = img.split("?")[0].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
-    # 社群貼文寫完整文章：標題 → 全文 → hashtag → 照片出處（連結放留言）
-    full = article_plaintext(body)
+    # 社群貼文寫完整文章：（標題）→ 全文 → hashtag → 照片出處（連結放留言）
+    # 有圖卡時標題已經在圖卡上，貼文就不再寫標題；資料來源只放在網站文章
+    has_card = "-card.jpg" in (fm.get("share_image") or "")
+    head = "" if has_card else f"{fm.get('title', '')}\n\n"
+    full = article_plaintext(body, with_sources=False)
     tags = hashtags_of(fm.get("social"))
     tag_line = f"\n\n{tags}" if tags else ""
-    # FB 不放資料來源（資料來源留在網站文章裡）
-    long_post = f"{fm.get('title', '')}\n\n{article_plaintext(body, with_sources=False)}{tag_line}{credit_line}"
+    long_post = f"{head}{full}{tag_line}{credit_line}"
     ig_tail = f"{tag_line}{credit_line}"
-    ig_body = f"{fm.get('title', '')}\n\n{full}"
+    ig_body = f"{head}{full}"
     if len(ig_body) + len(ig_tail) > 2150:  # IG 說明文字上限 2,200 字
         more = "\n\n（完整文章請點個人檔案連結）"
         cut = ig_body[:2150 - len(ig_tail) - len(more)]
         cut = cut[:cut.rfind("\n")] if "\n" in cut[-400:] else cut
         ig_body = cut.rstrip() + more
     else:
-        ig_body += "\n\n完整文章與資料來源：truecourse.tw（個人檔案連結）"
+        ig_body += "\n\n完整文章：truecourse.tw（個人檔案連結）"
+    # Threads：一則貼文只能有一個話題標籤，第一個 #標籤 會被轉成話題（不顯示 #）。
+    # 所以 hashtag 不寫在內文，改用 topic_tag 參數放第一個標籤。
+    th_lines = [ln for ln in text.splitlines() if not ln.strip().startswith("#")]
+    if has_card and th_lines:  # 標題已經在圖卡上
+        th_lines = th_lines[1:]
+    th_text = re.sub(r"\n{3,}", "\n\n", "\n".join(th_lines)).strip()
+    first_tag = tags.split()[0].lstrip("#") if tags else ""
+    first_tag = re.split(r"[\s.&@!?,;:]", first_tag)[0][:50]
     return {
         "url": url,
         "title": fm.get("title", ""),
@@ -140,7 +150,8 @@ def build_posts(path):
         # FB：圖卡＋完整文章，文章連結放在第一則留言
         "facebook": long_post,
         # Threads：圖卡＋social 摘要（500 字上限），文章連結放在第一則回覆
-        "threads": text[:500 - len(credit_line)] + credit_line,
+        "threads": th_text[:500 - len(credit_line)] + credit_line,
+        "threads_topic": first_tag,
         "instagram": ig_body + ig_tail,
         # 社群照片：優先用 scripts/ig_image.py 存到本站的副本（Meta 常抓不到 Wikimedia 的圖）
         "instagram_image": absolute(fm.get("share_image")) or img,
@@ -227,7 +238,10 @@ def post_threads(p):
         return _threads_publish(uid, token, {"media_type": "TEXT", "text": p["threads"], "link_attachment": p["url"]})
     for attempt in range(3):  # Threads 偶爾抓圖失敗，等一下再試
         try:
-            mid = _threads_publish(uid, token, {"media_type": "IMAGE", "image_url": p["instagram_image"], "text": p["threads"]})
+            data = {"media_type": "IMAGE", "image_url": p["instagram_image"], "text": p["threads"]}
+            if p.get("threads_topic"):
+                data["topic_tag"] = p["threads_topic"]
+            mid = _threads_publish(uid, token, data)
             break
         except Exception as e:
             if attempt == 2:
