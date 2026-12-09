@@ -44,7 +44,7 @@ jobs:
           python3 scripts/find_photo.py ${{ steps.files.outputs.list }} | tee photo.log
           # 做社群圖卡（需要中文字型），存到 assets/img/social/
           sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null 2>&1 || true
-          pip install -q pillow matplotlib basemap airportsdata && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
+          pip install -q pillow && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
           if git status --porcelain -- _articles assets/img/social | grep -q .; then
             git config user.name "True Course Bot"
             git config user.email "noreply@anthropic.com"
