@@ -36,6 +36,9 @@ jobs:
             list=$(git diff --name-only --diff-filter=A "${{ github.event.before }}" "${{ github.sha }}" -- '_articles/news/*.md' 2>/dev/null | tr '\n' ' ')
             echo "list=$list" >> "$GITHUB_OUTPUT"
           fi
+      - uses: actions/setup-python@v5   # 用新版 Python，basemap 才有現成套件可裝
+        with:
+          python-version: "3.13"
       - name: 沒有實拍照片的文章，自動從 Wikimedia Commons 補一張
         if: steps.files.outputs.list != ''
         env:
@@ -44,7 +47,10 @@ jobs:
           python3 scripts/find_photo.py ${{ steps.files.outputs.list }} | tee photo.log
           # 做社群圖卡（需要中文字型），存到 assets/img/social/
           sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null 2>&1 || true
-          pip install -q pillow matplotlib basemap airportsdata && python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
+          python -m pip install -q --upgrade pip
+          pip install -q pillow || true
+          pip install -q matplotlib basemap airportsdata || echo "地圖套件安裝失敗，航線圖版型會改用照片版型"
+          python3 scripts/ig_image.py ${{ steps.files.outputs.list }} || true
           if git status --porcelain -- _articles assets/img/social | grep -q .; then
             git config user.name "True Course Bot"
             git config user.email "noreply@anthropic.com"
