@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261209-air-canada-787-10-first-routes-card.jpg"
+share_image: "/assets/img/social/20261209-air-canada-787-10-first-routes-card.jpg"
 title: "加拿大航空 787-10 明年 2 月首航希斯洛 首批 4 條航線曝光"
 slug: 20261209-air-canada-787-10-first-routes
 section: news
 category: industry
 date: 2026-12-09 23:51:23 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-air-canada-787-10-first-routes.jpg"
-image: "/assets/img/covers/20261209-air-canada-787-10-first-routes.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg/1280px-Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg/1280px-Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg"
 excerpt: "加拿大航空排定新機型波音 787-10 的首批航線：2027 年 2 月 19 日起先飛多倫多—倫敦希斯洛，之後陸續投入法蘭克福、東京成田與東京羽田航線。"
 description: "加拿大航空波音 787-10 首批航線出爐，2027 年 2 月 19 日多倫多—倫敦希斯洛首航，再投入法蘭克福、東京成田與羽田航線，全機 332 席、商務艙 42 席附艙門。"
 photo_query: "Air Canada Boeing 787|Air Canada 787|Air Canada"
@@ -27,6 +29,8 @@ social_x: "加拿大航空 787-10 首批航線曝光：2027 年 2 月 19 日首�
 ---
 
 加拿大航空（Air Canada）新機型波音 787-10 的首批航線出爐。根據航線資訊網站 AeroRoutes 12 月 9 日披露的班表資料，加航已排定 787-10 自 2027 年 2 月 19 日起，先投入多倫多皮爾遜機場（YYZ）飛往倫敦希斯洛機場（LHR）的航線，之後陸續加入法蘭克福、東京成田與東京羽田航線。這將是加航第一次使用 787 家族中機身最長的 787-10。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg/1280px-Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_%28YYZ%29_Heading_West.jpg" alt="加拿大航空波音 787" loading="lazy"><figcaption>加拿大航空波音 787（資料照，2026 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_(YYZ)_Heading_West.jpg">Wiki.cullin / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 首航倫敦，再飛法蘭克福
 
