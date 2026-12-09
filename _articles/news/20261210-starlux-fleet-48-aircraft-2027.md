@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261210-starlux-fleet-48-aircraft-2027-card.jpg"
+share_image: "/assets/img/social/20261210-starlux-fleet-48-aircraft-2027-card.jpg"
 title: "星宇機隊明年估達 48 架 再接 5 架 A321、2 架 A350-1000"
 slug: 20261210-starlux-fleet-48-aircraft-2027
 section: news
 category: industry
 date: 2026-12-10 06:50:40 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261210-starlux-fleet-48-aircraft-2027.jpg"
-image: "/assets/img/covers/20261210-starlux-fleet-48-aircraft-2027.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg"
 excerpt: "星宇航空公關長梁文龍表示，機隊預計今年底達 41 架，明年再接收 5 架 A321 與 2 架 A350-1000，擴大至 48 架，並已確定明年 3 月飛航越南峴港。"
 description: "星宇航空機隊預計今年底達 41 架，2027 年再引進 5 架 A321 與 2 架 A350-1000，增至 48 架，並規劃 3 月復飛台中—峴港、開航雪梨與奧克蘭。"
 photo_query: "Starlux A350-1041|Starlux A350"
@@ -26,6 +28,8 @@ social_x: "星宇航空機隊預計今年底達 41 架，明年再接 5 架 A321
 ---
 
 星宇航空（STARLUX Airlines）機隊明年將持續擴大。據《經濟日報》報導，星宇航空公關長梁文龍 12 月 9 日表示，公司機隊規模預計今年底達到 41 架，2027 年再接收 7 架新機，包括 5 架空中巴士 A321 與 2 架 A350-1000，屆時將增至 48 架。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_STARLUX_Airlines_Airbus_A350-1041_B-58551_%40_RJAA_2026-06-12.jpg" alt="星宇航空空中巴士 A350" loading="lazy"><figcaption>星宇航空空中巴士 A350（資料照，2026 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_STARLUX_Airlines_Airbus_A350-1041_B-58551_@_RJAA_2026-06-12.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 今年交機 12 架 金額 450 億元
 
