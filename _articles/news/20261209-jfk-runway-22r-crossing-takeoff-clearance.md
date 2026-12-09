@@ -60,7 +60,7 @@ View From The Wing 指出，跑道等待線設在離跑道有一段距離的地�
 
 ## 資料來源
 
-- [YouTube／VASAviation：JFK Controller Error Could Have Been Fatal | PILOTS SAVED IT!](https://www.youtube.com/watch?v=anXH_6HKGf8)
+- [YouTube／VASAviation：JFK Controller Error Could Have Been Fatal – PILOTS SAVED IT!](https://www.youtube.com/watch?v=anXH_6HKGf8)
 - [Simple Flying：American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway](https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/)
 - [One Mile at a Time：Close Call At JFK: ATC Clears Two Jets For Same Runway, Seconds Apart](https://onemileatatime.com/news/close-call-jfk-atc-clears-two-jets-same-runway-seconds-apart/)
 - [View From The Wing：Delta Pilots Told To Cross New York JFK Runway As American Flight Is Cleared For Takeoff](https://viewfromthewing.com/yikes-delta-pilots-told-to-cross-new-york-jfk-runway-as-american-flight-is-cleared-for-takeoff/)
