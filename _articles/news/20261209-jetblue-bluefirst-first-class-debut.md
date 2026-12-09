@@ -5,8 +5,8 @@ section: news
 category: industry
 date: 2026-12-09 08:46:06 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261209-jetblue-bluefirst-first-class-debut.jpg"
-image: "/assets/img/covers/20261209-jetblue-bluefirst-first-class-debut.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg/1280px-JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg/1280px-JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg"
 excerpt: "捷藍航空 12 月 8 日以一架空巴 A320 執飛波士頓飛往羅德岱堡的航班，推出首個傳統國內線頭等艙 BlueFirst，計畫到 2027 年 4 月擴大到 39 條航線。"
 description: "捷藍航空國內線頭等艙 BlueFirst 12 月 8 日在波士頓—羅德岱堡航線首航，A320 與 A220 設 12 席、A321 設 16 席，約 250 架飛機將陸續改裝。"
 photo_query: "JetBlue Airbus A320|JetBlue A320|JetBlue Airbus A321"
@@ -23,6 +23,8 @@ social_x: "捷藍航空國內線頭等艙 BlueFirst 12 月 8 日首航，波士�
 ---
 
 美國捷藍航空（JetBlue Airways）的國內線頭等艙 BlueFirst 在美東時間 12 月 8 日（星期二）正式載客首航。首班營收航班由一架空巴 A320（註冊編號 N591JB）執飛，從波士頓洛根國際機場（BOS）飛往佛羅里達州羅德岱堡—好萊塢國際機場（FLL），這是捷藍航空成立以來第一次在沒有 Mint 商務艙的飛機上加裝傳統頭等艙。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg/1280px-JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg" alt="捷藍航空空巴 A320" loading="lazy"><figcaption>捷藍航空空巴 A320（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A320_N506JB_taxiing_at_Boston_July_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 首航波士頓—羅德岱堡
 
