@@ -1,0 +1,33 @@
+# 只在 card-preview 分支跑：產生圖卡範例給網站主人看（不發文、不合併）
+name: 圖卡範例
+on:
+  push:
+    branches: [card-preview]
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra >/dev/null 2>&1 || true
+          pip install -q pillow
+          mkdir -p out
+          python3 - <<'PY'
+          import sys, glob, io, os
+          sys.path.insert(0, "scripts")
+          from social_post import build_posts, parse_front_matter
+          from ig_image import fetch
+          from make_card import make_card
+          from PIL import Image
+          for f in sorted(glob.glob("preview/*.md")):
+              fm, _ = parse_front_matter(f)
+              p = build_posts(f)
+              im = Image.open(io.BytesIO(fetch(p["instagram_image"]))).convert("RGB")
+              out = "out/" + os.path.basename(f).replace(".md", ".jpg")
+              make_card(fm, im, out, credit=p["credit"])
+              print(out, fm.get("card_style"))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cards
+          path: out/
