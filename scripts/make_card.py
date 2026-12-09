@@ -1,12 +1,11 @@
 """社群圖卡（1080×1350，4:5，FB／Threads／IG 通用）。
 
 版面：上方實拍照片（漸層融入深藍底），左上分類標籤、右上 logo；
-下方大標題（第二行金色）、副標、最多 3 個重點數字，底部照片出處與日期。
+下方大標題（第二行金色）、副標，底部照片出處與日期。
 
 文章 front matter 可選欄位（自動寫新聞的流程會填）：
   card_title:    "第一行｜第二行"   圖卡大標，用 ｜ 分行，每行約 12 字內；沒填就用 title
   card_subtitle: "一句話副標"       24 字內；沒填就不放
-  card_points:   ["255架|自有客機", "433具|航空引擎"]   最多 3 個，「數字|說明」；沒填就不放
 
 單獨測試：python3 scripts/make_card.py <文章檔> <照片檔> <輸出.jpg>
 """
@@ -114,22 +113,11 @@ def make_card(fm, photo, out_path, credit=""):
     lines = [s.strip() for s in re.split(r"[｜|\n]", raw) if s.strip()]
     tf, tlines = fit_title(d, lines, W - 2 * PAD)
     lh = int(tf.size * 1.22)
-    pts = fm.get("card_points") or []
-    if isinstance(pts, str):
-        try:
-            import json
-            pts = json.loads(pts)
-        except ValueError:
-            pts = [x.strip(" \"'") for x in pts.strip("[]").split(",")]
-    points = [p for p in pts if "|" in str(p)][:3]
     sub = (fm.get("card_subtitle") or "").strip()
 
     # 由下往上排：底部品牌列 → 重點數字 → 副標 → 標題
     y_footer = H - 80
     y = y_footer - 40
-    if points:
-        y -= 170
-        y_points = y
     if sub:
         sf = regular(40)
         sub_lines = _wrap_at(d, _tokens(sub), sf, W - 2 * PAD - 28)[:2]
@@ -146,21 +134,6 @@ def make_card(fm, photo, out_path, credit=""):
         d.rectangle((PAD, yy + 8, PAD + 8, yy + len(sub_lines) * 58 - 8), fill=GOLD)
         for i, ln in enumerate(sub_lines):
             d.text((PAD + 28, yy + i * 58), ln, font=sf, fill=WHITE)
-
-    if points:
-        n = len(points)
-        gap = 20
-        bw = (W - 2 * PAD - gap * (n - 1)) / n
-        nf, cf = heavy(60 if n < 3 else 52), regular(28)
-        for i, p in enumerate(points):
-            num, cap = [s.strip() for s in str(p).split("|", 1)]
-            x0 = PAD + i * (bw + gap)
-            d.rounded_rectangle((x0, y_points, x0 + bw, y_points + 150), radius=14,
-                                fill=(17, 36, 61), outline=(52, 78, 110), width=2)
-            while d.textlength(num, font=nf) > bw - 36 and nf.size > 30:
-                nf = heavy(nf.size - 4)
-            d.text((x0 + 22, y_points + 22), num, font=nf, fill=GOLD_B)
-            d.text((x0 + 22, y_points + 104), cap[:14], font=cf, fill=DIM)
 
     # 底部：左邊照片出處、右邊日期
     d.line((PAD, y_footer - 18, W - PAD, y_footer - 18), fill=(40, 62, 92), width=2)
