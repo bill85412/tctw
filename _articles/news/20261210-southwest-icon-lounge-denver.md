@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261210-southwest-icon-lounge-denver-card.jpg"
+share_image: "/assets/img/social/20261210-southwest-icon-lounge-denver-card.jpg"
 title: "西南航空丹佛將蓋近 7 萬平方呎貴賓室 號稱美洲最大"
 slug: 20261210-southwest-icon-lounge-denver
 section: news
