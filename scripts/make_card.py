@@ -88,6 +88,16 @@ def _gradient(card, stops):
     card.paste(Image.new("RGB", (W, H), NAVY), (0, 0), grad.resize((W, H)))
 
 
+def _fit_sub(d, sub, max_w):
+    """副標：盡量一行放完（字稍微縮小也可以）；放不下就平均分成兩行，避免最後一行只剩一兩個字。"""
+    for size in (40, 38, 36, 34):
+        f = regular(size)
+        if d.textlength(sub, font=f) <= max_w:
+            return f, [sub]
+    f = regular(38)
+    return f, wrap(d, sub, f, max_w, 2)[:2]
+
+
 def _title_block(card, fm, bottom, top_limit=440, size_scale=1.0, with_sub=True):
     """在 bottom 之上由下往上排：副標 → 標題。回傳標題頂端 y。"""
     d = ImageDraw.Draw(card)
@@ -102,8 +112,7 @@ def _title_block(card, fm, bottom, top_limit=440, size_scale=1.0, with_sub=True)
     sub = (fm.get("card_subtitle") or "").strip() if with_sub else ""
     y = bottom
     if sub:
-        sf = regular(40)
-        sub_lines = _wrap_at(d, _tokens(sub), sf, W - 2 * PAD - 28)[:2]
+        sf, sub_lines = _fit_sub(d, sub, W - 2 * PAD - 28)
         y -= 44 + len(sub_lines) * 58
     y_title = max(y - len(tlines) * lh, top_limit)
     for i, ln in enumerate(tlines):
