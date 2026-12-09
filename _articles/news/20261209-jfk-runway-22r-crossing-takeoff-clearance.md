@@ -32,6 +32,8 @@ social_x: "紐約甘迺迪機場塔台約 22 秒內先准區域客機穿越 22R 
 
 這段航管錄音由專門整理航管通話的 YouTube 頻道 VASAviation 在 12 月 8 日公開，隨後 One Mile at a Time、View From The Wing、Simple Flying 等美國航空媒體相繼報導。
 
+{% include youtube.html id="anXH_6HKGf8" channel="VASAviation" caption="VASAviation 公開的甘迺迪機場 22R 跑道航管錄音" %}
+
 ## 事件經過
 
 涉事的兩架飛機，一架是達美聯結（Delta Connection）5363 號班機，由達美航空旗下區域航空公司 Endeavor Air 以龐巴迪 CRJ900 營運，從紐約州雪城（SYR）飛抵甘迺迪機場；另一架是美國航空 76 號班機（AA76），機型為空巴 A321，準備飛往舊金山（SFO）。
@@ -58,6 +60,7 @@ View From The Wing 指出，跑道等待線設在離跑道有一段距離的地�
 
 ## 資料來源
 
+- [YouTube／VASAviation：JFK Controller Error Could Have Been Fatal | PILOTS SAVED IT!](https://www.youtube.com/watch?v=anXH_6HKGf8)
 - [Simple Flying：American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway](https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/)
 - [One Mile at a Time：Close Call At JFK: ATC Clears Two Jets For Same Runway, Seconds Apart](https://onemileatatime.com/news/close-call-jfk-atc-clears-two-jets-same-runway-seconds-apart/)
 - [View From The Wing：Delta Pilots Told To Cross New York JFK Runway As American Flight Is Cleared For Takeoff](https://viewfromthewing.com/yikes-delta-pilots-told-to-cross-new-york-jfk-runway-as-american-flight-is-cleared-for-takeoff/)
