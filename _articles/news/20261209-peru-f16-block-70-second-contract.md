@@ -40,6 +40,8 @@ social_x: "秘魯再簽 12 架 F-16 Block 70 合約，採購總數增至 24 架�
 
 納瓦羅大使在 X 上發文表示，這項採購讓秘魯在未來 40 年與美國建立防務夥伴關係。洛克希德馬丁也在聲明中表示，很榮幸能繼續與秘魯合作。
 
+{% include post.html url="https://x.com/USAmbPeru/status/2130287566867828934" author="美國駐秘魯大使納瓦羅（@USAmbPeru）" caption="美國駐秘魯大使納瓦羅在 X 上談秘魯完成 24 架 F-16 採購（2026 年 12 月 8 日）" %}
+
 ## 附帶無人機工廠與農機合作
 
 這次採購附帶產業合作與技術移轉。根據秘魯國防部發布、多家秘魯媒體引述的內容，洛克希德馬丁將協助在秘魯設立一座無人機工廠，以及一座生產無人機引擎的工廠，用於邊境監控、緝毒、打擊非法採礦與緊急救災。合作內容還包括提供曳引機、農機具與零件，並附帶維修與技術訓練，協助農業部門提升產能。UPI 另提到，合作也涵蓋秘魯人員的航空工程與飛機維修訓練。
@@ -52,6 +54,7 @@ social_x: "秘魯再簽 12 架 F-16 Block 70 合約，採購總數增至 24 架�
 
 ## 資料來源
 
+- [X：美國駐秘魯大使納瓦羅（@USAmbPeru）貼文](https://x.com/USAmbPeru/status/2130287566867828934)
 - [Aviation Week：Peru Signs Top-Up Order To Double Future F-16 Fleet](https://aviationweek.com/defense/aircraft-propulsion/peru-signs-top-order-double-future-f-16-fleet)
 - [UPI：Peru completes purchase of 24 F-16 fighter jets from U.S.](https://www.yahoo.com/news/politics/articles/peru-completes-purchase-24-f-182134191.html)
 - [El Comercio：Perú completa firma de contrato para compra de 24 aviones F-16](https://elcomercio.pe/politica/gobierno/peru-completa-acuerdo-para-adquirir-24-aviones-de-combate-f-16-por-us1500-millones-ultimas-noticia/)
