@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261210-melrose-gkn-aerospace-takeover-bid-card.jpg"
+share_image: "/assets/img/social/20261210-melrose-gkn-aerospace-takeover-bid-card.jpg"
 title: "GKN Aerospace 母公司獲 88 億英鎊收購提案 董事會傾向支持"
 slug: 20261210-melrose-gkn-aerospace-takeover-bid
 section: news
 category: industry
 date: 2026-12-10 09:52:29 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261210-melrose-gkn-aerospace-takeover-bid.jpg"
-image: "/assets/img/covers/20261210-melrose-gkn-aerospace-takeover-bid.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg/1280px-GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg/1280px-GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg"
 excerpt: "英國航太零組件大廠 GKN Aerospace 的母公司梅爾羅斯工業 12 月 9 日證實，私募股權業者 Advent 與貝恩資本提出總值約 88 億英鎊的收購提案，董事會傾向建議股東接受，買方須在明年 1 月 6 日前決定是否正式出價。"
 description: "GKN Aerospace 母公司梅爾羅斯工業證實獲 Advent 與貝恩資本提出約 88 億英鎊收購提案，每股最高 705.4 便士。GKN 為空中巴士、波音與 F-35 供應零組件。"
 photo_query: "GKN Aerospace Garden Grove|GKN Garden Grove"
@@ -25,6 +27,8 @@ social: |
 social_x: "GKN Aerospace 母公司梅爾羅斯獲 Advent 與貝恩資本提出約 88 億英鎊收購提案，董事會傾向支持 #航太產業"
 ---
 英國航太零組件大廠 GKN Aerospace 的母公司梅爾羅斯工業（Melrose Industries）12 月 9 日（星期三）證實，私募股權業者 Advent International 與貝恩資本（Bain Capital）組成的財團提出收購提案，總值約 88 億英鎊（約 114 億美元）。梅爾羅斯董事會表示，如果財團以這個價格正式出價，傾向一致建議股東接受。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg/1280px-GKN_Aerospace%2C_Garden_Grove%2C_Main_Building.jpg" alt="GKN Aerospace 位於美國加州嘉登格羅夫（Garden Grove）的廠區" loading="lazy"><figcaption>GKN Aerospace 位於美國加州嘉登格羅夫（Garden Grove）的廠區（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:GKN_Aerospace,_Garden_Grove,_Main_Building.jpg">Jeremy Nguyen / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 每股最高 705.4 便士
 
