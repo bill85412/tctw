@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261210-fake-pilot-pokornik-245-free-flights-card.jpg"
+share_image: "/assets/img/social/20261210-fake-pilot-pokornik-245-free-flights-card.jpg"
 title: "前波特航空空服員假扮機師 免費搭 245 趟班機判刑六個月"
 slug: 20261210-fake-pilot-pokornik-245-free-flights
 section: news
 category: safety
 date: 2026-12-10 11:57:26 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261210-fake-pilot-pokornik-245-free-flights.jpg"
-image: "/assets/img/covers/20261210-fake-pilot-pokornik-245-free-flights.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg/1280px-Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg/1280px-Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg"
 excerpt: "加拿大波特航空前空服員遭解僱後，用偽造的員工證冒充機師，四年多免費搭乘美國三家航空公司 245 趟班機。夏威夷聯邦法院 12 月 8 日判他六個月徒刑。"
 description: "波特航空前空服員波科爾尼克用偽造員工證假扮機師，免費搭乘美國三家航空公司 245 趟班機，檀香山聯邦法院判處六個月徒刑與三年監督釋放。"
 photo_query: "Porter Airlines Bombardier Q400|Porter Airlines Q400|Porter Airlines Dash 8"
@@ -26,6 +28,8 @@ social_x: "波特航空前空服員用偽造員工證假扮機師，免費搭 24
 ---
 
 加拿大波特航空（Porter Airlines）一名前空服員，遭解僱後拿著偽造的員工證冒充機師，四年多來免費搭乘美國三家航空公司共 245 趟班機。夏威夷檀香山的美國聯邦地方法院 12 月 8 日（星期二）判處這名 34 歲的多倫多男子波科爾尼克（Dallas Pokornik）六個月徒刑，刑滿後還要接受三年監督釋放。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg/1280px-Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg" alt="波特航空 Dash 8 Q400 客機" loading="lazy"><figcaption>波特航空 Dash 8 Q400 客機（資料照，2025 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Porter_Airlines_Bombardier_Q400_C-GKQB_departing_Boston_December_2025.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 美國廣播公司（ABC）報導，波科爾尼克另須賠償 1,161 美元，並在 12 月 14 日前報到服刑。他今年 8 月承認一項電信詐欺罪，另一項同罪名的指控依認罪協議撤銷。
 
