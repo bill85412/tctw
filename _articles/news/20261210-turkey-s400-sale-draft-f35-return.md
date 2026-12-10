@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261210-turkey-s400-sale-draft-f35-return-card.jpg"
+share_image: "/assets/img/social/20261210-turkey-s400-sale-draft-f35-return-card.jpg"
 title: "土耳其傳擬妥 S-400 轉售草約 盼換回 F-35 美方稱立場未變"
 slug: 20261210-turkey-s400-sale-draft-f35-return
 section: news
