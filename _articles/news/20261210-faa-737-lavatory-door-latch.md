@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261210-faa-737-lavatory-door-latch-card.jpg"
+share_image: "/assets/img/social/20261210-faa-737-lavatory-door-latch-card.jpg"
 title: "波音 737 廁所門閂斷裂恐困住乘客 FAA 擬擴大強制更換"
 slug: 20261210-faa-737-lavatory-door-latch
 section: news
 category: reg
 date: 2026-12-10 08:50:57 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261210-faa-737-lavatory-door-latch.jpg"
-image: "/assets/img/covers/20261210-faa-737-lavatory-door-latch.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg/1280px-EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg/1280px-EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg"
 excerpt: "美國聯邦航空總署修訂波音 737 廁所門閂適航指令草案，把 737-7、737-10 與 737-8200 納入適用範圍，並要求依指定程序更換塑膠結構會疲勞斷裂的舊款門閂。"
 description: "FAA 修訂波音 737 廁所門閂適航指令草案，擴大納入 737 MAX 7 與 MAX 10，舊款門閂須在生效後 4 個月內更換，美國約 241 架受影響，意見徵詢至 2027 年 1 月 25 日。"
 photo_query: "Boeing 737 N7201S|Boeing 737 MAX 23514089002|Boeing 737 MAX"
@@ -26,6 +28,8 @@ social_x: "FAA 修訂波音 737 廁所門閂適航指令草案，舊款門閂須
 ---
 
 美國聯邦航空總署（FAA, Federal Aviation Administration）12 月 9 日（星期三）在《聯邦公報》刊登修訂後的適航指令（AD, Airworthiness Directive）草案，要求業者更換波音 737 客機廁所摺疊門的舊款門閂，並把 737-7、737-10 與 737-8200 三種機型加入適用範圍。FAA 指出，這種門閂一旦在飛行中損壞，可能要有維修人員協助才能把門打開。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg/1280px-EGLF_-_Boeing_737_Max_-_N7201S_%2843507196912%29.jpg" alt="波音 737 MAX 客機" loading="lazy"><figcaption>波音 737 MAX 客機（資料照，2018 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:EGLF_-_Boeing_737_Max_-_N7201S_(43507196912).jpg">Steve Lynes from Sandshurst, United Kingdom / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 起因是乘客受困廁所
 
