@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261214-american-aa1796-ohare-rejected-takeoff-vehicles-card.jpg"
+share_image: "/assets/img/social/20261214-american-aa1796-ohare-rejected-takeoff-vehicles-card.jpg"
 title: "跑道上有車輛 美航 737 芝加哥歐海爾機場中止起飛"
 slug: 20261214-american-aa1796-ohare-rejected-takeoff-vehicles
 section: news
