@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-mandarin-airlines-kaohsiung-hualien-suspension-card.jpg"
+share_image: "/assets/img/social/20261214-mandarin-airlines-kaohsiung-hualien-suspension-card.jpg"
 title: "華信明年 2 月 11 日停飛高雄－花蓮 董事長：常只載個位數旅客"
 slug: 20261214-mandarin-airlines-kaohsiung-hualien-suspension
 section: news
 category: industry
 date: 2026-12-14 11:45:28 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-mandarin-airlines-kaohsiung-hualien-suspension.jpg"
-image: "/assets/img/covers/20261214-mandarin-airlines-kaohsiung-hualien-suspension.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg"
 excerpt: "華信航空宣布高雄－花蓮航線自 2027 年 2 月 11 日起停航，2 月 10 日為最後營運日；董事長陳大鈞說這條航線常常只有個位數旅客，台中－花蓮則維持每週 3 班。"
 description: "華信航空高雄－花蓮航線 2027 年 2 月 11 日起停航，10 月減班後載客仍低迷。花蓮國內航線載客率不佳，台中－花蓮維持每週 3 班，未搭乘機票可全額退費。"
 photo_query: "Mandarin Airlines ATR|Mandarin Airlines|Hualien Airport"
@@ -27,6 +29,8 @@ social_x: "華信航空高雄－花蓮航線 2027 年 2 月 11 日起停航，�
 ---
 
 華信航空 12 月 14 日宣布，高雄－花蓮雙向定期客運航線將自 2027 年 2 月 11 日（星期四）起停航，2 月 10 日（星期三）為最後營運日。華信表示，這是基於整體營運規劃與航空運能配置的調整；同樣飛往花蓮的台中－花蓮航線則維持營運。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_Mandarin_Airlines_ATR_72-600_B-16862_%40_RCKH_2026-12-06.jpg" alt="華信航空 ATR 72-600" loading="lazy"><figcaption>華信航空 ATR 72-600（資料照，2026 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(TWN-Kaohsiung_City)_Mandarin_Airlines_ATR_72-600_B-16862_@_RCKH_2026-12-06.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 減班兩個多月 載客仍未起色
 
