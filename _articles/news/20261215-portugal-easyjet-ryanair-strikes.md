@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-portugal-easyjet-ryanair-strikes-card.jpg"
+share_image: "/assets/img/social/20261215-portugal-easyjet-ryanair-strikes-card.jpg"
 title: "易捷、瑞安航空葡萄牙年底罷工 跨年 5 天近 300 班恐受影響"
 slug: 20261215-portugal-easyjet-ryanair-strikes
 section: news
 category: industry
 date: 2026-12-15 06:51:23 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-portugal-easyjet-ryanair-strikes.jpg"
-image: "/assets/img/covers/20261215-portugal-easyjet-ryanair-strikes.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg/1280px-Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg/1280px-Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg"
 excerpt: "易捷航空葡萄牙空服員將在 12 月 30 日到明年 1 月 3 日罷工 5 天，期間原排定 293 班；為瑞安航空提供地勤服務的員工也將在 12 月 27、28 日罷工 48 小時。"
 description: "易捷航空（easyJet）葡萄牙空服員 12 月 30 日起跨年罷工 5 天，波多、里斯本原排定 293 班；瑞安航空地勤人員 12 月 27、28 日也將罷工，葡萄牙年底航空旅運恐受影響。"
 photo_query: "easyJet Airbus A320|easyJet A320neo|easyJet A320|easyJet"
@@ -26,6 +28,8 @@ social_x: "易捷航空葡萄牙空服員 12 月 30 日起跨年罷工 5 天，�
 ---
 
 葡萄牙年底航空旅運可能接連受到罷工影響。代表空服員的葡萄牙全國民航空勤人員工會（SNPVAC, Sindicato Nacional do Pessoal de Voo da Aviação Civil）宣布，英國廉價航空易捷航空（easyJet）在葡萄牙的空服員，將從 12 月 30 日星期三起罷工到 2027 年 1 月 3 日星期日，為期 5 天，正好涵蓋跨年連假。另一個工會則宣布，為瑞安航空（Ryanair）提供地勤服務的員工，將在 12 月 27、28 日罷工 48 小時。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg/1280px-Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg" alt="易捷航空空中巴士 A320" loading="lazy"><figcaption>易捷航空空中巴士 A320（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_A320-214_%27OE-IJA%27_easyJet_parked_at_Bristol_Airport_-_June_2025.jpg">Captain Galaxy / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 易捷空服員：88% 否決公司提案
 
