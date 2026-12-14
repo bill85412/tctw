@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261214-apexx-airline-data-breach-ryanair-jet2-card.jpg"
+share_image: "/assets/img/social/20261214-apexx-airline-data-breach-ryanair-jet2-card.jpg"
 title: "支付商 APEXX 遭入侵 瑞安航空約 50 萬旅客資料外洩"
 slug: 20261214-apexx-airline-data-breach-ryanair-jet2
 section: news
