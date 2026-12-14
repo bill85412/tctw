@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261214-indigo-azure-outage-287-cancellations-card.jpg"
+share_image: "/assets/img/social/20261214-indigo-azure-outage-287-cancellations-card.jpg"
 title: "微軟 Azure 故障 印度靛藍航空一天取消 287 班"
 slug: 20261214-indigo-azure-outage-287-cancellations
 section: news
