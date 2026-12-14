@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-el-al-ly27-777-paris-diversion-card.jpg"
+share_image: "/assets/img/social/20261214-el-al-ly27-777-paris-diversion-card.jpg"
 title: "以色列航空 777 大西洋上空宣告緊急 轉降巴黎"
 slug: 20261214-el-al-ly27-777-paris-diversion
 section: news
 category: safety
 date: 2026-12-14 13:46:05 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-el-al-ly27-777-paris-diversion.jpg"
-image: "/assets/img/covers/20261214-el-al-ly27-777-paris-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/c/cb/El_Al%2C_4X-ECA%2C_Boeing_777-258_ER_%2849596975676%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/El_Al%2C_4X-ECA%2C_Boeing_777-258_ER_%2849596975676%29.jpg"
 excerpt: "以色列航空 LY27 從特拉維夫飛往紐華克，飛行約 7 小時後在大西洋中部發生技術問題，機組宣告緊急狀況並折返，最後轉降巴黎戴高樂機場。"
 description: "以色列航空 LY27 波音 777-200ER 從特拉維夫飛紐華克途中，在大西洋上空發生技術問題宣告緊急，折返轉降巴黎戴高樂機場，航空公司未公布故障細節。"
 photo_query: "El Al Boeing 777|El Al 777|El Al"
@@ -27,6 +29,8 @@ social_x: "以色列航空 LY27 飛紐華克途中，在大西洋上空發生技
 ---
 
 以色列航空（El Al Israel Airlines）一架從特拉維夫飛往美國紐華克的波音 777-200ER，12 月 13 日在大西洋中部上空發生技術問題，機組宣告緊急狀況後掉頭飛回歐洲，最後轉降巴黎戴高樂機場（CDG）。航空公司目前沒有公布故障的具體內容。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/El_Al%2C_4X-ECA%2C_Boeing_777-258_ER_%2849596975676%29.jpg" alt="以色列航空波音 777" loading="lazy"><figcaption>以色列航空波音 777（資料照，2020 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:El_Al,_4X-ECA,_Boeing_777-258_ER_(49596975676).jpg">Anna Zvereva from Tallinn, Estonia / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 飛了 7 小時後掉頭
 
