@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-condor-etihad-talks-profit-2027-card.jpg"
+share_image: "/assets/img/social/20261214-condor-etihad-talks-profit-2027-card.jpg"
 title: "神鷹航空證實與阿提哈德洽談 目標 2027 年底轉虧為盈"
 slug: 20261214-condor-etihad-talks-profit-2027
 section: news
 category: industry
 date: 2026-12-14 22:52:00 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-condor-etihad-talks-profit-2027.jpg"
-image: "/assets/img/covers/20261214-condor-etihad-talks-profit-2027.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg/1280px-Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg/1280px-Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg"
 excerpt: "德國神鷹航空商務長證實正與阿提哈德航空洽談，但不透露內容；神鷹目標 2027 年底前重新獲利，並認為票價至少要調漲一成。"
 description: "德國神鷹航空證實與阿提哈德航空洽談，否認對方投資 5,000 萬的傳聞，目標 2027 年底獲利；大股東 Attestor 預計 2027 年 8 月全資持有神鷹。"
 photo_query: "Condor Airbus A330|Condor Airbus A320|Condor Airbus"
@@ -26,6 +28,8 @@ social_x: "德國神鷹航空證實與阿提哈德航空洽談，目標 2027 年
 ---
 
 德國休閒航空神鷹航空（Condor）證實，正與阿布達比的阿提哈德航空（Etihad Airways）進行洽談。神鷹商務長（CCO, Chief Commercial Officer）Pierre Dominique Prümm 接受德國旅遊業媒體 FVW 專訪時確認了這件事，但沒有說明雙方談的是什麼。他同時表示，神鷹的目標是在 2027 年底前重新獲利，而且認為票價至少要調漲一成。德國航空媒體 airliners.de 於 12 月 14 日（星期一）整理了這次訪談內容。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg/1280px-Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg" alt="神鷹航空空巴客機" loading="lazy"><figcaption>神鷹航空空巴客機（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Condor_Airbus_A330-900_D-ANRE_departing_Boston_June_2025_1.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 否認「5,000 萬投資」傳聞
 
