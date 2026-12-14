@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-yfq-44a-fury-f-15ex-live-missile-card.jpg"
+share_image: "/assets/img/social/20261215-yfq-44a-fury-f-15ex-live-missile-card.jpg"
 title: "YFQ-44A 無人戰機聽 F-15EX 指令 首度對實體目標射飛彈"
 slug: 20261215-yfq-44a-fury-f-15ex-live-missile
 section: news
 category: military
 date: 2026-12-15 00:52:07 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-yfq-44a-fury-f-15ex-live-missile.jpg"
-image: "/assets/img/covers/20261215-yfq-44a-fury-f-15ex-live-missile.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg/1280px-A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg/1280px-A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg"
 excerpt: "美國空軍宣布，在佛羅里達州的「翡翠旗」測試中，一架 F-15EX 首度指揮 YFQ-44A Fury 無人戰機，對實體目標發射 AIM-120 空對空飛彈；空軍參謀長威爾斯巴赫就搭乘這架 F-15EX。"
 description: "美國空軍 YFQ-44A Fury 協同作戰飛機在翡翠旗測試中，聽從 F-15EX 指令首度對實體目標發射 AIM-120 飛彈，空軍參謀長威爾斯巴赫親自搭機參與。"
 photo_query: "YFQ-44A|Anduril YFQ-44"
@@ -25,6 +27,8 @@ social: |
 social_x: "美軍 YFQ-44A 無人戰機聽 F-15EX 指令，首度對實體目標發射 AIM-120 飛彈，空軍參謀長親自搭機。#美國空軍 #無人戰機"
 ---
 美國空軍 12 月 11 日（星期五）宣布，在佛羅里達州舉行的「翡翠旗」（Emerald Flag）測試活動中，一架有人駕駛的 F-15EX Eagle II 戰機，首度指揮一架 YFQ-44A Fury 協同作戰飛機（CCA, Collaborative Combat Aircraft），對實體目標發射 AIM-120 先進中程空對空飛彈（AMRAAM）。美國空軍參謀長威爾斯巴赫上將（Gen. Ken Wilsbach）就搭乘這架 F-15EX 參與測試。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg/1280px-A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg" alt="美國空軍 YFQ-44A 協同作戰飛機" loading="lazy"><figcaption>美國空軍 YFQ-44A 協同作戰飛機（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:A_YFQ-44A_flies_over_the_Mojave_Desert_after_conducting_live-fire_testing_260710-F-UU560-1070.jpg">Jennifer Healy, U.S. Air Force / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 從虛擬目標到實體目標
 
