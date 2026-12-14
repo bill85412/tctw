@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-ryanair-737-max-10-first-routes-card.jpg"
+share_image: "/assets/img/social/20261214-ryanair-737-max-10-first-routes-card.jpg"
 title: "瑞安航空 737 MAX 10 首批航線曝光 暫定明年 3 月 28 日上線"
 slug: 20261214-ryanair-737-max-10-first-routes
 section: news
 category: industry
 date: 2026-12-14 19:53:10 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-ryanair-737-max-10-first-routes.jpg"
-image: "/assets/img/covers/20261214-ryanair-737-max-10-first-routes.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EI-HGN_737_MAX_Ryanair_ARN_01.jpg/1280px-EI-HGN_737_MAX_Ryanair_ARN_01.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EI-HGN_737_MAX_Ryanair_ARN_01.jpg/1280px-EI-HGN_737_MAX_Ryanair_ARN_01.jpg"
 excerpt: "瑞安航空已在訂位系統排入 230 座的波音 737 MAX 10，暫定 2027 年 3 月 28 日起從都柏林與倫敦斯坦斯特出發，首批超過 80 條航線。"
 description: "瑞安航空波音 737 MAX 10 首批航線曝光，暫定 2027 年 3 月 28 日起從都柏林、倫敦斯坦斯特出發。737 MAX 10 已獲 FAA 認證，瑞安預計明年 1 月底接收首架。"
 photo_query: "Ryanair Boeing 737-8200|Ryanair 737 MAX|Ryanair Boeing 737"
@@ -27,6 +29,8 @@ social_x: "瑞安航空 737 MAX 10 首批航線曝光，暫定 2027 年 3 月 28
 ---
 
 愛爾蘭廉價航空瑞安航空（Ryanair）已把波音 737 MAX 10 排進班表。航線資料網站 AeroRoutes 於 12 月 13 日報導，瑞安已在系統中為 230 座的 737 MAX 10 建立航班，暫定 2027 年 3 月 28 日（星期日）、也就是歐洲夏季班表開始當天起，從愛爾蘭都柏林與英國倫敦斯坦斯特（Stansted）兩大基地出發。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EI-HGN_737_MAX_Ryanair_ARN_01.jpg/1280px-EI-HGN_737_MAX_Ryanair_ARN_01.jpg" alt="瑞安航空波音 737 MAX 8-200" loading="lazy"><figcaption>瑞安航空波音 737 MAX 8-200（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:EI-HGN_737_MAX_Ryanair_ARN_01.jpg">Bene Riobó / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 兩大基地 超過 80 條航線
 
