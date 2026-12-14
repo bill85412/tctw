@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261215-us-congress-supersonic-sam-act-card.jpg"
+share_image: "/assets/img/social/20261215-us-congress-supersonic-sam-act-card.jpg"
 title: "美國超音速陸上禁飛 53 年 國會通過鬆綁法案送川普簽署"
 slug: 20261215-us-congress-supersonic-sam-act
 section: news
