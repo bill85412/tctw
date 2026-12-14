@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-dfw-ground-stops-atc-staffing-card.jpg"
+share_image: "/assets/img/social/20261215-dfw-ground-stops-atc-staffing-card.jpg"
 title: "航管人力不足 FAA 一晚兩度暫停飛往達拉斯機場班機"
 slug: 20261215-dfw-ground-stops-atc-staffing
 section: news
 category: safety
 date: 2026-12-15 05:49:49 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-dfw-ground-stops-atc-staffing.jpg"
-image: "/assets/img/covers/20261215-dfw-ground-stops-atc-staffing.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg/1280px-American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg/1280px-American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg"
 excerpt: "美國聯邦航空總署 12 月 13 日晚間以航管人力不足為由，兩度對飛往達拉斯－沃斯堡國際機場的班機發布地面停飛令，加上雷雨與霧，當天機場進出航班延誤數百班。"
 description: "FAA 以航管人力不足為由，12 月 13 日兩度對飛往達拉斯－沃斯堡國際機場（DFW）的班機發布地面停飛令，預估平均延誤約 40 分鐘，當天 DFW 延誤逾 500 班。"
 photo_query: "DFW American Airlines|American Airlines DFW|Dallas Fort Worth International Airport|DFW Airport"
@@ -26,6 +28,8 @@ social_x: "航管人力不足，FAA 12 月 13 日晚間兩度暫停飛往達拉�
 ---
 
 美國聯邦航空總署（FAA, Federal Aviation Administration）12 月 13 日星期日晚間，以航管人力不足為由，在不到三小時內兩度對飛往達拉斯－沃斯堡國際機場（DFW）的班機發布地面停飛令（ground stop），要求還沒起飛、目的地是 DFW 的班機留在出發機場待命。北德州當天同時有雷雨和霧，機場進出航班延誤數百班。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg/1280px-American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg" alt="達拉斯－沃斯堡國際機場" loading="lazy"><figcaption>達拉斯－沃斯堡國際機場（資料照，2024 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Airlines_N917NN_and_Skylink_People_Mover_at_DFW.jpg">Moki8 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 兩次停飛令的時間與範圍
 
