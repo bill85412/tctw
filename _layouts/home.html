@@ -1,27 +1,56 @@
 ---
 layout: default
 ---
-{% assign featured = site.articles | where: "featured", true | sort: "date" | reverse | first %}
-{% unless featured %}{% assign featured = site.articles | sort: "date" | reverse | first %}{% endunless %}
 {% assign latest = site.articles | sort: "date" | reverse %}
-{% assign fcat = site.data.tax.categories[featured.category] %}
+{%- comment -%}
+封面輪播：每個主題（section）各挑一篇——優先挑該主題最新的 featured: true 文章，
+沒有的話挑最新一篇有照片的，再沒有就挑最新一篇。主題順序照 _data/tax.yml 的 sections。
+{%- endcomment -%}
+{% assign slides = "" | split: "" %}
+{% assign slide_urls = "" %}
+{% for s in site.data.tax.sections %}
+  {% assign sec_all = latest | where: "section", s[0] %}
+  {% assign pick = sec_all | where: "featured", true | first %}
+  {% unless pick %}{% assign pick = sec_all | where_exp: "a", "a.thumb" | first %}{% endunless %}
+  {% unless pick %}{% assign pick = sec_all | first %}{% endunless %}
+  {% if pick %}{% assign slides = slides | push: pick %}{% assign slide_urls = slide_urls | append: "|" | append: pick.url %}{% endif %}
+{% endfor %}
 <div id="home">
 <section class="topstories" id="top">
   <div class="wrap ts-grid">
-    <article class="ts-feat reveal">
-      <a class="thumb thumb-lg" href="{{ featured.url | relative_url }}" aria-label="封面故事">{% if featured.thumb %}<img src="{{ featured.thumb | relative_url }}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">{% endif %}<span class="tag">{{ featured.category | upcase }}</span></a>
-      <div class="ts-body">
-        <div class="kicker">封面故事 · FEATURE</div>
-        <h2><a href="{{ featured.url | relative_url }}">{{ featured.title }}</a></h2>
-        <p>{{ featured.excerpt }}</p>
-        <div class="ts-meta">{{ fcat.label | default: featured.category }} · {{ featured.date | date: "%Y/%m/%d" }}</div>
+    <div class="ts-carousel reveal" id="tsCarousel" role="region" aria-roledescription="carousel" aria-label="各主題封面故事">
+      <div class="ts-track">
+      {% for f in slides %}{% assign fcat = site.data.tax.categories[f.category] %}{% assign fsec = site.data.tax.sections[f.section] %}
+      <article class="ts-feat ts-slide{% if forloop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} / {{ slides.size }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
+        <a class="thumb thumb-lg" href="{{ f.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if f.thumb %}<img src="{{ f.thumb | relative_url }}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %} style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">{% endif %}<span class="tag">{{ f.category | upcase }}</span></a>
+        <div class="ts-body">
+          <div class="kicker">{{ fsec.label | default: f.section }} · {{ f.section | upcase }}</div>
+          <h2><a href="{{ f.url | relative_url }}">{{ f.title }}</a></h2>
+          <p>{{ f.excerpt }}</p>
+          <div class="ts-meta">{{ fcat.label | default: f.category }} · {{ f.date | date: "%Y/%m/%d" }}</div>
+        </div>
+      </article>
+      {% endfor %}
       </div>
-    </article>
+      {% if slides.size > 1 %}
+      <div class="ts-ctrl">
+        <button class="ts-arrow" type="button" data-dir="-1" aria-label="上一則">‹</button>
+        <div class="ts-dots" role="tablist">
+        {% for f in slides %}{% assign fsec = site.data.tax.sections[f.section] %}
+          <button class="ts-dot{% if forloop.first %} on{% endif %}" type="button" role="tab" data-i="{{ forloop.index0 }}" aria-label="{{ fsec.label | default: f.section }}"{% if forloop.first %} aria-selected="true"{% endif %}><span class="lb">{{ fsec.label | default: f.section }}</span><span class="bar"><i></i></span></button>
+        {% endfor %}
+        </div>
+        <button class="ts-arrow" type="button" data-dir="1" aria-label="下一則">›</button>
+      </div>
+      {% endif %}
+    </div>
     <div class="ts-side reveal">
       <div class="ts-side-head">最新文章 · LATEST</div>
     <div class="ts-side-list">
-      {% assign picks = latest | where_exp: "a", "a.url != featured.url" %}
-      {% for a in picks limit: 6 %}{% assign pc = site.data.tax.categories[a.category] %}
+      {% assign shown = 0 %}
+      {% for a in latest %}{% if shown >= 6 %}{% break %}{% endif %}
+      {% assign key = "|" | append: a.url %}{% if slide_urls contains key %}{% continue %}{% endif %}
+      {% assign shown = shown | plus: 1 %}{% assign pc = site.data.tax.categories[a.category] %}
       <a class="ts-item" href="{{ a.url | relative_url }}"><span class="m">{{ pc.label | default: a.category }} · {{ a.date | date: "%Y/%m/%d" }}</span><h3>{{ a.title }}</h3></a>
     {% endfor %}
     </div>

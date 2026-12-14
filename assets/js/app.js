@@ -89,6 +89,44 @@
     Array.prototype.forEach.call(rev,function(el){io.observe(el);});
   }else{Array.prototype.forEach.call(rev,function(el){el.classList.add('in');});}
 
+  // 首頁封面輪播：各主題文章自動輪流，滑鼠移上或聚焦時暫停，可點圓點／箭頭或左右滑動切換
+  var car=document.getElementById('tsCarousel');
+  if(car){
+    var slides=car.querySelectorAll('.ts-slide'),dots=car.querySelectorAll('.ts-dot'),n=slides.length,cur=0,timer=null,DUR=7000,hover=false,focus=false;
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    car.style.setProperty('--ts-dur',DUR/1000+'s');
+    function show(i){
+      cur=(i+n)%n;
+      for(var k=0;k<n;k++){var on=k===cur;slides[k].classList.toggle('on',on);
+        if(on)slides[k].removeAttribute('aria-hidden');else slides[k].setAttribute('aria-hidden','true');
+        if(dots[k]){dots[k].classList.toggle('on',on);if(on)dots[k].setAttribute('aria-selected','true');else dots[k].removeAttribute('aria-selected');}}
+      restartBar();schedule();}
+    function restartBar(){var d=dots[cur];if(!d)return;var b=d.querySelector('.bar i');if(b){b.style.animation='none';void b.offsetWidth;b.style.animation='';}}
+    function schedule(){clearTimeout(timer);timer=null;
+      var paused=hover||focus||document.hidden;
+      car.classList.toggle('playing',!reduce&&n>1);car.classList.toggle('paused',paused);
+      if(n>1&&!reduce&&!paused)timer=setTimeout(function(){show(cur+1);},remain());}
+    // 暫停後繼續時，只跑剩下的時間（跟進度條同步）
+    var started=Date.now(),left=DUR;
+    function remain(){return left;}
+    var _show=show;show=function(i){left=DUR;started=Date.now();_show(i);};
+    function pause(){if(timer){left=Math.max(300,left-(Date.now()-started));}schedule();}
+    function resume(){started=Date.now();schedule();}
+    Array.prototype.forEach.call(dots,function(d){d.addEventListener('click',function(){show(+d.getAttribute('data-i'));});});
+    Array.prototype.forEach.call(car.querySelectorAll('.ts-arrow'),function(a){a.addEventListener('click',function(){show(cur+(+a.getAttribute('data-dir')));});});
+    car.addEventListener('mouseenter',function(){hover=true;pause();});
+    car.addEventListener('mouseleave',function(){hover=false;resume();});
+    car.addEventListener('focusin',function(e){var kb=true;try{kb=e.target.matches(':focus-visible');}catch(_){}if(kb){focus=true;pause();}});
+    car.addEventListener('focusout',function(e){if(focus&&!car.contains(e.relatedTarget)){focus=false;resume();}});
+    document.addEventListener('visibilitychange',function(){if(document.hidden)pause();else resume();});
+    car.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(cur-1);}else if(e.key==='ArrowRight'){show(cur+1);}});
+    var sx=null,sy=null;
+    car.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;},{passive:true});
+    car.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
+      if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))show(cur+(dx<0?1:-1));},{passive:true});
+    show(0);
+  }
+
   // 首頁新聞篩選
   var chips=document.querySelectorAll('#filters .chip');
   if(chips.length){Array.prototype.forEach.call(chips,function(ch){ch.addEventListener('click',function(){
