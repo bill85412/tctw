@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-copa-cm366-passenger-dressed-as-pilot-boston-card.jpg"
+share_image: "/assets/img/social/20261214-copa-cm366-passenger-dressed-as-pilot-boston-card.jpg"
 title: "巴拿馬航空乘客扮機師不聽勸 自稱能開飛機 波士頓警方登機門等候"
 slug: 20261214-copa-cm366-passenger-dressed-as-pilot-boston
 section: news
 category: safety
 date: 2026-12-14 20:49:54 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-copa-cm366-passenger-dressed-as-pilot-boston.jpg"
-image: "/assets/img/covers/20261214-copa-cm366-passenger-dressed-as-pilot-boston.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg/1280px-HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg/1280px-HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg"
 excerpt: "巴拿馬航空一班從巴拿馬市飛往波士頓的波音 737 上，一名穿著機師制服的乘客不聽空服員勸阻，還自稱「負責這架飛機」。機長在降落前約一小時要求警方到登機門等候。"
 description: "巴拿馬航空 CM366 班機從巴拿馬飛波士頓途中，一名打扮成機師的乘客不聽空服員指示、自稱能開飛機，機組要求波士頓羅根機場警方在登機門等候，航空公司與警方尚未說明後續。"
 photo_query: "Copa Airlines Boeing 737-800|Copa Airlines Boeing 737|Copa Airlines"
@@ -26,6 +28,8 @@ social_x: "巴拿馬航空飛波士頓班機上，一名穿機師制服的乘客
 ---
 
 巴拿馬航空（Copa Airlines）一班從巴拿馬市飛往美國波士頓的波音 737 上，一名穿著機師制服的乘客不理會空服員的指示，還聲稱自己「負責」這架飛機、可以開飛機。機長在降落前約一小時要求警方在登機門等候，班機 12 月 12 日（星期六）晚間安全降落在波士頓羅根國際機場（BOS）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg/1280px-HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG%2C_Rio_de_Janeiro%2C_Brazil.jpg" alt="巴拿馬航空波音 737-800" loading="lazy"><figcaption>巴拿馬航空波音 737-800（資料照，2023 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:HP-1825CMP_Copa_Airlines_Boeing_737-800_in_GIG,_Rio_de_Janeiro,_Brazil.jpg">Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 不讓用前艙廁所 乘客：我才是負責人
 
