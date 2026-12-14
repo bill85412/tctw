@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-wideroe-bergen-cabin-smoke-hospital-card.jpg"
+share_image: "/assets/img/social/20261214-wideroe-bergen-cabin-smoke-hospital-card.jpg"
 title: "Widerøe 班機機艙冒煙 降落卑爾根後 58 人送醫檢查"
 slug: 20261214-wideroe-bergen-cabin-smoke-hospital
 section: news
 category: safety
 date: 2026-12-14 14:53:46 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-wideroe-bergen-cabin-smoke-hospital.jpg"
-image: "/assets/img/covers/20261214-wideroe-bergen-cabin-smoke-hospital.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg/1280px-Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg/1280px-Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg"
 excerpt: "挪威 Widerøe 航空一架從桑德菲尤爾飛往卑爾根的班機，12 月 13 日晚間降落前機艙冒煙，飛機平安落地，機上 54 名乘客與 4 名機組員全部送往醫院檢查；卑爾根機場關閉兩個多小時。"
 description: "挪威 Widerøe 航空班機 12 月 13 日晚間飛往卑爾根途中機艙冒煙，降落後機上 58 人全數送醫檢查，卑爾根機場一度關閉。警方表示煙霧可能來自引擎的交流發電機，原因尚未確認。"
 photo_query: "Widerøe Flesland|Widerøe Dash 8|Wideroe Dash 8|Widerøe"
@@ -26,6 +28,8 @@ social_x: "Widerøe 班機飛卑爾根途中機艙冒煙，平安降落後機上
 ---
 
 挪威 Widerøe 航空一架從桑德菲尤爾（Sandefjord）飛往卑爾根（Bergen）的班機，12 月 13 日（星期日）晚間在降落前機艙冒煙。飛機平安降落卑爾根弗萊斯蘭機場（Bergen Airport Flesland），機上 54 名乘客與 4 名機組員全部撤離，隨後全數送往卑爾根的豪克蘭大學醫院（Haukeland University Hospital）接受檢查。卑爾根機場因此關閉兩個多小時。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg/1280px-Bergen_Airport_Flesland%2C_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_%28utgang%2C_avgangshall%29_etcDSC01012.jpg" alt="Widerøe 航空客機" loading="lazy"><figcaption>Widerøe 航空客機（資料照，2019 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Bergen_Airport_Flesland,_Norway_2019-11-21_Passengers_waiting_Gate_B16_B17_Wider%C3%B8e_Counter_Screens_Seating_(utgang,_avgangshall)_etcDSC01012.jpg">Wolfmann / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 降落前約 20 分鐘開始冒煙
 
