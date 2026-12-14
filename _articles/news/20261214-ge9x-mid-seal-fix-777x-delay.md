@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-ge9x-mid-seal-fix-777x-delay-card.jpg"
+share_image: "/assets/img/social/20261214-ge9x-mid-seal-fix-777x-delay-card.jpg"
 title: "GE9X 引擎密封件修正案未通過測試 波音 777X 時程再添變數"
 slug: 20261214-ge9x-mid-seal-fix-777x-delay
 section: news
 category: industry
 date: 2026-12-14 15:49:20 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-ge9x-mid-seal-fix-777x-delay.jpg"
-image: "/assets/img/covers/20261214-ge9x-mid-seal-fix-777x-delay.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg/1280px-N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg/1280px-N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg"
 excerpt: "GE Aerospace 為 777X 專用的 GE9X 引擎設計的中段密封件修正方案，新測試結果未能驗證其設計，GE 改採另一套方案，波音 777-9 的認證與交機時程再添不確定性。"
 description: "GE9X 引擎中段密封件耐久問題修正案未通過測試，GE Aerospace 改採新方案，波音 777X 認證與 2027 年交機時程再添變數。"
 photo_query: "Boeing 777-9|Boeing 777X"
@@ -26,6 +28,8 @@ social_x: "GE9X 密封件修正案未通過測試，GE 改採新方案，波音 
 ---
 
 美國奇異航太（GE Aerospace）美國時間 12 月 13 日（週日）證實，為波音 777X 專用引擎 GE9X 研擬的中段密封件（mid-seal）修正方案，新測試結果未能驗證其設計，GE 將改採另一套解決方案。這項變化讓已大幅延宕的 777X 認證與交機時程再添不確定性。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg/1280px-N779XX_B777-9%2C_Boeing%2C_Boeing_Field_09-15-26.jpg" alt="波音 777-9 測試機" loading="lazy"><figcaption>波音 777-9 測試機（資料照，2026 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N779XX_B777-9,_Boeing,_Boeing_Field_09-15-26.jpg">DUNCAN KIRK / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 修正案未達標準 改走「B 計畫」
 
