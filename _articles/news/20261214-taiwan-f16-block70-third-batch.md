@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-taiwan-f16-block70-third-batch-card.jpg"
+share_image: "/assets/img/social/20261214-taiwan-f16-block70-third-batch-card.jpg"
 title: "第 3 批 6 架 F-16 Block 70 年底前返台 首度包含雙座機"
 slug: 20261214-taiwan-f16-block70-third-batch
 section: news
 category: military
 date: 2026-12-14 23:51:54 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-taiwan-f16-block70-third-batch.jpg"
-image: "/assets/img/covers/20261214-taiwan-f16-block70-third-batch.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg"
 excerpt: "我國採購的第 3 批 6 架 F-16 Block 70 新戰機已飛抵美國德州沃斯堡，其中包含首架雙座機，預計年底前經夏威夷、關島飛返台東志航基地；國防部長顧立雄表示，有確切時程會再向外界說明。"
 description: "第 3 批 F-16V Block 70 戰機共 6 架、首度包含雙座 F-16D，已飛抵德州沃斯堡，預計年底前返台，將是我國 66 架新戰機至今數量最多的一批。"
 photo_query: "ROCAF F-16 Block 70|ROCAF F-16V|ROCAF F-16"
@@ -25,6 +27,8 @@ social: |
 social_x: "第 3 批 6 架 F-16 Block 70 已飛抵德州，首度包含雙座機，預計年底前返台。#F16V #空軍"
 ---
 我國向美國採購的 F-16 Block 70 新戰機（國軍稱 F-16V Block 70），第 3 批 6 架已從洛克希德馬丁（Lockheed Martin）位於南卡羅來納州的工廠出發，飛抵德州沃斯堡，其中首度包含 1 架雙座機。據中央社報導，知情人士證實這批戰機預計今年底前飛返台灣；國防部長顧立雄 12 月 14 日（星期一）表示，有確切的返國時程會再對外說明。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg" alt="中華民國空軍 F-16 戰機" loading="lazy"><figcaption>中華民國空軍 F-16 戰機（資料照，2023 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:ROCAF_F-16.jpg">Ryan00131 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 6 架戰機 首架雙座機在列
 
