@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261214-sun-phuquoc-airways-777-9-order-card.jpg"
+share_image: "/assets/img/social/20261214-sun-phuquoc-airways-777-9-order-card.jpg"
 title: "太陽富國航空訂最多 20 架波音 777-9 成越南首家 777X 客戶"
 slug: 20261214-sun-phuquoc-airways-777-9-order
 section: news
