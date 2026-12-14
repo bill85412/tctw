@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261214-neos-737-max-marsa-alam-tire-burst-card.jpg"
+share_image: "/assets/img/social/20261214-neos-737-max-marsa-alam-tire-burst-card.jpg"
 title: "Neos 737 MAX 埃及降落爆胎 馬薩阿拉姆機場暫時關閉"
 slug: 20261214-neos-737-max-marsa-alam-tire-burst
 section: news
 category: safety
 date: 2026-12-14 12:49:17 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261214-neos-737-max-marsa-alam-tire-burst.jpg"
-image: "/assets/img/covers/20261214-neos-737-max-marsa-alam-tire-burst.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg/1280px-Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg/1280px-Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg"
 excerpt: "義大利 Neos 航空一架從維羅納出發的波音 737 MAX 8，12 月 13 日在埃及馬薩阿拉姆機場降落時前輪爆胎、停在跑道上，106 名乘客與機組員都沒有受傷；機場暫時關閉，後續來自歐洲的航班改降赫爾格達。"
 description: "義大利 Neos 航空波音 737 MAX 8 在埃及馬薩阿拉姆機場降落時前輪爆胎，106 名乘客無人受傷，機場跑道暫時關閉，歐洲航班改降赫爾格達，埃及事故調查單位已展開調查。"
 photo_query: "Neos Boeing 737|Neos 737|Neos"
@@ -26,6 +28,8 @@ social_x: "Neos 航空 737 MAX 8 在埃及馬薩阿拉姆降落時前輪爆胎�
 ---
 
 義大利 Neos 航空一架波音 737 MAX 8，12 月 13 日（星期日）從義大利維羅納（Verona）飛抵埃及紅海度假區馬薩阿拉姆（Marsa Alam）時，在降落過程中前輪爆胎，飛機停在跑道上無法移動。埃及民航部表示，機上 106 名乘客與機組員全部安全下機，沒有人受傷；機場跑道暫時關閉，後續航班改降北方 200 多公里外的赫爾格達（Hurghada）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg/1280px-Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg" alt="Neos 航空波音 737" loading="lazy"><figcaption>Neos 航空波音 737（資料照，2025 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Boeing_737-800_-_EI-HIM_from_neos_at_LFBT_airport.jpg">Hugo LUC / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 前起落架輪胎爆裂 跑道被擋住
 
