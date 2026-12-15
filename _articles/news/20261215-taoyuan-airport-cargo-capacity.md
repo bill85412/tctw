@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-taoyuan-airport-cargo-capacity-card.jpg"
+share_image: "/assets/img/social/20261215-taoyuan-airport-cargo-capacity-card.jpg"
 title: "桃機貨運量逼近容量上限 交長：第三家地勤明年初進場"
 slug: 20261215-taoyuan-airport-cargo-capacity
 section: news
 category: industry
 date: 2026-12-15 16:51:12 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-taoyuan-airport-cargo-capacity.jpg"
-image: "/assets/img/covers/20261215-taoyuan-airport-cargo-capacity.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg"
 excerpt: "立委質詢指出，桃園機場今年貨運量預估 270 萬公噸，已逼近三大貨運站 288 萬公噸的設計容量。交通部長陳世凱表示，第三家國際地勤業者明年初進場，也正研議在新貨運區完成前增加貨運空間。"
 description: "桃園機場貨運量預估今年達 270 萬公噸，逼近貨運站 288 萬公噸設計容量。交通部長陳世凱在立法院表示，第三家地勤業者明年初進場，並研議增加貨運空間。"
 photo_query: "Taoyuan Cargo|Taoyuan freighter|Taoyuan International Airport"
@@ -25,6 +27,8 @@ social: |
 social_x: "桃機貨運今年估 270 萬公噸，逼近貨運站 288 萬公噸設計容量；交長陳世凱：第三家地勤明年初進場 #桃園機場"
 ---
 桃園國際機場的航空貨運量持續成長，已逼近現有貨運站的處理容量。立法院 12 月 15 日繼續施政總質詢，國民黨立委魯明哲質詢行政院長卓榮泰與交通部長陳世凱時指出，桃園機場今年貨運量預估達 270 萬公噸，而三大貨運站的設計總容量是 288 萬公噸。陳世凱回應，第三家國際地勤業者預計明年初進場，交通部也正與桃園機場公司研商，在新貨運區完成前先增加貨運空間。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_ANA_Cargo_Boeing_767-381F_JA601F_%40_RCTP_2026-11-29.jpg" alt="桃園國際機場的貨機" loading="lazy"><figcaption>桃園國際機場的貨機（資料照，2026 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(TWN-Taoyuan_City)_ANA_Cargo_Boeing_767-381F_JA601F_@_RCTP_2026-11-29.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 貨運量已達設計容量九成以上
 
