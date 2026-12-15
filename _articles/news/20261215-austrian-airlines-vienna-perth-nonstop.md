@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-austrian-airlines-vienna-perth-nonstop-card.jpg"
+share_image: "/assets/img/social/20261215-austrian-airlines-vienna-perth-nonstop-card.jpg"
 title: "奧地利航空將直飛柏斯 歐洲航空公司首條澳洲直航 2027 年 12 月上路"
 slug: 20261215-austrian-airlines-vienna-perth-nonstop
 section: news
 category: industry
 date: 2026-12-15 22:50:41 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-austrian-airlines-vienna-perth-nonstop.jpg"
-image: "/assets/img/covers/20261215-austrian-airlines-vienna-perth-nonstop.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg/1280px-Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg/1280px-Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg"
 excerpt: "奧地利航空宣布 2027 年 12 月 2 日起以波音 787-9 每週三班直飛維也納－柏斯，表示將是第一家以直飛定期航班連接歐洲與澳洲的歐洲航空公司，也是漢莎集團史上最長的航班。"
 description: "奧地利航空 2027 年 12 月起每週三班波音 787-9 直飛維也納－柏斯，成為首家直飛澳洲的歐洲航空公司，同時宣布 5 月開航維也納－首爾。"
 photo_query: "Austrian Airlines Boeing 787-9|Austrian Airlines 787|Austrian Airlines"
@@ -27,6 +29,8 @@ social_x: "奧地利航空 2027 年 12 月起以 787-9 直飛維也納－柏斯�
 ---
 
 漢莎集團（Lufthansa Group）旗下的奧地利航空（Austrian Airlines）12 月 15 日宣布，將從 2027 年 12 月 2 日起開航維也納（VIE）直飛澳洲柏斯（PER）的定期航線，以波音 787-9 每週飛航三班。奧航表示，這是第一條由歐洲航空公司經營、不經停直飛連接歐洲與澳洲的定期航線，也將是漢莎集團有史以來最長的航班。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg/1280px-Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg" alt="奧地利航空波音 787-9" loading="lazy"><figcaption>奧地利航空波音 787-9（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Austrian_Airlines_Boeing_767-300ER_OE-LAE_on_test_flight_out_of_Taoyuan_February_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 班表與機型
 
