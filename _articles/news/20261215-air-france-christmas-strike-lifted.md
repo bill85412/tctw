@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-air-france-christmas-strike-lifted-card.jpg"
+share_image: "/assets/img/social/20261215-air-france-christmas-strike-lifted-card.jpg"
 title: "法航機師、空服員撤回聖誕罷工 巴黎機場罷工仍未取消"
 slug: 20261215-air-france-christmas-strike-lifted
 section: news
 category: industry
 date: 2026-12-15 10:52:35 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-air-france-christmas-strike-lifted.jpg"
-image: "/assets/img/covers/20261215-air-france-christmas-strike-lifted.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg/1280px-F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg/1280px-F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg"
 excerpt: "法國政府在 2027 年預算案保留空勤人員離職補償金的舊有稅制後，法航機師與空服員工會撤回 12 月 17 日到 26 日的罷工預告；巴黎機場集團員工 12 月 17 日到 20 日的罷工預告則仍未撤回。"
 description: "法國航空機師工會 SNPL、SPAF 與空服員工會撤回 12 月 17 日起的聖誕罷工預告，起因是 2027 年預算案離職補償金課稅爭議；巴黎戴高樂、奧利機場罷工預告仍在。"
 photo_query: "Air France Airbus A350|Air France Airbus A220|Air France Airbus|Air France"
@@ -26,6 +28,8 @@ social_x: "法航機師、空服員撤回 12 月 17 日起聖誕罷工，巴黎�
 ---
 
 法國航空（Air France）聖誕假期的罷工危機暫時解除。代表機師的法國全國航空機師工會（SNPL, Syndicat national des pilotes de ligne）與法航集團機師工會（SPAF, Syndicat des pilotes d'Air France）在 12 月 12 日星期六撤回罷工預告，原本預計從 12 月 17 日星期四罷工到 12 月 26 日星期六；空服員工會也在同一天宣布撤回。不過，巴黎兩座主要機場的營運商員工另外發出的罷工預告仍然有效，時間正好落在聖誕假期第一個週末。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg/1280px-F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg" alt="法國航空客機" loading="lazy"><figcaption>法國航空客機（資料照，2026 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:F-HZUQ_-_Airbus_A220-300_-_Air_France_LHR_310326.jpg">kitmasterbloke / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 爭議焦點：離職補償金課稅
 
