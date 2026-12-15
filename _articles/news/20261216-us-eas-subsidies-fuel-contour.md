@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-us-eas-subsidies-fuel-contour-card.jpg"
+share_image: "/assets/img/social/20261216-us-eas-subsidies-fuel-contour-card.jpg"
 title: "燃油成本飆升 美國偏鄉航線業者要求提高補助"
 slug: 20261216-us-eas-subsidies-fuel-contour
 section: news
 category: industry
 date: 2026-12-16 07:49:23 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-us-eas-subsidies-fuel-contour.jpg"
-image: "/assets/img/covers/20261216-us-eas-subsidies-fuel-contour.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg/1280px-Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg/1280px-Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg"
 excerpt: "路透社獨家報導，承接美國「基本航空服務」偏鄉補助航線的 Contour 航空與 Surf Air Mobility，因燃油成本大漲向美國運輸部要求提高補助，運輸部表示正在評估。"
 description: "美國基本航空服務（EAS）偏鄉補助航線業者 Contour 航空、Surf Air 因燃油成本上漲，要求運輸部提高補助；Contour 希望每班補助增加約 15%。"
 photo_query: "Contour ERJ|Contour Airlines|Contour Aviation|Contour Embraer"
@@ -26,6 +28,8 @@ social_x: "燃油成本飆升，美國偏鄉補助航線業者 Contour、Surf Ai
 ---
 
 路透社（Reuters）12 月 15 日獨家報導，承接美國聯邦「基本航空服務」（EAS, Essential Air Service）補助航線的兩家業者 Contour 航空（Contour Airlines）與 Surf Air Mobility，因燃油成本大幅上漲，已向美國運輸部（DOT）要求提高補助金額。運輸部證實收到部分受補助業者針對油價的「反映」，正在評估相關請求，但沒有透露件數或其他細節。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg/1280px-Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg" alt="Contour 航空 Embraer 區域客機" loading="lazy"><figcaption>Contour 航空 Embraer 區域客機（資料照，2026 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Contour_Embraer_ERJ-135_N534CN_BWI_MD2.jpg">Acroterion / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 油價一年漲近六成
 
