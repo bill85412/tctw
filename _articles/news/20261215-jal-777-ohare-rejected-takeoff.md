@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-jal-777-ohare-rejected-takeoff-card.jpg"
+share_image: "/assets/img/social/20261215-jal-777-ohare-rejected-takeoff-card.jpg"
 title: "日航 777 芝加哥歐海爾中止起飛 聯航機組目擊引擎火球"
 slug: 20261215-jal-777-ohare-rejected-takeoff
 section: news
 category: safety
 date: 2026-12-15 14:51:52 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-jal-777-ohare-rejected-takeoff.jpg"
-image: "/assets/img/covers/20261215-jal-777-ohare-rejected-takeoff.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg/1280px-JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg/1280px-JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg"
 excerpt: "日本航空一架波音 777-300ER 於美國時間 12 月 14 日在芝加哥歐海爾機場起飛滾行時中止起飛，附近聯合航空機組向塔台通報看見左引擎出現火球；該班飛往東京羽田的 JL9 取消，目前未傳出人員受傷。"
 description: "日本航空 JL9 波音 777-300ER 在芝加哥歐海爾機場中止起飛，聯合航空機組通報目擊左引擎火球，班機取消、旅客下機，原因仍在調查中。"
 photo_query: "JA743J JAL|JA743J Japan Airlines|Japan Airlines 777 346|JAL 777 346|Japan Airlines 777"
@@ -25,6 +27,8 @@ social: |
 social_x: "日航 777 芝加哥歐海爾中止起飛，聯航機組通報看見左引擎火球，JL9 取消、未傳出傷亡。#日本航空 #中止起飛"
 ---
 日本航空（JAL）一架波音 777-300ER 客機，美國中部時間 12 月 14 日（週一）在芝加哥歐海爾國際機場（ORD）起飛滾行途中中止起飛（RTO, Rejected Takeoff）。根據航空媒體 Simple Flying 引述的航管錄音，同樣在機場內的一架聯合航空客機機組向塔台通報，看見這架日航客機的左引擎冒出火球。該班機原定執飛 JL9 飛往東京羽田，事後取消，旅客下機改排其他航班，目前沒有人員受傷的報告。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg/1280px-JA743J_Boeing_773_JAL_Japan_Airlines_%2813891506675%29.jpg" alt="日本航空波音 777-300ER" loading="lazy"><figcaption>日本航空波音 777-300ER（資料照，2014 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:JA743J_Boeing_773_JAL_Japan_Airlines_(13891506675).jpg">Aeroprints.com / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption></figure>
 
 ## 事件經過
 
