@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261215-porter-pilots-72-hour-strike-notice-card.jpg"
+share_image: "/assets/img/social/20261215-porter-pilots-72-hour-strike-notice-card.jpg"
 title: "波特航空機師發出 72 小時罷工通知 最快 12 月 17 日晚間罷工"
 slug: 20261215-porter-pilots-72-hour-strike-notice
 section: news
