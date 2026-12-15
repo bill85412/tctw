@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-taiwan-mnd-drone-tender-2299-sets-card.jpg"
+share_image: "/assets/img/social/20261215-taiwan-mnd-drone-tender-2299-sets-card.jpg"
 title: "國軍 321 億元招標 5 型無人機 全機零組件禁用中國製"
 slug: 20261215-taiwan-mnd-drone-tender-2299-sets
 section: news
 category: military
 date: 2026-12-15 13:53:38 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-taiwan-mnd-drone-tender-2299-sets.jpg"
-image: "/assets/img/covers/20261215-taiwan-mnd-drone-tender-2299-sets.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chien_hsiang_loitering_munition.jpg/1280px-Chien_hsiang_loitering_munition.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chien_hsiang_loitering_munition.jpg/1280px-Chien_hsiang_loitering_munition.jpg"
 excerpt: "國防部軍備局 12 月 14 日公告「沉浸式無人機等 5 項」採購案，總預算新台幣 321 億 9,381 萬元、共 2,299 套，明定全機零組件不得使用中國製造或中國廠牌產品，預計 2027 年 1 月 15 日開標。"
 description: "國防部軍備局公告 321 億元無人機採購案，含沉浸式、投彈式、中程自殺式、小型自殺式與濱海監偵型 5 型共 2,299 套，要求非紅供應鏈、國內產製或組裝。"
 photo_query: "Chien hsiang loitering munition|NCSIST Albatross|NCSIST Cardinal"
@@ -26,6 +28,8 @@ social_x: "國防部軍備局公告 321 億元採購 5 型無人機共 2,299 套
 ---
 
 國防部軍備局 12 月 14 日（週一）在政府電子採購網公告「沉浸式無人機等 5 項」採購案，總預算新台幣 321 億 9,381 萬元，一次採購 5 種軍用無人機共 2,299 套。招標文件明定，全機零組件不得使用中國製造或中國廠牌產品，各型無人機也必須在台灣國內產製或組裝。依自由時報報導，本案預計 2027 年 1 月 15 日開標。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chien_hsiang_loitering_munition.jpg/1280px-Chien_hsiang_loitering_munition.jpg" alt="中科院研製的國軍無人機系統" loading="lazy"><figcaption>中科院研製的國軍無人機系統（資料照，2019 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Chien_hsiang_loitering_munition.jpg">Kenchen945 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 5 型無人機、2,299 套
 
