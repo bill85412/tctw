@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-south-korea-first-c-390-delivery-card.jpg"
+share_image: "/assets/img/social/20261215-south-korea-first-c-390-delivery-card.jpg"
 title: "南韓空軍首架 C-390 運輸機正式交機 成東亞首個用戶"
 slug: 20261215-south-korea-first-c-390-delivery
 section: news
 category: military
 date: 2026-12-15 21:51:47 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-south-korea-first-c-390-delivery.jpg"
-image: "/assets/img/covers/20261215-south-korea-first-c-390-delivery.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg/1280px-16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg/1280px-16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg"
 excerpt: "巴西航空工業 12 月 15 日在南韓城南的首爾空軍基地，把首架 C-390「千禧年」運輸機正式交給南韓空軍，南韓成為這款噴射運輸機在東亞的第一個用戶，另外 2 架預計 2027 年底前交齊。"
 description: "巴西航空工業 C-390 運輸機首架交機南韓空軍，是南韓第一款噴射戰術運輸機，也讓南韓成為 C-390 在東亞的首個用戶，3 架採購案總預算 7,100 億韓元。"
 photo_query: "Embraer C-390|Embraer KC-390|C-390 Millennium"
@@ -25,6 +27,8 @@ social: |
 social_x: "南韓空軍首架 C-390 運輸機 12 月 15 日正式交機，成為這款機型在東亞的首個用戶。#南韓空軍 #C390"
 ---
 巴西航空工業（Embraer）12 月 15 日（星期二）在南韓城南市的首爾空軍基地（Seoul Air Base），把首架 C-390「千禧年」（Millennium）運輸機正式交給南韓空軍（ROKAF），由南韓空軍參謀總長 Kim Jun-ho 上將主持交機典禮。南韓因此成為 C-390 在東亞的第一個用戶，這也是南韓空軍第一款噴射推進的戰術運輸機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg/1280px-16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390%2C_vodn%C3%AD_br%C3%A1na_%281%29.jpg" alt="巴西航空工業 C-390 運輸機" loading="lazy"><figcaption>巴西航空工業 C-390 運輸機（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:16_07_2026_Slavnostn%C3%AD_p%C5%99evzet%C3%AD_letounu_Embraer_C-390,_vodn%C3%AD_br%C3%A1na_(1).jpg">Romanvysansky / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 三年前擊敗 C-130J、A400M 勝出
 
