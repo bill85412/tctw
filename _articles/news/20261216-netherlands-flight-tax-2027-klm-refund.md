@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-netherlands-flight-tax-2027-klm-refund-card.jpg"
+share_image: "/assets/img/social/20261216-netherlands-flight-tax-2027-klm-refund-card.jpg"
 title: "荷蘭 2027 年機票稅定案 長程降至 59.43 歐元、KLM 退差額"
 slug: 20261216-netherlands-flight-tax-2027-klm-refund
 section: news
 category: reg
 date: 2026-12-16 06:49:16 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-netherlands-flight-tax-2027-klm-refund.jpg"
-image: "/assets/img/covers/20261216-netherlands-flight-tax-2027-klm-refund.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/KLM_Boeing_777-200ER_PH-BQE_MD1.jpg/1280px-KLM_Boeing_777-200ER_PH-BQE_MD1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/KLM_Boeing_777-200ER_PH-BQE_MD1.jpg/1280px-KLM_Boeing_777-200ER_PH-BQE_MD1.jpg"
 excerpt: "荷蘭參議院 12 月 15 日通過 2027 年稅制方案，機票稅自 2027 年 1 月 1 日起依飛行距離分三級，最高一級從原訂 74.81 歐元降為 59.43 歐元；荷蘭皇家航空將退還已購票旅客每人 15.38 歐元差額。"
 description: "荷蘭 2027 年機票稅定案，依距離分 31.04、49.87、59.43 歐元三級，長程稅率比原案少 15.38 歐元，荷蘭皇家航空（KLM）將主動聯繫已購票旅客退還差額。"
 photo_query: "KLM Boeing 777|KLM Boeing 787|KLM Airbus A330|KLM"
@@ -26,6 +28,8 @@ social_x: "荷蘭 2027 年長程機票稅定案為每人 59.43 歐元，比原�
 ---
 
 荷蘭參議院（Eerste Kamer）12 月 15 日（星期二）通過《2027 年稅制方案》（Belastingplan 2027），從荷蘭機場出發的旅客，2027 年 1 月 1 日起要依飛行距離繳交三種不同金額的機票稅（vliegbelasting）。其中長程航線的最高一級稅率，從政府原本規劃的每人 74.81 歐元調降為 59.43 歐元。荷蘭皇家航空（KLM）隨即表示，已經用較高稅額買好 2027 年機票的旅客，將拿回差額。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/KLM_Boeing_777-200ER_PH-BQE_MD1.jpg/1280px-KLM_Boeing_777-200ER_PH-BQE_MD1.jpg" alt="荷蘭皇家航空（KLM）客機" loading="lazy"><figcaption>荷蘭皇家航空（KLM）客機（資料照，2026 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-200ER_PH-BQE_MD1.jpg">Acroterion / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 依距離分三級
 
