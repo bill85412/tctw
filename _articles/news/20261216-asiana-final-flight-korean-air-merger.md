@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-asiana-final-flight-korean-air-merger-card.jpg"
+share_image: "/assets/img/social/20261216-asiana-final-flight-korean-air-merger-card.jpg"
 title: "韓亞航空今晚飛完最後一班 明起併入大韓航空"
 slug: 20261216-asiana-final-flight-korean-air-merger
 section: news
 category: industry
 date: 2026-12-16 00:46:30 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-asiana-final-flight-korean-air-merger.jpg"
-image: "/assets/img/covers/20261216-asiana-final-flight-korean-air-merger.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg"
 excerpt: "韓亞航空 12 月 16 日以成田飛仁川的 OZ1073 班機畫下句點，結束 38 年獨立營運；17 日起所有航班改由大韓航空營運、改用 KE 班號。"
 description: "韓亞航空 12 月 16 日飛完最後一班 OZ1073，同日退出星空聯盟；大韓航空 17 日起完成合併，韓亞航班改用 KE 班號，哩程可依比例轉換。"
 photo_query: "Asiana Airlines Airbus A350|Asiana Airlines Airbus A321|Asiana Airlines Airbus A330|Asiana Airlines"
@@ -26,6 +28,8 @@ social_x: "韓亞航空 12 月 16 日飛完最後一班 OZ1073，17 日起併入
 ---
 
 韓亞航空（Asiana Airlines）12 月 16 日（星期三）將飛完最後一批以自身名義營運的航班，結束 38 年的獨立營運。依大韓航空與韓亞的合併計畫，16 日是兩家公司的法定合併日，整合後的大韓航空（Korean Air）17 日起正式上路，原本的韓亞航班全部改由大韓航空營運。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg/1280px-%28JPN-Chiba%29_Asiana_Airlines_Airbus_A350-941_HL8521_%40_RJAA_2026-06-12.jpg" alt="韓亞航空客機" loading="lazy"><figcaption>韓亞航空客機（資料照，2026 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_Asiana_Airlines_Airbus_A350-941_HL8521_@_RJAA_2026-06-12.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 最後一班：成田飛仁川 OZ1073
 
