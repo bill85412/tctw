@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261215-air-india-ai171-report-sealed-cover-card.jpg"
+share_image: "/assets/img/social/20261215-air-india-ai171-report-sealed-cover-card.jpg"
 title: "印度航空 171 號班機墜毀案 最高法院要求調查報告密封呈交"
 slug: 20261215-air-india-ai171-report-sealed-cover
 section: news
