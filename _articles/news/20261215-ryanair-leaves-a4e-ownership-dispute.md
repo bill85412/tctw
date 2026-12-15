@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261215-ryanair-leaves-a4e-ownership-dispute-card.jpg"
+share_image: "/assets/img/social/20261215-ryanair-leaves-a4e-ownership-dispute-card.jpg"
 title: "瑞安航空退出歐洲航空公司協會 A4E 控漢莎、法荷航破壞共識"
 slug: 20261215-ryanair-leaves-a4e-ownership-dispute
 section: news
