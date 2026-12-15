@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261215-saudi-arabia-f-35-loa-signed-card.jpg"
+share_image: "/assets/img/social/20261215-saudi-arabia-f-35-loa-signed-card.jpg"
 title: "沙烏地簽 F-35 發價書 48 架、總額 243 億美元"
 slug: 20261215-saudi-arabia-f-35-loa-signed
 section: news
