@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-my-freighter-777-8f-loi-card.jpg"
+share_image: "/assets/img/social/20261215-my-freighter-777-8f-loi-card.jpg"
 title: "烏茲別克 My Freighter 擬購 5 架波音 777-8 貨機"
 slug: 20261215-my-freighter-777-8f-loi
 section: news
 category: industry
 date: 2026-12-15 08:54:34 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-my-freighter-777-8f-loi.jpg"
-image: "/assets/img/covers/20261215-my-freighter-777-8f-loi.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Tashkent_international_airport_-_2025-05-23a.jpg/1280px-Tashkent_international_airport_-_2025-05-23a.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Tashkent_international_airport_-_2025-05-23a.jpg/1280px-Tashkent_international_airport_-_2025-05-23a.jpg"
 excerpt: "烏茲別克貨運航空 My Freighter 與波音簽署不具約束力的意向書，擬購 5 架 777-8 貨機，公司稱這是第一次直接向波音購機，也將是中亞第一批 777-8F。"
 description: "烏茲別克貨運航空 My Freighter 簽意向書擬購 5 架波音 777-8 貨機，成為中亞首家 777-8F 客戶；波音預計 2028 年底交付首架 777-8，777X 認證仍有變數。"
 photo_query: "My Freighter B767|My Freighter|Tashkent International Airport"
@@ -26,6 +28,8 @@ social_x: "烏茲別克貨運航空 My Freighter 簽意向書擬購 5 架波音 
 ---
 
 總部設在烏茲別克首都塔什干（Tashkent）的貨運航空公司 My Freighter 表示，已與波音（Boeing）簽署不具約束力的意向書（LOI, Letter of Intent），擬購 5 架 777-8 貨機（777-8F）。據航空貨運媒體 Air Cargo News 報導，公司執行長暨共同創辦人阿布杜拉赫曼諾夫（Abdulaziz Abdurakhmanov）12 月 14 日宣布這項消息，他說這將是「中亞第一批波音 777-8F」，也是 My Freighter 第一次直接向波音下單。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Tashkent_international_airport_-_2025-05-23a.jpg/1280px-Tashkent_international_airport_-_2025-05-23a.jpg" alt="My Freighter 貨機" loading="lazy"><figcaption>My Freighter 貨機（資料照，2025 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Tashkent_international_airport_-_2025-05-23a.jpg">Dinamik / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 邁阿密 G20 場邊簽署
 
