@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-airbus-a350f-msn701-first-flight-card.jpg"
+share_image: "/assets/img/social/20261215-airbus-a350f-msn701-first-flight-card.jpg"
 title: "空巴 A350F 第二架試飛機首飛 接手系統與極端氣候測試"
 slug: 20261215-airbus-a350f-msn701-first-flight
 section: news
 category: industry
 date: 2026-12-15 23:52:14 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-airbus-a350f-msn701-first-flight.jpg"
-image: "/assets/img/covers/20261215-airbus-a350f-msn701-first-flight.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg/1280px-Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg/1280px-Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg"
 excerpt: "空中巴士 A350F 貨機第二架試飛機（MSN701）12 月 15 日從土魯斯首飛約 3 小時，將負責系統驗證、高低溫測試與裝卸貨程序，空巴目標 2027 年下半年取得認證並首度交機。"
 description: "空中巴士 A350F 貨機第二架試飛機 MSN701 在土魯斯首飛，加入試飛計畫負責系統與高低溫測試；A350F 累計 115 架訂單，目標 2027 年下半年交機。"
 photo_query: "Airbus A350F|Airbus A350 F-WMIL|Airbus A350 F-WXWB|Airbus A350 Toulouse"
@@ -26,6 +28,8 @@ social_x: "空巴 A350F 第二架試飛機 12 月 15 日在土魯斯首飛約 3 
 ---
 
 空中巴士（Airbus）A350F 貨機的第二架試飛機，製造序號 MSN701，12 月 15 日星期二上午從法國土魯斯（Toulouse）起飛，完成首次飛行。據 FlightGlobal 報導，這架使用試飛註冊號 F-WCGO 的飛機在當地時間上午 10 點 30 分前不久升空，飛行約 3 小時後返回土魯斯。德國航空媒體 aero.de 指出，這架飛機以呼號 AIB01GO 出發，中午前後飛到法國大西洋沿岸上空。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg/1280px-Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg" alt="空中巴士 A350 試飛機" loading="lazy"><figcaption>空中巴士 A350 試飛機（資料照，2026 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg">Hugo LUC / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 兩架試飛機分工
 
