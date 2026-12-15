@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261215-el-al-ly008-jfk-ground-collision-card.jpg"
+share_image: "/assets/img/social/20261215-el-al-ly008-jfk-ground-collision-card.jpg"
 title: "以航 787 紐約甘迺迪機場後推 擦撞達美連線 CRJ-900"
 slug: 20261215-el-al-ly008-jfk-ground-collision
 section: news
 category: safety
 date: 2026-12-15 15:52:00 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261215-el-al-ly008-jfk-ground-collision.jpg"
-image: "/assets/img/covers/20261215-el-al-ly008-jfk-ground-collision.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg/1280px-Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg/1280px-Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg"
 excerpt: "以色列航空飛往特拉維夫的 LY008 班機，美東時間 12 月 15 日凌晨在紐約甘迺迪機場後推時，與一架飛往水牛城的達美連線 CRJ-900 發生地面擦撞；以航取消航班，旅客將改搭其他班機。"
 description: "以色列航空波音 787 在紐約甘迺迪機場後推時擦撞達美連線 CRJ-900，LY008 航班取消。以航稱旅客與機組安全未受威脅，受傷情況說法不一，原因仍在調查中。"
 photo_query: "El Al 787-9|El Al Boeing 787|El Al Dreamliner"
@@ -25,6 +27,8 @@ social: |
 social_x: "以航 787 在紐約甘迺迪機場後推時擦撞達美連線 CRJ-900，飛往特拉維夫的 LY008 取消。#以色列航空 #甘迺迪機場"
 ---
 以色列航空（El Al）一架波音 787 客機，美東時間 12 月 15 日（週二）凌晨在紐約甘迺迪國際機場（JFK）從登機門後推（pushback）時，與一架達美連線（Delta Connection）的龐巴迪 CRJ-900 發生地面擦撞。以航原定執飛的 LY008 班機（紐約飛特拉維夫）因此取消，旅客下機後將改搭其他航班；兩架飛機的實際損傷程度與碰撞原因，目前都還沒有官方說明。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg/1280px-Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg" alt="以色列航空波音 787" loading="lazy"><figcaption>以色列航空波音 787（資料照，2024 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Boeing_787-9_Dreamliner_-_EL_AL_Israel_Airlines_-_4X-EDA.jpg">Oleg Yunakov / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 事件經過
 
