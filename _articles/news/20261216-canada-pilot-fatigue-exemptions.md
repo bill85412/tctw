@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-canada-pilot-fatigue-exemptions-card.jpg"
+share_image: "/assets/img/social/20261216-canada-pilot-fatigue-exemptions-card.jpg"
 title: "加拿大放寬 18 家北部航空機師執勤上限 工會要求撤回"
 slug: 20261216-canada-pilot-fatigue-exemptions
 section: news
 category: reg
 date: 2026-12-16 14:49:43 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-canada-pilot-fatigue-exemptions.jpg"
-image: "/assets/img/covers/20261216-canada-pilot-fatigue-exemptions.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Air_Tindi_Dash_7_-_CYZF.jpg/1280px-Air_Tindi_Dash_7_-_CYZF.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Air_Tindi_Dash_7_-_CYZF.jpg/1280px-Air_Tindi_Dash_7_-_CYZF.jpg"
 excerpt: "加拿大運輸部核准 18 家服務北部與偏遠社區的航空公司，豁免部分機師疲勞管理規定，每日最長執勤時間可從 13 小時延長到 14 小時。加拿大機師協會 12 月 15 日要求交通部長麥金農立即撤回。"
 description: "加拿大運輸部核准 18 家北部與偏遠地區航空公司豁免機師疲勞規定，執勤上限放寬至每日 14 小時、每週 70 小時，加拿大機師協會 ALPA 要求撤回並重新審查飛安風險。"
 photo_query: "Air Tindi Dash 7|Air Tindi|Yellowknife Airport"
@@ -26,6 +28,8 @@ social_x: "加拿大核准 18 家北部航空公司豁免機師疲勞規定，�
 ---
 
 加拿大運輸部（Transport Canada）近日核准 18 家服務北部與偏遠社區的航空公司，豁免部分聯邦機師疲勞管理規定，讓機師每天、每週與每 28 天的執勤時間上限都能延長。代表加拿大機師的加拿大航空公司機師協會（ALPA Canada, Air Line Pilots Association）12 月 15 日（星期二）發表聲明，要求交通部長麥金農（Steven MacKinnon）立即撤回這些豁免。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Air_Tindi_Dash_7_-_CYZF.jpg/1280px-Air_Tindi_Dash_7_-_CYZF.jpg" alt="加拿大北部航空公司 Air Tindi 的飛機" loading="lazy"><figcaption>加拿大北部航空公司 Air Tindi 的飛機（資料照，2020 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Air_Tindi_Dash_7_-_CYZF.jpg">AirTindi / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 執勤上限延長一小時以上
 
