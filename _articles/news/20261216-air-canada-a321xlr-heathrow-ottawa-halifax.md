@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261216-air-canada-a321xlr-heathrow-ottawa-halifax-card.jpg"
+share_image: "/assets/img/social/20261216-air-canada-a321xlr-heathrow-ottawa-halifax-card.jpg"
 title: "加航 A321XLR 進軍倫敦希斯洛 渥太華、哈利法克斯冬季改派窄體機"
 slug: 20261216-air-canada-a321xlr-heathrow-ottawa-halifax
 section: news
