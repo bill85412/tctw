@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261216-trump-turkey-f35-all-set-to-go-card.jpg"
+share_image: "/assets/img/social/20261216-trump-turkey-f35-all-set-to-go-card.jpg"
 title: "川普稱土耳其符合購買 F-35 資格 S-400 去向仍未證實"
 slug: 20261216-trump-turkey-f35-all-set-to-go
 section: news
