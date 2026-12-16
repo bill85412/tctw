@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-aer-lingus-forsa-strike-dec-23-card.jpg"
+share_image: "/assets/img/social/20261216-aer-lingus-forsa-strike-dec-23-card.jpg"
 title: "愛爾蘭航空員工 12 月 23 日罷工 12 小時 抗議強制裁員"
 slug: 20261216-aer-lingus-forsa-strike-dec-23
 section: news
 category: industry
 date: 2026-12-16 12:50:11 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-aer-lingus-forsa-strike-dec-23.jpg"
-image: "/assets/img/covers/20261216-aer-lingus-forsa-strike-dec-23.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg/1280px-Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg/1280px-Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg"
 excerpt: "愛爾蘭工會 Fórsa 宣布，代表的愛爾蘭航空空服員與總部員工將在 12 月 23 日上午 5 點到下午 5 點停工 12 小時，抗議公司明年 1 月起的強制裁員；愛爾蘭航空要求工會 24 小時內撤回、改到職場關係委員會協商。"
 description: "愛爾蘭航空空服員與總部員工 12 月 23 日罷工 12 小時，Fórsa 工會抗議強制裁員，聖誕節前旺季約 2 萬名旅客恐受影響。"
 photo_query: "Aer Lingus Airbus A320|Aer Lingus A320|Aer Lingus"
@@ -26,6 +28,8 @@ social_x: "愛爾蘭航空空服員與總部員工 12 月 23 日罷工 12 小時
 ---
 
 愛爾蘭工會 Fórsa 12 月 15 日（星期二）宣布，所代表的愛爾蘭航空（Aer Lingus）空服員與總部辦公室員工，將在 12 月 23 日（星期三）上午 5 點到下午 5 點（愛爾蘭時間）停工 12 小時，並從同一天起實施「依法工作」（work-to-rule），包括拒絕所有加班。工會表示，行動是為了抗議公司計畫在明年 1 月開始強制裁員。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg/1280px-Aer_Lingus%2C_EI-DEK%2C_Airbus_A320-214_%40_CDG%2C_Oct_2024.jpg" alt="愛爾蘭航空空巴 A320" loading="lazy"><figcaption>愛爾蘭航空空巴 A320（資料照，2024 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Aer_Lingus,_EI-DEK,_Airbus_A320-214_@_CDG,_Oct_2024.jpg">DaHuzyBru / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 12 月 23 日是聖誕節前最忙碌的出行日之一。據《愛爾蘭時報》（The Irish Times）報導，當天約有 2 萬名愛爾蘭航空旅客可能受到影響；《愛爾蘭觀察家報》（Irish Examiner）指出，都柏林機場當天預計有超過 10 萬名旅客進出，是聖誕節前第二忙的一天，科克與香農機場也各有 7,000 人以上。
 
