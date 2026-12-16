@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261216-uk-saf-mandate-hefa-cap-ptl-cut-card.jpg"
+share_image: "/assets/img/social/20261216-uk-saf-mandate-hefa-cap-ptl-cut-card.jpg"
 title: "英國放寬永續航空燃油規定 進階 SAF 目標四年砍至 25%"
 slug: 20261216-uk-saf-mandate-hefa-cap-ptl-cut
 section: news
