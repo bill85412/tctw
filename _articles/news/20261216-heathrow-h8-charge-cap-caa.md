@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261216-heathrow-h8-charge-cap-caa-card.jpg"
+share_image: "/assets/img/social/20261216-heathrow-h8-charge-cap-caa-card.jpg"
 title: "希斯洛機場收費上限提案 2027 起每位旅客平均 29.32 英鎊"
 slug: 20261216-heathrow-h8-charge-cap-caa
 section: news
