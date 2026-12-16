@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-delta-dl2063-757-depressurization-jacksonville-card.jpg"
+share_image: "/assets/img/social/20261216-delta-dl2063-757-depressurization-jacksonville-card.jpg"
 title: "達美 757 客艙加壓異常氧氣面罩落下 轉降傑克森維爾"
 slug: 20261216-delta-dl2063-757-depressurization-jacksonville
 section: news
 category: safety
 date: 2026-12-16 15:53:08 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-delta-dl2063-757-depressurization-jacksonville.jpg"
-image: "/assets/img/covers/20261216-delta-dl2063-757-depressurization-jacksonville.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg/1280px-N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg/1280px-N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg"
 excerpt: "達美航空 DL2063 從羅德岱堡飛往亞特蘭大途中發生客艙加壓問題，客艙氧氣面罩落下，客機轉降傑克森維爾安全落地，機上共有 199 名乘客與 6 名組員。"
 description: "達美航空 DL2063 波音 757 於 12 月 15 日從羅德岱堡飛亞特蘭大途中客艙加壓異常、氧氣面罩落下，轉降傑克森維爾，FAA 表示將調查原因。"
 photo_query: "Delta N685DA|Delta Air Lines Boeing 757-232|Delta Boeing 757"
@@ -27,6 +29,8 @@ social_x: "達美 DL2063 波音 757 客艙加壓異常、氧氣面罩落下，�
 ---
 
 達美航空（Delta Air Lines）一架從佛羅里達州羅德岱堡（Fort Lauderdale）飛往亞特蘭大的班機，美國東部時間 12 月 15 日（星期二）下午在飛行途中發生客艙加壓問題，客艙氧氣面罩落下，客機轉降傑克森維爾國際機場（JAX）。客機安全落地並滑行至登機門。達美尚未說明機上是否有人受傷，AIRLIVE 則報導沒有乘客或組員受傷。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg/1280px-N685DA_-_Boeing_757-232_-_Delta_Air_Lines_%2836726171210%29.jpg" alt="達美航空波音 757-200" loading="lazy"><figcaption>達美航空波音 757-200（資料照，2017 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N685DA_-_Boeing_757-232_-_Delta_Air_Lines_(36726171210).jpg">Colin Brown from St Ann, MO, USA / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 機上 205 人 轉降傑克森維爾
 
