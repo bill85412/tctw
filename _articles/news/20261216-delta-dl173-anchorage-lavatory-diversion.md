@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-delta-dl173-anchorage-lavatory-diversion-card.jpg"
+share_image: "/assets/img/social/20261216-delta-dl173-anchorage-lavatory-diversion-card.jpg"
 title: "乘客與妻子反鎖廁所 達美 A350 飛首爾轉降安克拉治"
 slug: 20261216-delta-dl173-anchorage-lavatory-diversion
 section: news
 category: safety
 date: 2026-12-16 10:50:55 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-delta-dl173-anchorage-lavatory-diversion.jpg"
-image: "/assets/img/covers/20261216-delta-dl173-anchorage-lavatory-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg/1280px-%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg/1280px-%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg"
 excerpt: "達美航空 DL173 從鹽湖城飛往首爾仁川途中，一名男性乘客和妻子反鎖在廁所內不肯出來，空中巴士 A350-900 最後轉降阿拉斯加安克拉治，執法人員與醫護人員到場迎接。"
 description: "達美航空 DL173 鹽湖城飛首爾航班，因乘客與妻子反鎖機上廁所，A350 轉降阿拉斯加安克拉治機場，飛行近 10 小時後落地，執法與醫護人員到場。"
 photo_query: "Delta A350-900 N570DZ|Delta Air Lines Airbus A350-941|Delta Airbus A350-900|Delta Air Lines A350"
@@ -27,6 +29,8 @@ social_x: "達美 DL173 鹽湖城飛首爾，乘客與妻子反鎖機上廁所�
 ---
 
 達美航空（Delta Air Lines）一架從美國鹽湖城飛往南韓首爾仁川的 DL173 班機，美國時間 12 月 14 日（星期一）因一名男性乘客和妻子把自己反鎖在機上廁所、遲遲不肯出來，最後轉降阿拉斯加的安克拉治國際機場（ANC）。這架空中巴士 A350-900 在空中飛了 9 小時 45 分鐘才落地，執法人員與醫護人員已到場迎接班機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg/1280px-%28JPN-Tokyo%29_Delta_Air_Lines_Airbus_A350-941_N503DN_%40_RJTT_2026-06-09.jpg" alt="達美航空空中巴士 A350-900" loading="lazy"><figcaption>達美航空空中巴士 A350-900（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(JPN-Tokyo)_Delta_Air_Lines_Airbus_A350-941_N503DN_@_RJTT_2026-06-09.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 北太平洋上空出狀況
 
