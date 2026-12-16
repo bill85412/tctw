@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-wizz-air-w61161-budapest-diversion-card.jpg"
+share_image: "/assets/img/social/20261216-wizz-air-w61161-budapest-diversion-card.jpg"
 title: "威茲航空 A321neo 克羅埃西亞上空急降 轉降布達佩斯"
 slug: 20261216-wizz-air-w61161-budapest-diversion
 section: news
 category: safety
 date: 2026-12-16 16:51:26 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-wizz-air-w61161-budapest-diversion.jpg"
-image: "/assets/img/covers/20261216-wizz-air-w61161-budapest-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg/1280px-9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg/1280px-9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg"
 excerpt: "威茲航空 W61161 從波蘭卡托維治飛往馬爾他途中，在克羅埃西亞上空不到 5 分鐘下降約 21,000 呎，隨後轉降布達佩斯安全落地。航空公司證實是技術問題，但未說明細節。"
 description: "威茲航空 W61161 空巴 A321neo 12 月 15 日從卡托維治飛馬爾他，在克羅埃西亞上空快速下降後轉降布達佩斯，威茲航空稱是技術問題，匈牙利媒體指向客艙加壓。"
 photo_query: "Wizz Air A321neo|Wizz Air A321-271NX|Wizz Air A321"
@@ -26,6 +28,8 @@ social_x: "威茲航空 W61161 A321neo 在克羅埃西亞上空不到 5 分鐘�
 ---
 
 匈牙利廉價航空威茲航空（Wizz Air）一架從波蘭卡托維治（Katowice）飛往馬爾他的空巴 A321neo，12 月 15 日（星期二）清晨在克羅埃西亞北部上空突然快速下降，隨後掉頭轉降匈牙利布達佩斯，在機場消防與救護人員待命下安全落地。威茲航空證實轉降是因為「技術問題」，但沒有說明是哪個系統出狀況。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg/1280px-9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg" alt="威茲航空空巴 A321neo" loading="lazy"><figcaption>威茲航空空巴 A321neo（資料照，2025 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:9H-WNF_-_Airbus_A321-271NX_-_Wizz_Air_LGW_110225.jpg">kitmasterbloke / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 不到 5 分鐘下降約 21,000 呎
 
