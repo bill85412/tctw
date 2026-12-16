@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261216-southwest-first-737-max-7-delivered-card.jpg"
+share_image: "/assets/img/social/20261216-southwest-first-737-max-7-delivered-card.jpg"
 title: "延宕 7 年 波音首架 737 MAX 7 交給西南航空"
 slug: 20261216-southwest-first-737-max-7-delivered
 section: news
