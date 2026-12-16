@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-starlux-chiang-mai-winter-51-flights-card.jpg"
+share_image: "/assets/img/social/20261216-starlux-chiang-mai-winter-51-flights-card.jpg"
 title: "星宇台北－清邁冬季加開 51 班 部分航班改派 A330neo"
 slug: 20261216-starlux-chiang-mai-winter-51-flights
 section: news
 category: industry
 date: 2026-12-16 18:51:10 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-starlux-chiang-mai-winter-51-flights.jpg"
-image: "/assets/img/covers/20261216-starlux-chiang-mai-winter-51-flights.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg"
 excerpt: "星宇航空宣布，台北－清邁航線即日起至 2027 年 3 月 25 日額外加開 51 個航班，班次由每週 3 班提高到約 6 到 7 班，部分航班改以 A330-900 廣體客機執飛。"
 description: "星宇航空台北桃園－清邁航線冬季加開 51 班，每週由 3 班增至約 6 到 7 班，部分航班改派空巴 A330-900 廣體客機，迎接聖誕、新年與農曆春節旅運需求。"
 photo_query: "STARLUX A330|STARLUX Airbus A330|STARLUX Airlines"
@@ -27,6 +29,8 @@ social_x: "星宇台北－清邁冬季加開 51 班，每週由 3 班增至約 6
 ---
 
 星宇航空 12 月 16 日宣布，看好聖誕節、新年假期的旅運需求，台北桃園（TPE）－泰國清邁（CNX）航線即日起至 2027 年 3 月 25 日，在原本每週 3 班之外，額外加開共 51 個航班，班次提高到每週約 6 到 7 班；部分航班並改由空中巴士 A330-900 雙走道廣體客機執飛，進一步放大運能。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg/1280px-%28TWN-Taoyuan_City%29_STARLUX_Airlines_Airbus_A330-941_B-58304_%40_RCTP_2026-11-29.jpg" alt="星宇航空空中巴士 A330-900" loading="lazy"><figcaption>星宇航空空中巴士 A330-900（資料照，2026 年 11 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(TWN-Taoyuan_City)_STARLUX_Airlines_Airbus_A330-941_B-58304_@_RCTP_2026-11-29.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 加班期間涵蓋聖誕、新年與春節
 
