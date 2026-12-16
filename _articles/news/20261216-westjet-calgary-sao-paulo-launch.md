@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-westjet-calgary-sao-paulo-launch-card.jpg"
+share_image: "/assets/img/social/20261216-westjet-calgary-sao-paulo-launch-card.jpg"
 title: "西捷卡加利直飛聖保羅 15 日首航 航季縮短為 9 週"
 slug: 20261216-westjet-calgary-sao-paulo-launch
 section: news
 category: industry
 date: 2026-12-16 13:59:29 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-westjet-calgary-sao-paulo-launch.jpg"
-image: "/assets/img/covers/20261216-westjet-calgary-sao-paulo-launch.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg/1280px-WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg/1280px-WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg"
 excerpt: "西捷航空卡加利直飛巴西聖保羅的航線，預定加拿大當地時間 12 月 15 日深夜首航，是加拿大西部唯一直飛南美的航線；但這一季只飛到 2027 年 2 月 14 日，比原訂計畫短了一大截。"
 description: "西捷航空卡加利－聖保羅直飛航線 12 月 15 日首航，以波音 787-9 每週 3 班，為加拿大西部唯一南美直航，航季由原訂 23 週縮短為約 9 週。"
 photo_query: "WestJet Boeing 787-9|WestJet 787-9|WestJet 787|WestJet"
@@ -27,6 +29,8 @@ social_x: "西捷卡加利直飛聖保羅 15 日首航，加拿大西部唯一�
 ---
 
 加拿大西捷航空（WestJet）從亞伯達省卡加利（YYC）直飛巴西聖保羅瓜魯柳斯機場（GRU）的新航線，預定在加拿大當地時間 12 月 15 日（星期二）晚間 11 時 55 分首航（台灣時間 16 日下午）。這是目前加拿大西部唯一直飛南美洲的定期航線，不過這一季的營運期間已從原本規劃的約 23 週，縮短為大約 9 週。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg/1280px-WESTJET_BOEING_787-9_C-GKKN_%2854119570626%29.jpg" alt="西捷航空波音 787-9" loading="lazy"><figcaption>西捷航空波音 787-9（資料照，2024 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:WESTJET_BOEING_787-9_C-GKKN_(54119570626).jpg">simon butler from halesowen, uk / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 每週 3 班 787-9
 
