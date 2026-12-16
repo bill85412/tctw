@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-china-airlines-seven-star-plus-card.jpg"
+share_image: "/assets/img/social/20261216-china-airlines-seven-star-plus-card.jpg"
 title: "華航通過匿名機上安全查核 獲 AirlineRatings 七星 PLUS 評等"
 slug: 20261216-china-airlines-seven-star-plus
 section: news
 category: safety
 date: 2026-12-16 17:43:49 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-china-airlines-seven-star-plus.jpg"
-image: "/assets/img/covers/20261216-china-airlines-seven-star-plus.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg"
 excerpt: "AirlineRatings 稽核員 11 月匿名搭乘華航班機查核客艙安全程序後，授予華航七星 PLUS 飛安評等。台灣三家主要國際航空公司都已取得這項評等。"
 description: "中華航空通過 AirlineRatings 匿名客艙安全查核，獲七星 PLUS 飛安評等；稽核員搭乘 A350、777、A321neo 班機，肯定客艙安全檢查與手語安全影片。"
 photo_query: "China Airlines Airbus A350|China Airlines A350|China Airlines Boeing 777|China Airlines"
@@ -26,6 +28,8 @@ social_x: "華航通過 AirlineRatings 匿名客艙安全查核，獲七星 PLUS
 ---
 
 航空評等網站 AirlineRatings 12 月 16 日宣布，中華航空在 11 月接受一次獨立、匿名的客艙安全查核後，取得該網站的「七星 PLUS」（Seven-Star-PLUS）飛安評等。AirlineRatings 表示，隨著華航加入，台灣三家主要國際航空公司——中華航空、長榮航空、星宇航空——都已擁有這項評等。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg/1280px-%28SGP-Singapore%29_China_Airlines_Airbus_A350-941_B-18903_%40_WSSS_2026-03-11.jpg" alt="中華航空客機" loading="lazy"><figcaption>中華航空客機（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_China_Airlines_Airbus_A350-941_B-18903_@_WSSS_2026-03-11.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 稽核員匿名搭乘實際航班
 
