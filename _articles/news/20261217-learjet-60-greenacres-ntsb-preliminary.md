@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-learjet-60-greenacres-ntsb-preliminary-card.jpg"
+share_image: "/assets/img/social/20261217-learjet-60-greenacres-ntsb-preliminary-card.jpg"
 title: "里爾 60 公務機佛州墜毀 9 死 NTSB 初步報告：結冰亂流後急墜"
 slug: 20261217-learjet-60-greenacres-ntsb-preliminary
 section: news
 category: safety
 date: 2026-12-17 07:53:50 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-learjet-60-greenacres-ntsb-preliminary.jpg"
-image: "/assets/img/covers/20261217-learjet-60-greenacres-ntsb-preliminary.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Learjet_60_N491CP_BWI_MD1.jpg/1280px-Learjet_60_N491CP_BWI_MD1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Learjet_60_N491CP_BWI_MD1.jpg/1280px-Learjet_60_N491CP_BWI_MD1.jpg"
 excerpt: "美國國家運輸安全委員會（NTSB）12 月 16 日公布 11 月 1 日佛州格林艾克斯里爾 60 公務機墜毀案初步報告：機組員先後回報結冰與中度亂流，發出求救後約 1 分多鐘墜地，機上 9 人全數罹難，原因仍在調查中。"
 description: "NTSB 公布佛州里爾 60 公務機墜毀初步報告，機組員回報結冰、亂流後急速下降，最後下降率每分鐘逾 5 萬呎，飛航資料紀錄器已拆除，9 人罹難原因仍在調查。"
 photo_query: "Learjet 60 N722BD|Learjet 60"
@@ -26,6 +28,8 @@ social_x: "里爾 60 公務機佛州墜毀 9 死，NTSB 初步報告：結冰、
 ---
 
 美國國家運輸安全委員會（NTSB, National Transportation Safety Board）12 月 16 日（星期三）公布 11 月 1 日佛羅里達州里爾 60（Learjet 60）公務機墜毀案的初步報告。這架註冊編號 N722BD 的飛機從德州奧斯汀飛往巴哈馬，在棕櫚灘郡格林艾克斯（Greenacres）墜落在市區馬路上，機上 2 名機組員與 7 名乘客全部罹難，地面另有 2 人輕傷。報告重建了失事前機組員與航管的無線電通話，但沒有認定失事原因，原因仍在調查中。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Learjet_60_N491CP_BWI_MD1.jpg/1280px-Learjet_60_N491CP_BWI_MD1.jpg" alt="里爾 60 公務機" loading="lazy"><figcaption>里爾 60 公務機（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Learjet_60_N491CP_BWI_MD1.jpg">Acroterion / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 從奧斯汀飛往巴哈馬的包機
 
