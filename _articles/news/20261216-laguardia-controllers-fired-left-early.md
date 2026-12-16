@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261216-laguardia-controllers-fired-left-early-card.jpg"
+share_image: "/assets/img/social/20261216-laguardia-controllers-fired-left-early-card.jpg"
 title: "拉瓜地亞空難當晚提早離開塔台 美國開除 2 名航管員"
 slug: 20261216-laguardia-controllers-fired-left-early
 section: news
 category: safety
 date: 2026-12-16 09:49:58 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261216-laguardia-controllers-fired-left-early.jpg"
-image: "/assets/img/covers/20261216-laguardia-controllers-fired-left-early.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg/1280px-Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg/1280px-Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg"
 excerpt: "美國運輸部監察長辦公室公布，3 月加航快運客機在紐約拉瓜地亞機場撞上消防車當晚，2 名排班航管員提早離開塔台，兩人已遭開除；另有 4 人因工時紀錄造假被開除。"
 description: "拉瓜地亞機場空難調查新進展：美國運輸部監察長證實 2 名航管員事發前提早下班已遭開除，另啟動 FAA 航管工時稽核，共 6 人被開除。"
 photo_query: "LaGuardia Airport control tower|LaGuardia Airport tower|LaGuardia Airport"
@@ -26,6 +28,8 @@ social_x: "拉瓜地亞空難當晚 2 名航管員提早離開塔台，美國運
 ---
 
 美國運輸部（DOT）監察長辦公室（OIG, Office of Inspector General）美國時間 12 月 15 日（星期二）公布一份備忘錄，證實今年 3 月 22 日加航快運（Air Canada Express）客機在紐約拉瓜地亞機場（LGA）撞上消防車的那一晚，原本排定在塔台值班的 2 名航管員提早離開，事故發生時並不在崗位上，兩人已遭開除。運輸部同時另外開除 4 名涉及工時紀錄造假的員工，並對聯邦航空總署（FAA）的航管工時管理展開稽核。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg/1280px-Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg" alt="紐約拉瓜地亞機場" loading="lazy"><figcaption>紐約拉瓜地亞機場（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg">Nielsoncaetanosalmeron / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 備忘錄：班表結束前就離開
 
