@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-american-aadvantage-2027-silverbird-card.jpg"
+share_image: "/assets/img/social/20261217-american-aadvantage-2027-silverbird-card.jpg"
 title: "美國航空常客計畫 2027 年大改 無會籍旅客哩程少 4 成"
 slug: 20261217-american-aadvantage-2027-silverbird
 section: news
 category: industry
 date: 2026-12-17 06:47:35 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-american-aadvantage-2027-silverbird.jpg"
-image: "/assets/img/covers/20261217-american-aadvantage-2027-silverbird.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/7/78/American_Airlines_Boeing_737-800.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/American_Airlines_Boeing_737-800.jpg"
 excerpt: "美國航空 12 月 16 日公布 AAdvantage 常客計畫 2027 年改制：新增入門會籍 Silverbird，聯名卡主卡持卡人直接取得；沒有會籍的旅客每美元累積哩程從 5 哩降為 3 哩，高階會籍門檻也提高。"
 description: "美國航空 AAdvantage 常客計畫 2027 年改制，新增 Silverbird 會籍、無會籍旅客累積哩程減少 40%，Platinum 以上會籍門檻同步提高。"
 photo_query: "American Airlines Boeing|American Airlines Airbus|American Airlines"
@@ -26,6 +28,8 @@ social_x: "美國航空 AAdvantage 2027 年改制：無會籍旅客每美元哩�
 ---
 
 美國航空（American Airlines）12 月 16 日（星期三）公布旗下 AAdvantage 常客計畫的 2027 年改制內容。沒有會籍的一般會員，累積哩程的速度將減少 40%；同時新增一個門檻很低的入門會籍「Silverbird」，美國航空聯名信用卡的主卡持卡人可以直接取得。較高階的 Platinum、Platinum Pro 與 Executive Platinum 會籍，取得門檻則同步提高。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/American_Airlines_Boeing_737-800.jpg" alt="美國航空客機" loading="lazy"><figcaption>美國航空客機（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_737-800.jpg">Jamieson Leto / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 無會籍旅客：每美元從 5 哩降為 3 哩
 
