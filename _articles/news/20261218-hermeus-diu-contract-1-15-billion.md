@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261218-hermeus-diu-contract-1-15-billion-card.jpg"
+share_image: "/assets/img/social/20261218-hermeus-diu-contract-1-15-billion-card.jpg"
 title: "美國 DIU 擴大 Hermeus 高速無人機合約 上限增至 11.5 億美元"
 slug: 20261218-hermeus-diu-contract-1-15-billion
 section: news
