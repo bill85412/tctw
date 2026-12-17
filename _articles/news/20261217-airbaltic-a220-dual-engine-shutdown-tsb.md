@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-airbaltic-a220-dual-engine-shutdown-tsb-card.jpg"
+share_image: "/assets/img/social/20261217-airbaltic-a220-dual-engine-shutdown-tsb-card.jpg"
 title: "波羅的海航空 A220 落地雙引擎自動關車 加拿大運安會揭軟體缺陷"
 slug: 20261217-airbaltic-a220-dual-engine-shutdown-tsb
 section: news
 category: safety
 date: 2026-12-17 10:50:19 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-airbaltic-a220-dual-engine-shutdown-tsb.jpg"
-image: "/assets/img/covers/20261217-airbaltic-a220-dual-engine-shutdown-tsb.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg/1280px-AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg/1280px-AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg"
 excerpt: "加拿大運輸安全委員會（TSB）公布 2021 年波羅的海航空 A220-300 在哥本哈根落地時兩具引擎同時自動關車的最終報告：引擎控制軟體在下降時誤判兩具引擎推力失控，機組員事前並不知道落地後引擎會被關閉。"
 description: "加拿大運安會公布波羅的海航空 A220 哥本哈根落地雙引擎自動關車最終報告，指引擎控制軟體誤判推力失控、認證未評估單一軟體錯誤影響兩具引擎，建議制定自動化系統故障評估指引。"
 photo_query: "Air Baltic A220-300|airBaltic A220-300|airBaltic A220|Air Baltic"
@@ -26,6 +28,8 @@ social_x: "波羅的海航空 A220 落地時兩具引擎同時自動關車，加
 ---
 
 加拿大運輸安全委員會（TSB, Transportation Safety Board of Canada）12 月 16 日（星期三）公布最終報告，調查 2021 年 7 月 11 日波羅的海航空（airBaltic）一架空中巴士 A220-300 在丹麥哥本哈根落地時，兩具引擎同時自動關車的事件。報告認定，問題出在引擎控制軟體的演算法：它在下降過程中誤判兩具引擎都出現「推力失控」，並在飛機觸地後依設計把兩具引擎都關掉，而機組員事前完全不知道會發生這件事。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg/1280px-AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg" alt="波羅的海航空空巴 A220-300" loading="lazy"><figcaption>波羅的海航空空巴 A220-300（資料照，2026 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:AY-AAY_Airbus_A220-300_Air_Baltic_at_London_Heathrow_Airport_2026-04-04.jpg">Robert Cutter / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 從里加飛哥本哈根 觸地後兩具引擎熄火
 
