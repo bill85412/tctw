@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-embraer-praetor-500e-first-delivery-flexjet-card.jpg"
+share_image: "/assets/img/social/20261218-embraer-praetor-500e-first-delivery-flexjet-card.jpg"
 title: "巴西航空工業首架 Praetor 500E 交機 美國 Flexjet 為首家用戶"
 slug: 20261218-embraer-praetor-500e-first-delivery-flexjet
 section: news
 category: industry
 date: 2026-12-18 05:44:55 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-embraer-praetor-500e-first-delivery-flexjet.jpg"
-image: "/assets/img/covers/20261218-embraer-praetor-500e-first-delivery-flexjet.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg/1280px-Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg/1280px-Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg"
 excerpt: "巴西航空工業 12 月 17 日把第一架升級版中型公務機 Praetor 500E 交給美國私人飛機業者 Flexjet，距離今年 2 月發表約 10 個月。"
 description: "巴西航空工業（Embraer）首架 Praetor 500E 公務機交給啟始用戶 Flexjet，酬載提升 15%、航程 3,340 海浬，Flexjet 2025 年簽下最高 70 億美元訂單。"
 photo_query: "Flexjet Praetor 500|Embraer Praetor 500|Flexjet Embraer"
@@ -25,6 +27,8 @@ social: |
 social_x: "巴西航空工業首架 Praetor 500E 交給 Flexjet，酬載提升 15%、航程 3,340 海浬 #巴西航空工業 #公務機"
 ---
 巴西航空工業（Embraer）12 月 17 日（美國時間星期四）宣布，第一架 Praetor 500E 中型公務機已交給啟始用戶、美國私人飛機業者 Flexjet。Praetor 500E 是現役 Praetor 500 的升級版，今年 2 月與大一號的 Praetor 600E 同時發表，從發表到首架交機約 10 個月。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg/1280px-Flexjet_Embraer_EMB-545_Praetor_500_%28N446FX%29_Landing_Runway_22_at_KLEX.jpg" alt="巴西航空工業 Praetor 500 公務機" loading="lazy"><figcaption>巴西航空工業 Praetor 500 公務機（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Flexjet_Embraer_EMB-545_Praetor_500_(N446FX)_Landing_Runway_22_at_KLEX.jpg">Checkerberry / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 酬載多 15%、航程 3,340 海浬
 
