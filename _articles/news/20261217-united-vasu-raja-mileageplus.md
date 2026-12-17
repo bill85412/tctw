@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-united-vasu-raja-mileageplus-card.jpg"
+share_image: "/assets/img/social/20261217-united-vasu-raja-mileageplus-card.jpg"
 title: "前美航商務長拉賈 接掌聯航 MileagePlus 常客計畫"
 slug: 20261217-united-vasu-raja-mileageplus
 section: news
