@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-jetblue-laguardia-florida-expansion-card.jpg"
+share_image: "/assets/img/social/20261217-jetblue-laguardia-florida-expansion-card.jpg"
 title: "捷藍航空拉瓜地亞航班增近 5 成 明年 4 月加開佛州班次"
 slug: 20261217-jetblue-laguardia-florida-expansion
 section: news
 category: industry
 date: 2026-12-17 21:51:57 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-jetblue-laguardia-florida-expansion.jpg"
-image: "/assets/img/covers/20261217-jetblue-laguardia-florida-expansion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg/1280px-JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg/1280px-JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg"
 excerpt: "捷藍航空宣布，2027 年 4 月 21 日起每天從紐約拉瓜地亞機場加開 6 班飛往佛羅里達州的航班，拉瓜地亞班表成長近 50%，用的是從破產的精神航空手中買下的起降時間帶。"
 description: "捷藍航空 2027 年 4 月起擴大紐約拉瓜地亞機場航班近 50%，加開羅德岱堡、奧蘭多、西棕櫚灘班次，運用向精神航空購得的 22 個起降時間帶。"
 photo_query: "JetBlue Airbus A220|JetBlue Airbus A321|JetBlue Airbus|JetBlue"
@@ -26,6 +28,8 @@ social: |
 social_x: "捷藍航空 2027 年 4 月起每天從紐約拉瓜地亞加開 6 班飛佛州，拉瓜地亞班表成長近 50%。#捷藍航空"
 ---
 美國捷藍航空（JetBlue Airways）12 月 16 日宣布，2027 年 4 月 21 日起，每天從紐約拉瓜地亞機場（LGA）加開 6 班飛往佛羅里達州的航班，讓捷藍在拉瓜地亞的班表成長將近 50%。這次擴張動用的，是捷藍今年從破產的精神航空（Spirit Airlines）手中買下的起降時間帶（slot）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg/1280px-JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg" alt="捷藍航空空巴客機" loading="lazy"><figcaption>捷藍航空空巴客機（資料照，2025 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A320_N796JB_departing_Boston_August_2025.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 每天最多 19 個來回航班
 
