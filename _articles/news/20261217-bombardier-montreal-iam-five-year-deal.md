@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-bombardier-montreal-iam-five-year-deal-card.jpg"
+share_image: "/assets/img/social/20261217-bombardier-montreal-iam-five-year-deal-card.jpg"
 title: "龐巴迪蒙特婁 2,400 名員工 第三度表決接受五年合約"
 slug: 20261217-bombardier-montreal-iam-five-year-deal
 section: news
 category: industry
 date: 2026-12-17 17:51:22 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-bombardier-montreal-iam-five-year-deal.jpg"
-image: "/assets/img/covers/20261217-bombardier-montreal-iam-five-year-deal.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg"
 excerpt: "龐巴迪蒙特婁地區約 2,400 名工會員工 12 月 15 日以 76.7% 接受公司最終方案，五年調薪合計 25.74%。此前工會兩度否決，公司則警告可能閉廠。"
 description: "龐巴迪（Bombardier）蒙特婁約 2,400 名 IAM 工會員工接受五年團體協約，調薪合計 25.74%，挑戰者與環球公務機產線勞資爭議落幕，閉廠危機解除。"
 photo_query: "Bombardier Global 7500|Bombardier Global 6500|Bombardier Challenger 3500|Bombardier Challenger"
@@ -26,6 +28,8 @@ social_x: "龐巴迪蒙特婁約 2,400 名員工以 76.7% 接受五年合約，�
 ---
 
 加拿大公務機製造商龐巴迪（Bombardier）在蒙特婁地區的勞資爭議落幕。代表約 2,400 名員工的國際機械師與航太工人協會（IAM, International Association of Machinists and Aerospace Workers）第 712 分會宣布，會員在 12 月 15 日星期二投票接受公司提出的最終方案，贊成比例 76.7%，投票率 78.8%。這是工會在不到一個月內的第三次表決，前兩次都遭到否決，公司也一度警告可能閉廠（lockout）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg" alt="龐巴迪環球 7500 公務機" loading="lazy"><figcaption>龐巴迪環球 7500 公務機（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Demonstrator_Bombardier_Global_7500_N100BD_@_Singapore_Airshow_2026-02-07.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 五年合約內容
 
