@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-rotor-act-house-passes-413-9-card.jpg"
+share_image: "/assets/img/social/20261217-rotor-act-house-passes-413-9-card.jpg"
 title: "美國眾議院 413 比 9 通過 ROTOR 飛安法案 送川普簽署"
 slug: 20261217-rotor-act-house-passes-413-9
 section: news
