@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-aer-lingus-second-strike-st-stephens-day-card.jpg"
+share_image: "/assets/img/social/20261217-aer-lingus-second-strike-st-stephens-day-card.jpg"
 title: "愛爾蘭航空罷工升級 12 月 26 日再停工 14 小時"
 slug: 20261217-aer-lingus-second-strike-st-stephens-day
 section: news
