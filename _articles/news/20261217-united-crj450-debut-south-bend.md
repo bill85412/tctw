@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-united-crj450-debut-south-bend-card.jpg"
+share_image: "/assets/img/social/20261217-united-crj450-debut-south-bend-card.jpg"
 title: "聯航 41 座 CRJ450 支線客機 18 日首航 芝加哥飛南本德"
 slug: 20261217-united-crj450-debut-south-bend
 section: news
 category: industry
 date: 2026-12-17 08:49:36 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-united-crj450-debut-south-bend.jpg"
-image: "/assets/img/covers/20261217-united-crj450-debut-south-bend.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg/1280px-Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg/1280px-Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg"
 excerpt: "聯合航空把 50 座的 CRJ-200 改裝成只有 41 席、含 7 席頭等艙的 CRJ450，美國時間 12 月 18 日從芝加哥歐海爾機場首航印第安納州南本德，由 SkyWest 營運。"
 description: "聯合航空 CRJ450 支線客機 12 月 18 日首航芝加哥－南本德，CRJ-200 改裝為 41 座、含 7 席頭等艙與免費 Starlink 網路，由 SkyWest 以聯航快運名義營運。"
 photo_query: "United Express CRJ200|United Express CRJ-200|United Express CRJ|United Express"
@@ -27,6 +29,8 @@ social_x: "聯航 CRJ450 支線客機 12 月 18 日首航芝加哥－南本德�
 ---
 
 聯合航空（United Airlines）12 月 16 日宣布，由龐巴迪 CRJ-200 改裝而成的新版本支線客機 CRJ450，將在美國當地時間 12 月 18 日（星期五）從芝加哥歐海爾機場（ORD）執飛首航，目的地是印第安納州南本德（SBN）。聯航表示，這距離今年 3 月首度公布這項計畫只有九個月。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg/1280px-Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg" alt="聯合航空快運 CRJ200" loading="lazy"><figcaption>聯合航空快運 CRJ200（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Bombardier_CRJ-550_-_United_Express_-_N689SK_-_01.jpg">Oleg Yunakov / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 從 50 座減到 41 座
 
