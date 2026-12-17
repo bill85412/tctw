@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-ups-boeing-777f-777-8f-order-card.jpg"
+share_image: "/assets/img/social/20261217-ups-boeing-777f-777-8f-order-card.jpg"
 title: "UPS 訂購 20 架波音 777 貨機 首度引進 777 家族"
 slug: 20261217-ups-boeing-777f-777-8f-order
 section: news
 category: industry
 date: 2026-12-17 23:49:30 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-ups-boeing-777f-777-8f-order.jpg"
-image: "/assets/img/covers/20261217-ups-boeing-777f-777-8f-order.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg/1280px-Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg/1280px-Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg"
 excerpt: "UPS 向波音確認訂購 8 架 777F 與 12 架新世代 777-8F，另有 8 架 777-8F 選擇權，是 UPS 首度成為 777 客戶。"
 description: "UPS 訂購 20 架波音貨機，包括 8 架 777F 與 12 架 777-8F，首批 777F 預計 2028 年交機，補強 MD-11 退役後的長程貨運運力。"
 photo_query: "UPS Boeing 747-8F|UPS Boeing 767|UPS Airlines Boeing"
@@ -25,6 +27,8 @@ social: |
 social_x: "UPS 訂購 8 架 777F、12 架 777-8F，首度成為波音 777 客戶 #UPS #波音"
 ---
 美國物流巨頭 UPS 與波音（Boeing）於美國時間 12 月 17 日（星期四）宣布，UPS 確認訂購 20 架波音廣體貨機，包括 8 架現役的 777F（777-200F）與 12 架新世代 777-8F，另外還取得 8 架 777-8F 的選擇權。波音在新聞稿中表示，UPS 因此成為 777 家族的最新客戶；這也是 UPS 第一次訂購 777 系列機型。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg/1280px-Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg" alt="UPS 貨機" loading="lazy"><figcaption>UPS 貨機（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Boeing_767-300F_-_UPS_Airlines_-_N383UP.jpg">Oleg Yunakov / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 訂單內容與交機時程
 
