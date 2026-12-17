@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-taoyuan-airport-south-runway-overhaul-2027-card.jpg"
+share_image: "/assets/img/social/20261217-taoyuan-airport-south-runway-overhaul-2027-card.jpg"
 title: "桃機今年旅客量估破 5,000 萬創新高 南跑道明年 3 月夜間歲修"
 slug: 20261217-taoyuan-airport-south-runway-overhaul-2027
 section: news
