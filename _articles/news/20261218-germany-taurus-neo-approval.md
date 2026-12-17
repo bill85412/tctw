@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-germany-taurus-neo-approval-card.jpg"
+share_image: "/assets/img/social/20261218-germany-taurus-neo-approval-card.jpg"
 title: "德國撥款逾 22 億歐元 採購新一代金牛座巡弋飛彈"
 slug: 20261218-germany-taurus-neo-approval
 section: news
 category: military
 date: 2026-12-18 07:52:24 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-germany-taurus-neo-approval.jpg"
-image: "/assets/img/covers/20261218-germany-taurus-neo-approval.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg/1280px-Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg/1280px-Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg"
 excerpt: "德國聯邦議院預算委員會 12 月 16 日批准逾 22 億歐元，用於採購空射巡弋飛彈 TAURUS NEO 並研究歐洲製引擎，將與西班牙、瑞典透過歐洲軍備合作組織辦理。"
 description: "德國國會預算委員會批准逾 22 億歐元，採購新一代金牛座巡弋飛彈 TAURUS NEO，未來供颱風戰機使用；同批預算還有 6 架 Global 8000 與 F-35A 滑翔炸彈。"
 photo_query: "Eurofighter TAURUS|Taurus KEPD 350|Taurus KEPD|Taurus ILA"
@@ -25,6 +27,8 @@ social: |
 social_x: "德國國會預算委員會批准逾 22 億歐元，採購新一代金牛座巡弋飛彈 TAURUS NEO，未來供颱風戰機使用。#德國 #巡弋飛彈"
 ---
 德國聯邦議院（Bundestag）預算委員會 12 月 16 日批准逾 22 億歐元經費，用於採購新一代空射巡弋飛彈「金牛座 NEO」（TAURUS NEO），並研究改用歐洲製造的引擎。這是委員會今年最後一次例行會議，當天共放行 15 項軍備採購案，總額約 207 億歐元。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg/1280px-Eurofighter_Typhoon_IPA_7_with_TAURUS%2C_ETSI_Final_Approach_No._2.jpg" alt="現役金牛座（TAURUS KEPD 350）空射巡弋飛彈" loading="lazy"><figcaption>現役金牛座（TAURUS KEPD 350）空射巡弋飛彈（資料照，2014 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_IPA_7_with_TAURUS,_ETSI_Final_Approach_No._2.jpg">Philipp Hayer / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption></figure>
 
 ## 德、西、瑞三國透過 OCCAR 採購
 
