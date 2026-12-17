@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-paris-adp-strike-called-off-card.jpg"
+share_image: "/assets/img/social/20261217-paris-adp-strike-called-off-card.jpg"
 title: "巴黎戴高樂、奧利機場罷工取消 機場集團與工會簽協議"
 slug: 20261217-paris-adp-strike-called-off
 section: news
 category: industry
 date: 2026-12-17 16:52:43 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-paris-adp-strike-called-off.jpg"
-image: "/assets/img/covers/20261217-paris-adp-strike-called-off.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg/1280px-French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg/1280px-French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg"
 excerpt: "巴黎機場集團與 CGT、FO 工會 12 月 16 日簽署協議，原定 17 日到 20 日在戴高樂、奧利機場的罷工預告撤回。工會說，協議包括 1 月起提高通勤交通津貼，但未公布金額。"
 description: "巴黎機場集團（Groupe ADP）與 CGT、FO 工會達成協議，戴高樂、奧利機場 12 月 17 日到 20 日罷工取消；協議包括提高通勤交通津貼，法國耶誕假期首個週末不受罷工影響。"
 photo_query: "Charles de Gaulle Airport Terminal|Charles de Gaulle Airport|Orly Airport"
@@ -26,6 +28,8 @@ social_x: "巴黎機場集團與工會 12 月 16 日簽協議，戴高樂、奧�
 ---
 
 巴黎兩座主要機場在耶誕假期第一個週末的罷工危機解除。據法新社（AFP）報導，巴黎機場集團（Groupe ADP）管理階層與 CGT、FO 兩個工會在 12 月 16 日星期三簽署協議，工會撤回原定 12 月 17 日星期四清晨 5 點到 12 月 20 日星期日午夜，在巴黎戴高樂機場（CDG）與奧利機場（ORY）的罷工預告。協議在預定罷工前一天才簽成，CGT 在集團內的秘書長當天下午稍晚對外宣布：「Le préavis est levé」（預告撤回了）。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg/1280px-French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One%2C_Wednesday%2C_June_5%2C_2024%2C_in_Paris%2C_France.jpg" alt="巴黎戴高樂機場" loading="lazy"><figcaption>巴黎戴高樂機場（資料照，2024 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:French_and_American_flags_wave_as_President_Joe_Biden_arrives_at_Paris_Orly_Airport_on_Air_Force_One,_Wednesday,_June_5,_2024,_in_Paris,_France.jpg">The White House / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 協議內容：提高通勤交通津貼
 
