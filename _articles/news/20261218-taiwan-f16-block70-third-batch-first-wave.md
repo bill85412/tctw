@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-taiwan-f16-block70-third-batch-first-wave-card.jpg"
+share_image: "/assets/img/social/20261218-taiwan-f16-block70-third-batch-first-wave-card.jpg"
 title: "第 3 批 F-16 Block 70 分兩波返台 首波 3 架 18 日飛抵志航"
 slug: 20261218-taiwan-f16-block70-third-batch-first-wave
 section: news
 category: military
 date: 2026-12-18 06:48:45 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-taiwan-f16-block70-third-batch-first-wave.jpg"
-image: "/assets/img/covers/20261218-taiwan-f16-block70-third-batch-first-wave.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg"
 excerpt: "空軍司令部證實，第 3 批 6 架 F-16 Block 70 新戰機改採兩波飛交返國，首波 3 架預定 12 月 18 日飛抵台東志航基地，抵台後我國新戰機將累計 8 架；第二波時程將依美方支援調度再行安排。"
 description: "第 3 批 F-16V Block 70 戰機分兩波返台，首波 3 架 12 月 18 日飛抵台東志航基地，鳳翔專案 66 架新戰機累計將達 8 架，第二波時程仍待與美方協調。"
 photo_query: "ROCAF F-16|Republic of China Air Force F-16"
@@ -25,6 +27,8 @@ social: |
 social_x: "第 3 批 F-16 Block 70 分兩波返台，首波 3 架 18 日飛抵台東志航，新戰機累計將達 8 架。#F16V #空軍"
 ---
 我國向美國採購的 F-16 Block 70 新戰機（國軍稱 F-16V Block 70），第 3 批改分兩波飛交返國。空軍司令部 12 月 17 日（星期四）表示，首波 3 架預定 12 月 18 日（星期五）飛抵台東志航基地；首波抵台後，「鳳翔專案」66 架新戰機將累計交運 8 架。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/ROCAF_F-16.jpg/1280px-ROCAF_F-16.jpg" alt="中華民國空軍 F-16 戰機" loading="lazy"><figcaption>中華民國空軍 F-16 戰機（資料照，2023 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:ROCAF_F-16.jpg">Ryan00131 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 配合美方調度 第二波時程未定
 
