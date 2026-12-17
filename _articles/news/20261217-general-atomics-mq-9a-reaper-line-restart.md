@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-general-atomics-mq-9a-reaper-line-restart-card.jpg"
+share_image: "/assets/img/social/20261217-general-atomics-mq-9a-reaper-line-restart-card.jpg"
 title: "通用原子自籌約 6 億美元 重啟 MQ-9A 死神無人機產線"
 slug: 20261217-general-atomics-mq-9a-reaper-line-restart
 section: news
