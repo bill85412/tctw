@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-haneda-collision-jtsb-draft-report-card.jpg"
+share_image: "/assets/img/social/20261217-haneda-collision-jtsb-draft-report-card.jpg"
 title: "羽田相撞事故調查報告草案公布 海保機誤認航管指示進跑道"
 slug: 20261217-haneda-collision-jtsb-draft-report
 section: news
 category: safety
 date: 2026-12-17 22:49:05 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-haneda-collision-jtsb-draft-report.jpg"
-image: "/assets/img/covers/20261217-haneda-collision-jtsb-draft-report.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Japan_Airlines_516_JA13XJ_wreckage_wider.jpg/1280px-Japan_Airlines_516_JA13XJ_wreckage_wider.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Japan_Airlines_516_JA13XJ_wreckage_wider.jpg/1280px-Japan_Airlines_516_JA13XJ_wreckage_wider.jpg"
 excerpt: "日本運輸安全委員會 12 月 17 日公布 2024 年羽田機場日航 A350 與海上保安廳飛機相撞事故的事實調查報告草案，認定海保機組誤解航管指示進入跑道，並將於 2027 年 1 月 20 日舉行意見聽取會。"
 description: "羽田機場日航 516 號班機與海保機相撞事故，日本運輸安全委員會公布事實調查報告草案：海保機誤認航管指示、日航機組難以看見跑道上的海保機。"
 photo_query: "JA13XJ|Japan Airlines A350-941|Japan Airlines Airbus A350"
@@ -25,6 +27,8 @@ social: |
 social_x: "羽田相撞事故報告草案公布：海保機組誤認航管指示進跑道，日航機組相撞前才發現。#羽田機場 #飛安"
 ---
 日本運輸安全委員會（JTSB, Japan Transport Safety Board）12 月 17 日公布 2024 年 1 月 2 日羽田機場跑道相撞事故的「事實調查報告書草案」。草案首度正式認定，海上保安廳飛機的機組誤解了航管指示，才把飛機開上跑道；而降落中的日本航空 516 號班機（JL516）機組，則很難在夜間及早發現停在跑道上的海保機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Japan_Airlines_516_JA13XJ_wreckage_wider.jpg/1280px-Japan_Airlines_516_JA13XJ_wreckage_wider.jpg" alt="日本航空空巴 A350-900" loading="lazy"><figcaption>日本航空空巴 A350-900（資料照，2024 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Japan_Airlines_516_JA13XJ_wreckage_wider.jpg">Makochan12.9 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 事故經過
 
