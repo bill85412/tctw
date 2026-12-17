@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261217-porter-pilots-tentative-agreement-card.jpg"
+share_image: "/assets/img/social/20261217-porter-pilots-tentative-agreement-card.jpg"
 title: "波特航空與機師達成暫定協議 耶誕前罷工危機解除"
 slug: 20261217-porter-pilots-tentative-agreement
 section: news
