@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261217-westjet-capacity-cut-fuel-loans-card.jpg"
+share_image: "/assets/img/social/20261217-westjet-capacity-cut-fuel-loans-card.jpg"
 title: "西捷航空明年初減班 4.5% 指燃油成本與政府貸款對手"
 slug: 20261217-westjet-capacity-cut-fuel-loans
 section: news
 category: industry
 date: 2026-12-17 19:44:11 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261217-westjet-capacity-cut-fuel-loans.jpg"
-image: "/assets/img/covers/20261217-westjet-capacity-cut-fuel-loans.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg/1280px-C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg/1280px-C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg"
 excerpt: "加拿大第二大航空公司西捷航空將在 2027 年 1 月 11 日至 4 月 24 日間減班 4.5%，理由是燃油成本大幅上升，以及聯邦政府貸款給越洋航空、波特航空、飛兒航空等對手，造成競爭不公平。"
 description: "西捷航空 2027 年初減班 4.5%，指燃油成本高漲、加拿大政府以 6.26 億加幣貸款支援越洋航空、波特航空與飛兒航空，造成不公平競爭。"
 photo_query: "WestJet Boeing 737 MAX|WestJet 737 MAX|WestJet Boeing 737|WestJet"
@@ -25,6 +27,8 @@ social: |
 social_x: "西捷航空 2027 年 1 月 11 日至 4 月 24 日減班 4.5%，指燃油成本高漲、政府貸款給對手。#西捷航空 #加拿大"
 ---
 加拿大第二大航空公司西捷航空（WestJet）將在明年初縮減航班。路透社 12 月 17 日獨家報導，西捷將在 2027 年 1 月 11 日至 4 月 24 日期間，比去年同期減少 4.5% 的航班，換算成可售座位哩（ASM, Available Seat Miles）約減少 3.3%。西捷在聲明中把原因歸於燃油成本大幅上升，以及政府資金只給部分航空公司，造成競爭環境不公平。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg/1280px-C-GEWJ_B737_MAX_8%2C_WestJet%2C_Cancun_03-08-26_%2855174409871%29.jpg" alt="西捷航空波音 737" loading="lazy"><figcaption>西捷航空波音 737（資料照，2026 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:C-GEWJ_B737_MAX_8,_WestJet,_Cancun_03-08-26_(55174409871).jpg">DUNCAN KIRK from Coeur d'Alene, United States / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 政府今年貸款 6.26 億加幣給三家對手
 
