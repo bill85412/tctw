@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-leonardo-babcock-m-346-raf-hawk-card.jpg"
+share_image: "/assets/img/social/20261218-leonardo-babcock-m-346-raf-hawk-card.jpg"
 title: "義大利 M-346 角逐英國新教練機 盼接替鷹式與紅箭座機"
 slug: 20261218-leonardo-babcock-m-346-raf-hawk
 section: news
 category: military
 date: 2026-12-18 09:52:19 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-leonardo-babcock-m-346-raf-hawk.jpg"
-image: "/assets/img/covers/20261218-leonardo-babcock-m-346-raf-hawk.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/1280px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/1280px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg"
 excerpt: "李奧納多與英國 Babcock 12 月 17 日宣布簽署合作備忘錄，將以 M-346 Block 20 角逐英國皇家空軍鷹式教練機後繼案，並提議供紅箭飛行表演隊使用。"
 description: "李奧納多與 Babcock 簽署備忘錄，提議以 M-346 Block 20 接替英國皇家空軍鷹式教練機與紅箭飛行表演隊座機，正式競標預計 2027 年展開。"
 photo_query: "Aermacchi M-346 RIAT|Aermacchi M-346|M-346"
@@ -25,6 +27,8 @@ social: |
 social_x: "李奧納多與英國 Babcock 結盟，以 M-346 角逐英國皇家空軍鷹式教練機後繼案，正式競標預計 2027 年展開。#英國皇家空軍 #M346"
 ---
 義大利航太與國防集團李奧納多（Leonardo）與英國國防承包商 Babcock 12 月 17 日宣布簽署合作備忘錄，將以 M-346 Block 20 噴射教練機為核心，向英國國防部與皇家空軍提出新一代噴射機訓練系統方案，同時提議供「紅箭」（Red Arrows）飛行表演隊使用。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/1280px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg" alt="M-346 噴射教練機" loading="lazy"><figcaption>M-346 噴射教練機（資料照，2017 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Aermacchi_M-346_(code_MT55219)_arrives_RIAT_Fairford_13July2017.jpg">Myself (Adrian Pingstone). / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 計劃在英國生產與訓練
 
