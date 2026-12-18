@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261218-nordic-air-power-250-fighters-card.jpg"
+share_image: "/assets/img/social/20261218-nordic-air-power-250-fighters-card.jpg"
 title: "北歐四國整合約 250 架戰機 獅鷲、F-35 聯手防衛北翼"
 slug: 20261218-nordic-air-power-250-fighters
 section: news
