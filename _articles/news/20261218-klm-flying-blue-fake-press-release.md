@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261218-klm-flying-blue-fake-press-release-card.jpg"
+share_image: "/assets/img/social/20261218-klm-flying-blue-fake-press-release-card.jpg"
 title: "假荷航新聞稿騙過路透 停辦 Flying Blue 報導撤稿"
 slug: 20261218-klm-flying-blue-fake-press-release
 section: news
