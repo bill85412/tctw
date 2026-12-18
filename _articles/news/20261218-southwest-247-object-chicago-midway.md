@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261218-southwest-247-object-chicago-midway-card.jpg"
+share_image: "/assets/img/social/20261218-southwest-247-object-chicago-midway-card.jpg"
 title: "西南航空 737 進場芝加哥 機師通報大型不明物體掠過"
 slug: 20261218-southwest-247-object-chicago-midway
 section: news
