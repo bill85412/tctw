@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-united-ua863-787-sydney-honolulu-diversion-card.jpg"
+share_image: "/assets/img/social/20261218-united-ua863-787-sydney-honolulu-diversion-card.jpg"
 title: "聯航 787 飛雪梨轉降檀香山 同航班 12 日才折返舊金山"
 slug: 20261218-united-ua863-787-sydney-honolulu-diversion
 section: news
 category: safety
 date: 2026-12-18 15:51:14 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-united-ua863-787-sydney-honolulu-diversion.jpg"
-image: "/assets/img/covers/20261218-united-ua863-787-sydney-honolulu-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg/1280px-United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg/1280px-United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg"
 excerpt: "聯合航空 UA863 號班機 12 月 16 日深夜從舊金山飛往雪梨，機組員在太平洋上空回報客艙故障，17 日清晨轉降檀香山；同一航班 12 日才因機翼防冰系統問題折返舊金山。"
 description: "聯合航空 UA863 號班機波音 787-9 從舊金山飛往雪梨途中回報客艙故障，12 月 17 日轉降檀香山，同一航班 12 日才因機翼防冰系統問題折返舊金山。"
 photo_query: "United Airlines Boeing 787-9|United Airlines 787|United Airlines Boeing"
@@ -27,6 +29,8 @@ social_x: "聯航 UA863 舊金山飛雪梨途中回報客艙故障，波音 787-
 ---
 
 聯合航空（United Airlines）從舊金山飛往雪梨的 UA863 號班機，在太平洋上空回報客艙故障，於夏威夷當地時間 12 月 17 日星期四清晨 3 點 47 分（台灣時間同日晚間 9 點 47 分）轉降檀香山國際機場（HNL）。同一航班 12 月 12 日才在起飛後折返舊金山，當時執飛的是另一架飛機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg/1280px-United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg" alt="聯合航空波音 787-9" loading="lazy"><figcaption>聯合航空波音 787-9（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_787-9_N17963_taxiing_at_San_Francisco_February_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 起飛約 2 小時後回報故障
 
