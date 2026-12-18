@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-fedex-md-11-miami-overrun-ntsb-card.jpg"
+share_image: "/assets/img/social/20261218-fedex-md-11-miami-overrun-ntsb-card.jpg"
 title: "聯邦快遞 MD-11 邁阿密衝出跑道 NTSB：新鋪跑道未刻溝槽"
 slug: 20261218-fedex-md-11-miami-overrun-ntsb
 section: news
 category: safety
 date: 2026-12-18 08:50:25 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-fedex-md-11-miami-overrun-ntsb.jpg"
-image: "/assets/img/covers/20261218-fedex-md-11-miami-overrun-ntsb.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg/1280px-MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg/1280px-MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg"
 excerpt: "美國 NTSB 12 月 17 日公布聯邦快遞 MD-11 貨機衝出邁阿密機場跑道的初步報告：機師全力煞車仍感覺不到減速，跑道重鋪後尚未刻溝槽，落地時也沒有相關飛航公告，原因仍在調查中。"
 description: "NTSB 公布聯邦快遞 910 號 MD-11 貨機邁阿密衝出跑道初步報告，機師稱全力煞車仍像在滑行，跑道重鋪後未刻溝槽，且落地時未發布飛航公告，原因仍在調查。"
 photo_query: "FedEx MD-11 N605FE|FedEx MD-11F|FedEx MD-11"
@@ -26,6 +28,8 @@ social_x: "聯邦快遞 MD-11 邁阿密衝出跑道，NTSB 初步報告：跑道
 ---
 
 美國國家運輸安全委員會（NTSB, National Transportation Safety Board）12 月 17 日（星期四）公布聯邦快遞（FedEx Express）MD-11 貨機衝出邁阿密國際機場跑道的初步報告。兩名機師都表示，飛機觸地後全力踩煞車，仍感覺不到減速。這條跑道不久前才重鋪，尚未刻上溝槽，事發時也沒有發布飛航公告（NOTAM）提醒機師。NTSB 沒有認定事故原因，調查仍在進行。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg/1280px-MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg" alt="聯邦快遞 MD-11 貨機" loading="lazy"><figcaption>聯邦快遞 MD-11 貨機（資料照，2021 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:MD-11F_N591FE_FedEx_Express_London_Stansted_Airport.jpg">BWard 1997 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 觸地點距跑道頭約 1,000 公尺
 
