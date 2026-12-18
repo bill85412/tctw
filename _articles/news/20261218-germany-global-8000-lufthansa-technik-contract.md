@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-18 12:50:49 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-germany-global-8000-lufthansa-technik-contract.jpg"
-image: "/assets/img/covers/20261218-germany-global-8000-lufthansa-technik-contract.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg"
 excerpt: "德國聯邦國防軍採購單位委託漢莎技術公司，購入並改裝 6 架龐巴迪 Global 8000 公務機，取代現役 Global 5000 與 6000。首架預定 2028 年第一季交付，之後每季一架。"
 description: "德國空軍政府專機換新：漢莎技術公司承包 6 架龐巴迪 Global 8000 公務機的採購與改裝，2028 年第一季起交付，取代 Global 5000 與 6000，航程約 14,800 公里。"
 photo_query: "German Air Force Global 6000|Flugbereitschaft Global 6000|Luftwaffe Global 6000"
@@ -25,6 +25,8 @@ social: |
 social_x: "德國空軍換新政府專機，漢莎技術公司承包 6 架龐巴迪 Global 8000，2028 年第一季起交付。#德國空軍 #政府專機"
 ---
 德國政府的小型專機將全面換新。德國聯邦國防軍裝備、資訊科技暨勤務支援署（BAAINBw）12 月 17 日宣布，已委託漢莎技術公司（Lufthansa Technik）購入並改裝 6 架龐巴迪（Bombardier）Global 8000 公務機，交由德國空軍使用，取代現役的 Global 5000 與 Global 6000。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg/1280px-%28SGP-Singapore%29_Demonstrator_Bombardier_Global_7500_N100BD_%40_Singapore_Airshow_2026-02-07.jpg" alt="新加坡航空展上的龐巴迪 Global 7500 公務機" loading="lazy"><figcaption>龐巴迪同系列的 Global 7500 示範機（N100BD）在新加坡航空展，並非德國訂購的 Global 8000（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Demonstrator_Bombardier_Global_7500_N100BD_@_Singapore_Airshow_2026-02-07.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 龐巴迪防務（Bombardier Defense）同日也證實這筆訂單。聯邦議院預算委員會與國防委員會在前一天、12 月 16 日才批准採購案。
 
