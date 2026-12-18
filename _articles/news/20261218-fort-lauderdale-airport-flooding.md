@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261218-fort-lauderdale-airport-flooding-card.jpg"
+share_image: "/assets/img/social/20261218-fort-lauderdale-airport-flooding-card.jpg"
 title: "佛州羅德岱堡機場豪雨淹水 取消 193 班、延誤 372 班"
 slug: 20261218-fort-lauderdale-airport-flooding
 section: news
 category: safety
 date: 2026-12-18 10:52:56 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261218-fort-lauderdale-airport-flooding.jpg"
-image: "/assets/img/covers/20261218-fort-lauderdale-airport-flooding.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg/1280px-United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg/1280px-United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg"
 excerpt: "美國佛州羅德岱堡－好萊塢國際機場 12 月 17 日因豪雨淹水，FAA 一度暫停班機飛入。FlightAware 數據顯示，當天 193 班取消、372 班延誤。"
 description: "美國佛州羅德岱堡－好萊塢國際機場（FLL）12 月 17 日豪雨淹水，FAA 發布地面停等，193 班取消、372 班延誤，多架班機轉降奧蘭多等機場，機場維持開放。"
 photo_query: "Fort Lauderdale Hollywood International Airport|Fort Lauderdale Hollywood Airport|Fort Lauderdale FLL"
@@ -26,6 +28,8 @@ social_x: "佛州羅德岱堡機場 12 月 17 日豪雨淹水，FAA 一度暫停
 ---
 
 美國佛羅里達州羅德岱堡－好萊塢國際機場（FLL）12 月 17 日星期四因豪雨淹水，美國聯邦航空總署（FAA）一度暫停各地班機飛往當地。佛州電視台 CBS12 當晚更新的報導引述航班追蹤網站 FlightAware 數據指出，這座機場當天有 193 班取消、372 班延誤，正逢耶誕假期前的旅運期間。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg/1280px-United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg" alt="佛州羅德岱堡－好萊塢國際機場" loading="lazy"><figcaption>佛州羅德岱堡－好萊塢國際機場（資料照，2021 年 3 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:United_737_at_Fort_Lauderdale_Hollywood_Airport.jpg">David Wang / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## FAA 公告直言「機場淹水」
 
