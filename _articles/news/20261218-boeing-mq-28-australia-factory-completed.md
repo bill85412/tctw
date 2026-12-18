@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261218-boeing-mq-28-australia-factory-completed-card.jpg"
+share_image: "/assets/img/social/20261218-boeing-mq-28-australia-factory-completed-card.jpg"
 title: "波音 MQ-28 無人戰機澳洲工廠完工 2027 年初開始生產"
 slug: 20261218-boeing-mq-28-australia-factory-completed
 section: news
