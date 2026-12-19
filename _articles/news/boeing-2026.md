@@ -3,9 +3,9 @@ title: 波音公司2026年度回顧：從危機復甦走向產業重建
 slug: boeing-2026
 section: news
 category: industry
-date: 2026-12-19T18:30:00
+date: 2026-12-19T17:10:00
 author: ''
-thumb: ''
+thumb: /assets/img/777X_Roll-Out_(40407373023)_(cropped).jpg
 excerpt: 從商用飛機市場、各機型發展、財務表現、飛航安全、國防與太空業務、全球產業競爭及未來發展策略等面向，深入探討波音在2026年的營運表現。
 description: 波音公司年度回顧，深入分析飛機訂單與交付量、財務表現、737 MAX、787 Dreamliner及777X最新進展，探討飛航安全、國防與太空業務、空中巴士競爭態勢，以及2027年發展展望，全面解析波音的復甦之路與未來挑戰。
 featured: false
