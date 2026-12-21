@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-lufthansa-777-9-out-of-2027-schedule-card.jpg"
+share_image: "/assets/img/social/20261221-lufthansa-777-9-out-of-2027-schedule-card.jpg"
 title: "漢莎 2027 年航班表不排 777-9 A340-300 延役補位"
 slug: 20261221-lufthansa-777-9-out-of-2027-schedule
 section: news
