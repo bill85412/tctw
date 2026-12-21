@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261221-seattle-sea-tac-snow-ground-stop-card.jpg"
+share_image: "/assets/img/social/20261221-seattle-sea-tac-snow-ground-stop-card.jpg"
 title: "西雅圖機場大雪 三條跑道一度全關 單日取消逾 540 班"
 slug: 20261221-seattle-sea-tac-snow-ground-stop
 section: news
 category: industry
 date: 2026-12-21 19:53:18 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261221-seattle-sea-tac-snow-ground-stop.jpg"
-image: "/assets/img/covers/20261221-seattle-sea-tac-snow-ground-stop.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg/1280px-Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg/1280px-Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg"
 excerpt: "西雅圖塔科馬國際機場 12 月 20 日遇降雪與結冰，三條跑道一度全部無法使用，FAA 實施地面停飛，單日取消超過 540 班，許多旅客在停機坪受困逾 6 小時。"
 description: "西雅圖塔科馬國際機場（SEA）大雪結冰，FAA 地面停飛、三條跑道一度全關，單日取消逾 540 班，阿拉斯加航空道歉並指港務局除雪能力有限。"
 photo_query: "Alaska Airlines SEA|Alaska Airlines Seattle|Seattle-Tacoma International Airport|Alaska Airlines Boeing 737"
@@ -25,6 +27,8 @@ social: |
 social_x: "西雅圖機場大雪結冰，三條跑道一度全關、單日取消逾 540 班，旅客停機坪受困逾 6 小時。#西雅圖 #阿拉斯加航空"
 ---
 美國西北部的西雅圖塔科馬國際機場（SEA, Seattle–Tacoma International Airport）12 月 20 日（週日，當地時間）遭遇降雪與結冰，美國聯邦航空總署（FAA）實施地面停飛（ground stop），入夜後機場三條跑道一度全部無法使用。根據 FlightAware 統計，當天在西雅圖取消的航班超過 540 班，約一半的離境航班取消；許多已經落地的客機找不到空登機門，旅客在停機坪受困超過 6 小時。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg/1280px-Alaska_Airlines_-_N780HA_-_AS100_%28SEA-LHR%29.jpg" alt="阿拉斯加航空客機在西雅圖塔科馬國際機場" loading="lazy"><figcaption>阿拉斯加航空客機在西雅圖塔科馬國際機場（資料照，2026 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Alaska_Airlines_-_N780HA_-_AS100_(SEA-LHR).jpg">Aubrey / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 停飛從下午開始 一度只剩一台除雪車
 
