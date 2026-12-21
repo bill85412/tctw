@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-philippine-airlines-pr426-taoyuan-diversion-card.jpg"
+share_image: "/assets/img/social/20261221-philippine-airlines-pr426-taoyuan-diversion-card.jpg"
 title: "菲航馬尼拉飛福岡 疑艙壓異常轉降桃園 171 名旅客改搭長榮"
 slug: 20261221-philippine-airlines-pr426-taoyuan-diversion
 section: news
