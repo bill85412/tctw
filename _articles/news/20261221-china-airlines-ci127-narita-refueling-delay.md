@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-china-airlines-ci127-narita-refueling-delay-card.jpg"
+share_image: "/assets/img/social/20261221-china-airlines-ci127-narita-refueling-delay-card.jpg"
 title: "華航 CI127 成田飛高雄延誤逾 15 小時 自動加油系統故障遇宵禁"
 slug: 20261221-china-airlines-ci127-narita-refueling-delay
 section: news
