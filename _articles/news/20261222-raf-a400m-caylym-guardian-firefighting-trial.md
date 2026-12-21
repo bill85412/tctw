@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-raf-a400m-caylym-guardian-firefighting-trial-card.jpg"
+share_image: "/assets/img/social/20261222-raf-a400m-caylym-guardian-firefighting-trial-card.jpg"
 title: "英國皇家空軍 A400M 試投滅火紙箱 拚 2027 夏季前投入野火救援"
 slug: 20261222-raf-a400m-caylym-guardian-firefighting-trial
 section: news
