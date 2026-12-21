@@ -286,6 +286,9 @@
   .article-body h3{font-size:18px;font-weight:700;margin:26px 0 10px;color:var(--gold)}
   .article-body figure{margin:24px 0}
   .article-body figure img{width:100%;display:block;border-radius:14px;border:1px solid var(--line)}
+.article-body img,.article-body svg{max-width:100%;height:auto}
+.article-body p>img,.article-body h3>img,.article-body h4>img{display:block;margin:20px 0;border-radius:14px;border:1px solid var(--line)}
+.article-body figure,.article-body table{max-width:100%}
   .article-body figcaption{margin-top:8px;font-family:var(--font-mono);font-size:12px;color:var(--faint);text-align:center}
   .article-body figcaption a{color:var(--dim)} .article-body figcaption a:hover{color:var(--gold)}
   .article-body .yt-video{margin:26px 0}
