@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-taiwan-f16-block70-first-two-seater-arrives-card.jpg"
+share_image: "/assets/img/social/20261221-taiwan-f16-block70-first-two-seater-arrives-card.jpg"
 title: "首架雙座 F-16 Block 70 飛抵志航 新戰機累計交運 11 架"
 slug: 20261221-taiwan-f16-block70-first-two-seater-arrives
 section: news
