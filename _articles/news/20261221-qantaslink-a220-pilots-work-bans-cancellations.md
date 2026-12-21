@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-qantaslink-a220-pilots-work-bans-cancellations-card.jpg"
+share_image: "/assets/img/social/20261221-qantaslink-a220-pilots-work-bans-cancellations-card.jpg"
 title: "QantasLink A220 機師勞資行動 週一再取消約 37 班"
 slug: 20261221-qantaslink-a220-pilots-work-bans-cancellations
 section: news
