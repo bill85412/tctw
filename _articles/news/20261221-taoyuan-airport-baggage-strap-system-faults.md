@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-taoyuan-airport-baggage-strap-system-faults-card.jpg"
+share_image: "/assets/img/social/20261221-taoyuan-airport-baggage-strap-system-faults-card.jpg"
 title: "桃機行李系統今年逾 900 件異常 綁帶、保護套等異物惹禍"
 slug: 20261221-taoyuan-airport-baggage-strap-system-faults
 section: news
