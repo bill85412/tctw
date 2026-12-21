@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261222-faa-christmas-busiest-20-years-winter-storm-card.jpg"
+share_image: "/assets/img/social/20261222-faa-christmas-busiest-20-years-winter-storm-card.jpg"
 title: "美國耶誕週航班 20 年最多 FAA 估逾 30.5 萬架次 冬季風暴恐撞尖峰"
 slug: 20261222-faa-christmas-busiest-20-years-winter-storm
 section: news
 category: industry
 date: 2026-12-22 05:54:55 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261222-faa-christmas-busiest-20-years-winter-storm.jpg"
-image: "/assets/img/covers/20261222-faa-christmas-busiest-20-years-winter-storm.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg/1280px-AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg/1280px-AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg"
 excerpt: "美國聯邦航空總署（FAA）預估今年耶誕週將有超過 30.5 萬架次航班，是 20 年來最忙的耶誕旅運期；最忙的 12 月 23 日週三，恰好可能是橫越美國的冬季風暴影響最大的一天。"
 description: "FAA 預估美國耶誕週航班逾 30.5 萬架次、20 年來最多，12 月 23 日近 4.93 萬架次為尖峰；冬季風暴同日恐衝擊芝加哥、明尼亞波利、亞特蘭大等樞紐機場。"
 photo_query: "O'Hare International Airport|Chicago O'Hare|Hartsfield-Jackson Atlanta International Airport"
@@ -25,6 +27,8 @@ social: |
 social_x: "FAA 預估美國耶誕週逾 30.5 萬架次、20 年最多，23 日尖峰恐逢冬季風暴最劇烈時。#美國 #FAA"
 ---
 美國聯邦航空總署（FAA, Federal Aviation Administration）與美國運輸部 12 月 18 日（週五）公布耶誕假期航班預測：12 月 21 日至 27 日這 7 天，全美預計有超過 30.5 萬架次航班，是 20 年來最忙碌的耶誕旅運期。不過一個冬季風暴系統正從西岸往東橫越美國，氣象預報指出，航班最多的 23 日週三，可能也是這場風暴對交通影響最大的一天。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg/1280px-AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg" alt="芝加哥歐海爾國際機場" loading="lazy"><figcaption>芝加哥歐海爾國際機場（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:AA_A321neo_at_Chicago_O%27Hare_gate_K16_June_2025.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 23 日週三最忙 耶誕節當天最少
 
