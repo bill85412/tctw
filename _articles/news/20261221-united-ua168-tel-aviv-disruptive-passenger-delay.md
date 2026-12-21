@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-united-ua168-tel-aviv-disruptive-passenger-delay-card.jpg"
+share_image: "/assets/img/social/20261221-united-ua168-tel-aviv-disruptive-passenger-delay-card.jpg"
 title: "聯航特拉維夫飛紐華克 乘客滋擾折返登機門 延誤約 21 小時"
 slug: 20261221-united-ua168-tel-aviv-disruptive-passenger-delay
 section: news
