@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-faa-a220-freezing-fog-takeoff-ad-card.jpg"
+share_image: "/assets/img/social/20261222-faa-a220-freezing-fog-takeoff-ad-card.jpg"
 title: "FAA 禁 A220 在凍霧低能見度起飛 美國 228 架限期改手冊"
 slug: 20261222-faa-a220-freezing-fog-takeoff-ad
 section: news
