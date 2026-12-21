@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-air-canada-first-787-10-delivered-card.jpg"
+share_image: "/assets/img/social/20261221-air-canada-first-787-10-delivered-card.jpg"
 title: "加航首架波音 787-10 交機 夢幻客機家族到齊"
 slug: 20261221-air-canada-first-787-10-delivered
 section: news
