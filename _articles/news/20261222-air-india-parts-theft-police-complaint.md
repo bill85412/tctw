@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-air-india-parts-theft-police-complaint-card.jpg"
+share_image: "/assets/img/social/20261222-air-india-parts-theft-police-complaint-card.jpg"
 title: "印度航空報警 指員工偷賣飛安關鍵零件 損失估 2,500 萬盧比"
 slug: 20261222-air-india-parts-theft-police-complaint
 section: news
