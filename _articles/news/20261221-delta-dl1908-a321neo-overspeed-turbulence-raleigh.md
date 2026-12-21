@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261221-delta-dl1908-a321neo-overspeed-turbulence-raleigh-card.jpg"
+share_image: "/assets/img/social/20261221-delta-dl1908-a321neo-overspeed-turbulence-raleigh-card.jpg"
 title: "達美 A321neo 遇強烈亂流短暫超速 紐約飛聖多明哥轉降羅里"
 slug: 20261221-delta-dl1908-a321neo-overspeed-turbulence-raleigh
 section: news
 category: safety
 date: 2026-12-21 14:51:14 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261221-delta-dl1908-a321neo-overspeed-turbulence-raleigh.jpg"
-image: "/assets/img/covers/20261221-delta-dl1908-a321neo-overspeed-turbulence-raleigh.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg"
 excerpt: "達美航空 DL1908 班機 12 月 19 日從紐約甘迺迪機場飛往多明尼加聖多明哥途中，在北卡羅來納州外海約 3 萬 1,000 呎遇上強烈亂流，空速短暫超過上限，機組員決定轉降羅里－德罕機場，未傳出傷亡。"
 description: "達美航空 A321neo（N527DE）執飛 DL1908 紐約飛聖多明哥，12 月 19 日在北卡外海遇強烈亂流、短暫超速，轉降羅里－德罕。同一晚美國東岸多架客機回報強烈亂流。"
 photo_query: "Delta A321neo|Delta Airbus A321neo|Delta Air Lines A321"
@@ -26,6 +28,8 @@ social_x: "達美 DL1908 紐約飛聖多明哥途中遇強烈亂流、空速短�
 ---
 
 達美航空（Delta Air Lines）一架空巴 A321neo 客機 12 月 19 日（星期六）從紐約甘迺迪機場飛往多明尼加首都聖多明哥途中，在北卡羅來納州外海遇上強烈亂流，空速短暫超過飛機的最大操作速度（俗稱「超速」，overspeed）。機組員評估後續航路天氣不佳，決定轉降北卡羅來納州的羅里－德罕國際機場（RDU），目前沒有人員受傷的報告。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg" alt="達美航空空巴 A321neo" loading="lazy"><figcaption>達美航空空巴 A321neo（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321neo_N514DE_on_final_approach_to_Boston_July_2026_1.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 起飛約 70 分鐘後遇亂流
 
