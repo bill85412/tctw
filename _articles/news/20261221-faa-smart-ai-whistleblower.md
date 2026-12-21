@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261221-faa-smart-ai-whistleblower-card.jpg"
+share_image: "/assets/img/social/20261221-faa-smart-ai-whistleblower-card.jpg"
 title: "FAA 吹哨者向國會示警 AI 航管規劃工具 SMART 上線太倉促"
 slug: 20261221-faa-smart-ai-whistleblower
 section: news
