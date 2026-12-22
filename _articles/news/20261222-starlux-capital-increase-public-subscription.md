@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-starlux-capital-increase-public-subscription-card.jpg"
+share_image: "/assets/img/social/20261222-starlux-capital-increase-public-subscription-card.jpg"
 title: "星宇現增 3 億股公開申購開跑 每股 15.5 元 籌資還銀行借款"
 slug: 20261222-starlux-capital-increase-public-subscription
 section: news
