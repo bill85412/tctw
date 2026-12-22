@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-american-1733-navigation-emergency-dfw-card.jpg"
+share_image: "/assets/img/social/20261223-american-1733-navigation-emergency-dfw-card.jpg"
 title: "美航 A320 進場達拉斯導航異常 機師宣告緊急改目視降落"
 slug: 20261223-american-1733-navigation-emergency-dfw
 section: news
