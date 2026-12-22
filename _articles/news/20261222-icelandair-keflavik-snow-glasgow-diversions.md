@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-icelandair-keflavik-snow-glasgow-diversions-card.jpg"
+share_image: "/assets/img/social/20261222-icelandair-keflavik-snow-glasgow-diversions-card.jpg"
 title: "冰島凱夫拉維克大雪 冰島航空兩班美國來的航班轉降格拉斯哥"
 slug: 20261222-icelandair-keflavik-snow-glasgow-diversions
 section: news
