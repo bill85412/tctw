@@ -29,6 +29,7 @@ API = f"https://api.github.com/repos/{REPO}"
 # 只准發到這個 YouTube 頻道（避免發到同帳號的其他頻道）。留空＝只能測試，不會公開發布
 YT_CHANNEL_ID = "UCZEJMi7q7qst80YwbXR1ZDg"  # 真航線 True Course
 MAX_TRIES, EXPIRE_HOURS, KEEP_HOURS = 3, 12, 48
+WAIT_HOURS = 5.7   # 一次執行最多等這麼久（GitHub 上限 6 小時）
 q = urllib.parse.quote
 
 
@@ -238,10 +239,23 @@ def run_reel(branch, folder, r, st, now):
     return ok
 
 
-def main():
-    now = dt.datetime.now(dt.timezone.utc)
-    ok = True
+def pending(queue, st, now):
+    """還有平台沒處理完、而且在等待範圍內的影片，回傳它們的發布時間。"""
+    out = []
+    for r in queue:
+        due = dt.datetime.fromisoformat(r["publish_at"])
+        if due - now < dt.timedelta(hours=WAIT_HOURS) and any(
+                all(os.environ.get(k) for k in p[1]) and st.get(r["id"], p[0]).get("status") not in FINAL
+                for p in PLATFORMS):
+            out.append(due)
+    return out
+
+
+def one_pass():
+    """處理所有分支一次，回傳 (是否全部成功, 還在等的發布時間)。每次都重讀 queue.json，改時間或刪分支會立即生效。"""
+    ok, waiting = True, []
     for ref in gh("GET", "/git/matching-refs/heads/reels/") or []:
+        now = dt.datetime.now(dt.timezone.utc)
         branch = ref["ref"].removeprefix("refs/heads/")
         folder = branch
         try:
@@ -250,9 +264,12 @@ def main():
                 print(f"{branch}：沒有 queue.json，略過")
                 continue
             queue = json.loads(base64.b64decode(f["content"]))
+            if not queue:
+                continue
             st = State(branch, folder)
             for r in queue:
                 ok = run_reel(branch, folder, r, st, now) and ok
+            waiting += pending(queue, st, now)
             last = max(dt.datetime.fromisoformat(r["publish_at"]) for r in queue)
             if now - last > dt.timedelta(hours=KEEP_HOURS):
                 gh("DELETE", f"/git/refs/heads/{q(branch)}")
@@ -260,7 +277,20 @@ def main():
         except Exception as e:  # 一天的分支有問題，不影響其他天
             ok = False
             print(f"::error::{branch}：{e}")
-    return 0 if ok else 1
+    return ok, waiting
+
+
+def main():
+    # GitHub 的 schedule 常延遲數小時或不觸發，所以推送影片的那次執行會留著等到時間才發
+    stop = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=WAIT_HOURS)
+    while True:
+        ok, waiting = one_pass()
+        now = dt.datetime.now(dt.timezone.utc)
+        if not waiting or now >= stop:
+            return 0 if ok else 1
+        nxt = min(waiting)
+        print(f"等待中，下一支 {nxt.astimezone(dt.timezone(dt.timedelta(hours=8))):%m/%d %H:%M}", flush=True)
+        time.sleep(min(300, max(60 if nxt <= now else 5, (nxt - now).total_seconds() + 3)))
 
 
 if __name__ == "__main__":
