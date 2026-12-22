@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261223-faa-san-diego-airport-flight-cuts-meeting-card.jpg"
+share_image: "/assets/img/social/20261223-faa-san-diego-airport-flight-cuts-meeting-card.jpg"
 title: "FAA 擬削減聖地牙哥機場航班 1 月初召集航空公司開會"
 slug: 20261223-faa-san-diego-airport-flight-cuts-meeting
 section: news
 category: reg
 date: 2026-12-23 01:03:50 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261223-faa-san-diego-airport-flight-cuts-meeting.jpg"
-image: "/assets/img/covers/20261223-faa-san-diego-airport-flight-cuts-meeting.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg/1280px-San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg/1280px-San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg"
 excerpt: "美國聯邦航空總署（FAA）表示，將在 2027 年 1 月初召開會議，削減聖地牙哥國際機場的航班，理由是航空公司的增班計畫將使這座單跑道機場在 2027 年夏季航季超出容量。"
 description: "FAA 局長貝德福德致函航空公司執行長，宣布 1 月初召開會議削減聖地牙哥國際機場航班，指該機場長期是全美最容易延誤的機場之一，西南航空、阿拉斯加航空為最大業者。"
 photo_query: "San Diego International Airport|San Diego Airport|Lindbergh Field"
@@ -26,6 +28,8 @@ social_x: "FAA 擬削減聖地牙哥國際機場航班，1 月初召集航空公
 ---
 
 美國聯邦航空總署（FAA, Federal Aviation Administration）在美國時間 12 月 22 日（星期二）表示，將在 2027 年 1 月初召開會議，削減加州聖地牙哥國際機場（San Diego International Airport, SAN）的航班，理由是機場壅塞。FAA 局長貝德福德（Bryan Bedford）當天已致函各大航空公司執行長，說明這項計畫。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg/1280px-San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg" alt="聖地牙哥國際機場" loading="lazy"><figcaption>聖地牙哥國際機場（資料照，2025 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:San_Diego_International_Airport_Terminal_2_-_June_2025_-_Sarah_Stierch_01.jpg">Missvain / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## FAA：夏季航季將超出容量
 
