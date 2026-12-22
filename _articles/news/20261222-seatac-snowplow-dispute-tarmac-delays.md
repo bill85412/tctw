@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261222-seatac-snowplow-dispute-tarmac-delays-card.jpg"
+share_image: "/assets/img/social/20261222-seatac-snowplow-dispute-tarmac-delays-card.jpg"
 title: "西雅圖機場大雪後續 港務局否認只剩一台除雪車"
 slug: 20261222-seatac-snowplow-dispute-tarmac-delays
 section: news
 category: industry
 date: 2026-12-22 12:53:43 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261222-seatac-snowplow-dispute-tarmac-delays.jpg"
-image: "/assets/img/covers/20261222-seatac-snowplow-dispute-tarmac-delays.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg/1280px-Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg/1280px-Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg"
 excerpt: "西雅圖機場 12 月 20 日大雪停擺後，港務局否認 FAA 通告所說「只有一台除雪車能運作」，表示高峰時有 14 台設備上陣；阿拉斯加航空則指港務局延誤審批，旅客在停機坪最長受困約 10 小時。"
 description: "西雅圖塔科馬國際機場大雪停擺後續：港務局否認只剩一台除雪車，阿拉斯加航空指港務局審批延誤，旅客停機坪受困約 10 小時，三條跑道 21 日已重新開放。"
 photo_query: "Seattle-Tacoma International Airport|Alaska Airlines Seattle|Alaska Airlines SEA"
@@ -25,6 +27,8 @@ social: |
 social_x: "西雅圖機場大雪後續：港務局否認只剩一台除雪車，稱高峰有 14 台設備上陣；旅客機上受困近 10 小時。#西雅圖 #阿拉斯加航空"
 ---
 美國西雅圖塔科馬國際機場（SEA, Seattle–Tacoma International Airport）12 月 20 日（週日，當地時間）因大雪停擺後，究竟機場有多少除雪設備在運作，各方說法出現分歧。美國聯邦航空總署（FAA）當晚發布的通告指出，機場當時只有一台除雪車能運作；負責營運機場的西雅圖港務局（Port of Seattle）21 日反駁這項說法，表示高峰時有 14 台設備同時作業。另一方面，阿拉斯加航空（Alaska Airlines）把旅客在停機坪長時間受困，歸咎於港務局延誤審批。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg/1280px-Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg" alt="西雅圖塔科馬國際機場" loading="lazy"><figcaption>西雅圖塔科馬國際機場（資料照，2026 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Delta_and_Alaska_hangars_at_Seattle-Tacoma_International_Airport_May_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 港務局：從未只靠一台除雪車
 
