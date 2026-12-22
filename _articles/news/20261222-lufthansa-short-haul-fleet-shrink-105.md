@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-lufthansa-short-haul-fleet-shrink-105-card.jpg"
+share_image: "/assets/img/social/20261222-lufthansa-short-haul-fleet-shrink-105-card.jpg"
 title: "漢莎核心品牌短程機隊 2030 年前縮編至 105 架 長程增至 110 架"
 slug: 20261222-lufthansa-short-haul-fleet-shrink-105
 section: news
