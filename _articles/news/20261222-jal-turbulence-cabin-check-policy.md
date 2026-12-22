@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-jal-turbulence-cabin-check-policy-card.jpg"
+share_image: "/assets/img/social/20261222-jal-turbulence-cabin-check-policy-card.jpg"
 title: "日航改規定 安全帶燈亮空服員先就座 不再巡查洗手間"
 slug: 20261222-jal-turbulence-cabin-check-policy
 section: news
