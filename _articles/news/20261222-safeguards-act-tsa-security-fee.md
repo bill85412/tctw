@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-safeguards-act-tsa-security-fee-card.jpg"
+share_image: "/assets/img/social/20261222-safeguards-act-tsa-security-fee-card.jpg"
 title: "美國國會通過 SAFEGUARDS 法案 9/11 安檢費將專款買安檢設備"
 slug: 20261222-safeguards-act-tsa-security-fee
 section: news
