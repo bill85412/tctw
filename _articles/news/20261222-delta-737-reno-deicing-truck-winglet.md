@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-delta-737-reno-deicing-truck-winglet-card.jpg"
+share_image: "/assets/img/social/20261222-delta-737-reno-deicing-truck-winglet-card.jpg"
 title: "達美 737 在雷諾機場遭除冰車撞上小翼 160 名旅客下機"
 slug: 20261222-delta-737-reno-deicing-truck-winglet
 section: news
