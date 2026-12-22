@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-真航線 Reels 自動發布：把 reels/<日期> 分支裡的直式影片，到時間後發到 Facebook 粉專、Instagram、Threads。
+真航線 Reels 自動發布：把 reels/<日期> 分支裡的直式影片，到時間後發到 Facebook 粉專、Instagram、Threads、YouTube Shorts。
 
 由 .github/workflows/reels.yml 執行，共用 social_post.py 的 GitHub Secrets。
 影片不進 main：每天的影片放在獨立分支 reels/<日期>，發完兩天後自動刪除分支，網站 repo 不會變大。
@@ -13,6 +13,7 @@ queue.json 每一筆：
   publish_at  發布時間，含時區，例如 2026-12-23T18:10:00+08:00；到時間後的下一次執行才會發
   caption     FB、IG 說明文字（含 hashtag）
   threads     Threads 貼文（500 字內，不含 hashtag）
+  title       YouTube 標題（100 字內）
   topic       Threads 話題（一個，不含 #）
   link        網站文章網址（選填），放在 FB 留言和 Threads 回覆
   test        true＝只測試上傳，不公開發布
@@ -25,6 +26,8 @@ from social_post import GRAPH_FB, GRAPH_IG, GRAPH_TH, http
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "bill85412/tctw")
 API = f"https://api.github.com/repos/{REPO}"
+# 只准發到這個 YouTube 頻道（避免發到同帳號的其他頻道）。留空＝只能測試，不會公開發布
+YT_CHANNEL_ID = ""
 MAX_TRIES, EXPIRE_HOURS, KEEP_HOURS = 3, 12, 48
 q = urllib.parse.quote
 
@@ -139,10 +142,49 @@ def after_threads(r, pid):
     _threads_container({"media_type": "TEXT", "text": r["link"], "reply_to_id": pid})()
 
 
+def prepare_youtube(r, mp4, url):
+    tok = http("POST", "https://oauth2.googleapis.com/token",
+               {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})["access_token"]
+    auth = {"Authorization": f"Bearer {tok}"}
+    items = http("GET", "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers=auth).get("items") or []
+    if len(items) != 1:
+        raise RuntimeError("這組授權找不到 YouTube 頻道")
+    cid, name = items[0]["id"], items[0]["snippet"]["title"]
+    print(f"  YouTube 頻道：{name}（{cid}）")
+    if not r.get("test") and cid != YT_CHANNEL_ID:
+        raise RuntimeError(f"授權的頻道是「{name}」（{cid}），和程式指定的頻道不同，不發布")
+    title = (r.get("title") or r["caption"].split("\n")[0]).replace("<", "").replace(">", "")[:100]
+    meta = {"snippet": {"title": title, "description": r["caption"], "categoryId": "25",
+                        "tags": [t[1:] for t in r["caption"].split() if t.startswith("#")],
+                        "defaultLanguage": "zh-TW", "defaultAudioLanguage": "zh-TW"},
+            "status": {"privacyStatus": "private" if r.get("test") else "public",
+                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    req = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(meta).encode(), method="POST",
+        headers={**auth, "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(mp4))})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as x:
+            session = x.headers["Location"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"YouTube {e.code} {e.read().decode()[:300]}") from None
+
+    def send():  # 上傳完成就等於發布，所以放在 publish 階段，每支只傳一次
+        put = urllib.request.Request(session, data=mp4, method="PUT", headers={**auth, "Content-Type": "video/mp4"})
+        with urllib.request.urlopen(put, timeout=600) as x:
+            return json.loads(x.read())["id"]
+    if r.get("test"):
+        print(f"  YouTube 私人測試影片：https://studio.youtube.com/video/{send()}")
+    return send
+
+
 PLATFORMS = [
     ("Facebook", ["FB_PAGE_ID", "FB_PAGE_TOKEN"], prepare_facebook, after_facebook),
     ("Instagram", ["IG_USER_ID", "IG_TOKEN"], prepare_instagram, None),
     ("Threads", ["THREADS_USER_ID", "THREADS_TOKEN"], prepare_threads, after_threads),
+    ("YouTube", ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"], prepare_youtube, None),
 ]
 FINAL = ("done", "tested", "publishing", "unknown", "expired", "gave_up")
 
