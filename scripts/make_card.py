@@ -71,9 +71,13 @@ def place(im, w, h, anchor=0.5, max_side_crop=0.03):
     side_crop = (im.width * r_cover - w) / 2 / (im.width * r_cover)
     if side_crop <= max_side_crop:
         return cover(im, w, h)
-    # 寬度完整放入
-    nh = round(im.height * w / im.width)
-    fg = im.resize((w, nh), Image.LANCZOS)
+    # 寬度幾乎完整放入：左右最多各切 max_side_crop（通常只是天空），讓飛機大一點
+    sw = round(w / (1 - 2 * max_side_crop))
+    nh = round(im.height * sw / im.width)
+    fg = im.resize((sw, nh), Image.LANCZOS)
+    if nh > h:
+        return cover(im, w, h)
+    fg = fg.crop(((sw - w) // 2, 0, (sw - w) // 2 + w, nh))
     # 背景：同一張照片模糊放大、壓暗
     small = cover(im, w // 6, h // 6).filter(ImageFilter.GaussianBlur(6))
     bg = small.resize((w, h), Image.BILINEAR)
@@ -185,16 +189,9 @@ def _footer(card, fm, credit, line=True):
 # ── 版型 1：photo（預設）上方照片、下方深藍底標題與副標 ──────────────
 def card_photo(fm, photo, credit):
     card = Image.new("RGB", (W, H), NAVY)
-    photo = photo.convert("RGB")
-    ph = PHOTO_H
-    r_cover = max(W / photo.width, PHOTO_H / photo.height)
-    if (photo.width * r_cover - W) / 2 / (photo.width * r_cover) > 0.03:
-        # 橫幅照片：寬度完整放進去（不切機頭機尾），照片多高就用多高，下緣直接漸層進深藍
-        ph = min(PHOTO_H, round(photo.height * W / photo.width))
-        card.paste(photo.resize((W, ph), Image.LANCZOS), (0, 0))
-    else:
-        card.paste(cover(photo, W, PHOTO_H), (0, 0))
-    _gradient(card, [(0, 0), (ph - 300, 0), (ph, 255), (H, 255)])
+    # 橫幅照片：照片下緣貼著標題區、往上用同一張照片模糊延伸補滿，不會中間空一大截
+    card.paste(place(photo, W, PHOTO_H, anchor=1.0, max_side_crop=0.04), (0, 0))
+    _gradient(card, [(0, 0), (PHOTO_H - 330, 0), (PHOTO_H, 255), (H, 255)])
     yf = _footer(card, fm, credit)
     _title_block(card, fm, yf - 40)
     return card
@@ -202,7 +199,7 @@ def card_photo(fm, photo, credit):
 
 # ── 版型 2：full 整張照片滿版，標題直接壓在照片下緣（照片很有張力時用）──
 def card_full(fm, photo, credit):
-    card = place(photo, W, H, anchor=0.30)
+    card = place(photo, W, H, anchor=0.30, max_side_crop=0.04)
     _gradient(card, [(0, 0), (H - 640, 0), (H - 260, 215), (H, 245)])
     yf = _footer(card, fm, credit, line=False)
     _title_block(card, fm, yf - 30, top_limit=520, with_sub=bool(fm.get("card_subtitle")))
