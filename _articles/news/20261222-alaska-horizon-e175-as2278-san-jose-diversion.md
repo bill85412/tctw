@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-alaska-horizon-e175-as2278-san-jose-diversion-card.jpg"
+share_image: "/assets/img/social/20261222-alaska-horizon-e175-as2278-san-jose-diversion-card.jpg"
 title: "阿拉斯加航空 E175 巡航中多項系統失效 宣告緊急轉降聖荷西"
 slug: 20261222-alaska-horizon-e175-as2278-san-jose-diversion
 section: news
