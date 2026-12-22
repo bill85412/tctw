@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-christmas-storm-airline-travel-waivers-delta-american-card.jpg"
+share_image: "/assets/img/social/20261222-christmas-storm-airline-travel-waivers-delta-american-card.jpg"
 title: "耶誕冬季風暴逼近 達美、美航等開放 23、24 日航班免費改票"
 slug: 20261222-christmas-storm-airline-travel-waivers-delta-american
 section: news
