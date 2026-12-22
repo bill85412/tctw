@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-united-ua21-767-amsterdam-houston-dublin-diversion-card.jpg"
+share_image: "/assets/img/social/20261223-united-ua21-767-amsterdam-houston-dublin-diversion-card.jpg"
 title: "聯航 767 阿姆斯特丹飛休士頓 空中洩油後轉降都柏林"
 slug: 20261223-united-ua21-767-amsterdam-houston-dublin-diversion
 section: news
