@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-bombardier-cuts-2026-delivery-revenue-guidance-card.jpg"
+share_image: "/assets/img/social/20261223-bombardier-cuts-2026-delivery-revenue-guidance-card.jpg"
 title: "龐巴迪下修 2026 年交機與營收預測 部分挑戰者延至明年初交機"
 slug: 20261223-bombardier-cuts-2026-delivery-revenue-guidance
 section: news
