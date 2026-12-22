@@ -57,6 +57,42 @@ def cover(im, w, h):
     return im.crop((x, y, x + w, y + h))
 
 
+def place(im, w, h, anchor=0.5, max_side_crop=0.03):
+    """把照片放進 w×h，盡量不切掉飛機的頭尾。
+
+    - 照片比框「窄」或差不多：照 cover 填滿（只會切掉上下的天空或地面）。
+    - 照片比框「寬」很多（橫幅照片放進直式框）：如果 cover 會切掉左右各超過
+      max_side_crop，就改成「寬度完整放進去」，上下空出來的部分用同一張照片
+      模糊放大、壓暗後補滿，接縫做柔和漸層，飛機整架都在。
+    anchor：照片在框裡的垂直位置（0＝貼上緣，1＝貼下緣）。
+    """
+    im = im.convert("RGB")
+    r_cover = max(w / im.width, h / im.height)
+    side_crop = (im.width * r_cover - w) / 2 / (im.width * r_cover)
+    if side_crop <= max_side_crop:
+        return cover(im, w, h)
+    # 寬度完整放入
+    nh = round(im.height * w / im.width)
+    fg = im.resize((w, nh), Image.LANCZOS)
+    # 背景：同一張照片模糊放大、壓暗
+    small = cover(im, w // 6, h // 6).filter(ImageFilter.GaussianBlur(6))
+    bg = small.resize((w, h), Image.BILINEAR)
+    bg = Image.blend(bg, Image.new("RGB", (w, h), NAVY), 0.35)
+    y = round((h - nh) * anchor)
+    # 上下接縫羽化
+    feather = min(90, nh // 6)
+    mask = Image.new("L", (w, nh), 255)
+    md = ImageDraw.Draw(mask)
+    for i in range(feather):
+        a = round(255 * (i + 1) / feather)
+        if y > 0:
+            md.line([(0, i), (w, i)], fill=a)
+        if y + nh < h:
+            md.line([(0, nh - 1 - i), (w, nh - 1 - i)], fill=a)
+    bg.paste(fg, (0, y), mask)
+    return bg
+
+
 def fit_title(d, lines, max_w):
     """標題字級：有用 ｜ 分行時，優先讓每一行都不換行（字小一點也沒關係）；
     沒分行時自動平均斷成 2～3 行。"""
@@ -149,7 +185,7 @@ def _footer(card, fm, credit, line=True):
 # ── 版型 1：photo（預設）上方照片、下方深藍底標題與副標 ──────────────
 def card_photo(fm, photo, credit):
     card = Image.new("RGB", (W, H), NAVY)
-    card.paste(cover(photo.convert("RGB"), W, PHOTO_H), (0, 0))
+    card.paste(place(photo, W, PHOTO_H, anchor=0.0), (0, 0))
     _gradient(card, [(0, 0), (PHOTO_H - 330, 0), (PHOTO_H, 255), (H, 255)])
     yf = _footer(card, fm, credit)
     _title_block(card, fm, yf - 40)
@@ -158,7 +194,7 @@ def card_photo(fm, photo, credit):
 
 # ── 版型 2：full 整張照片滿版，標題直接壓在照片下緣（照片很有張力時用）──
 def card_full(fm, photo, credit):
-    card = cover(photo.convert("RGB"), W, H)
+    card = place(photo, W, H, anchor=0.30)
     _gradient(card, [(0, 0), (H - 640, 0), (H - 260, 215), (H, 245)])
     yf = _footer(card, fm, credit, line=False)
     _title_block(card, fm, yf - 30, top_limit=520, with_sub=bool(fm.get("card_subtitle")))
