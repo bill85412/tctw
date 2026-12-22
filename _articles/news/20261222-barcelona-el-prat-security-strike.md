@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-barcelona-el-prat-security-strike-card.jpg"
+share_image: "/assets/img/social/20261222-barcelona-el-prat-security-strike-card.jpg"
 title: "巴塞隆納機場安檢罷工再起 耶誕前排隊最長一度約 2 小時"
 slug: 20261222-barcelona-el-prat-security-strike
 section: news
