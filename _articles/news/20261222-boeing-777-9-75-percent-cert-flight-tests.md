@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-boeing-777-9-75-percent-cert-flight-tests-card.jpg"
+share_image: "/assets/img/social/20261222-boeing-777-9-75-percent-cert-flight-tests-card.jpg"
 title: "波音 777-9 認證試飛完成 75% 下一階段推進至近 9 成"
 slug: 20261222-boeing-777-9-75-percent-cert-flight-tests
 section: news
