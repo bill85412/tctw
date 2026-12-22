@@ -159,7 +159,7 @@ def prepare_youtube(r, mp4, url):
                         "tags": [t[1:] for t in r["caption"].split() if t.startswith("#")],
                         "defaultLanguage": "zh-TW", "defaultAudioLanguage": "zh-TW"},
             "status": {"privacyStatus": "private" if r.get("test") else "public",
-                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}  # 使用者 2026/12/22 指定為否（畫面為實拍與圖表，旁白為一般 AI 配音）
     req = urllib.request.Request(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
         data=json.dumps(meta).encode(), method="POST",
