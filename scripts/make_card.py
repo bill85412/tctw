@@ -185,8 +185,16 @@ def _footer(card, fm, credit, line=True):
 # ── 版型 1：photo（預設）上方照片、下方深藍底標題與副標 ──────────────
 def card_photo(fm, photo, credit):
     card = Image.new("RGB", (W, H), NAVY)
-    card.paste(place(photo, W, PHOTO_H, anchor=0.0), (0, 0))
-    _gradient(card, [(0, 0), (PHOTO_H - 330, 0), (PHOTO_H, 255), (H, 255)])
+    photo = photo.convert("RGB")
+    ph = PHOTO_H
+    r_cover = max(W / photo.width, PHOTO_H / photo.height)
+    if (photo.width * r_cover - W) / 2 / (photo.width * r_cover) > 0.03:
+        # 橫幅照片：寬度完整放進去（不切機頭機尾），照片多高就用多高，下緣直接漸層進深藍
+        ph = min(PHOTO_H, round(photo.height * W / photo.width))
+        card.paste(photo.resize((W, ph), Image.LANCZOS), (0, 0))
+    else:
+        card.paste(cover(photo, W, PHOTO_H), (0, 0))
+    _gradient(card, [(0, 0), (ph - 300, 0), (ph, 255), (H, 255)])
     yf = _footer(card, fm, credit)
     _title_block(card, fm, yf - 40)
     return card
