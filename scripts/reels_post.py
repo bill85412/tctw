@@ -27,7 +27,7 @@ from social_post import GRAPH_FB, GRAPH_IG, GRAPH_TH, http
 REPO = os.environ.get("GITHUB_REPOSITORY", "bill85412/tctw")
 API = f"https://api.github.com/repos/{REPO}"
 # 只准發到這個 YouTube 頻道（避免發到同帳號的其他頻道）。留空＝只能測試，不會公開發布
-YT_CHANNEL_ID = ""
+YT_CHANNEL_ID = "UCZEJMi7q7qst80YwbXR1ZDg"  # 真航線 True Course
 MAX_TRIES, EXPIRE_HOURS, KEEP_HOURS = 3, 12, 48
 q = urllib.parse.quote
 
