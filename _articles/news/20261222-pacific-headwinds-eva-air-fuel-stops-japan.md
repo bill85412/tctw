@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-pacific-headwinds-eva-air-fuel-stops-japan-card.jpg"
+share_image: "/assets/img/social/20261222-pacific-headwinds-eva-air-fuel-stops-japan-card.jpg"
 title: "太平洋強逆風 長榮紐約、休士頓返台班機中停日本加油"
 slug: 20261222-pacific-headwinds-eva-air-fuel-stops-japan
 section: news
