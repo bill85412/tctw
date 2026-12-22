@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-taiwan-air-force-commander-huang-chih-wei-card.jpg"
+share_image: "/assets/img/social/20261222-taiwan-air-force-commander-huang-chih-wei-card.jpg"
 title: "傳黃志偉接任空軍司令 鄭榮豐轉軍備副部長 待總統拍板"
 slug: 20261222-taiwan-air-force-commander-huang-chih-wei
 section: news
