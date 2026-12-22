@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-belgium-f35-us-ambassador-caretaker-card.jpg"
+share_image: "/assets/img/social/20261222-belgium-f35-us-ambassador-caretaker-card.jpg"
 title: "美國大使催比利時加購 11 架 F-35 看守政府擱置決定"
 slug: 20261222-belgium-f35-us-ambassador-caretaker
 section: news
