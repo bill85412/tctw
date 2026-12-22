@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261222-eurofighter-typhoon-portugal-f16-offer-card.jpg"
+share_image: "/assets/img/social/20261222-eurofighter-typhoon-portugal-f16-offer-card.jpg"
 title: "空巴向葡萄牙遞交歐洲颱風戰機提案 爭取取代 F-16"
 slug: 20261222-eurofighter-typhoon-portugal-f16-offer
 section: news
