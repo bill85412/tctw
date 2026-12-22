@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261222-dusseldorf-airport-it-outage-card.jpg"
+share_image: "/assets/img/social/20261222-dusseldorf-airport-it-outage-card.jpg"
 title: "杜塞道夫機場 IT 系統當機 起降一度暫停 多班機折返轉降"
 slug: 20261222-dusseldorf-airport-it-outage
 section: news
 category: industry
 date: 2026-12-22 16:53:01 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261222-dusseldorf-airport-it-outage.jpg"
-image: "/assets/img/covers/20261222-dusseldorf-airport-it-outage.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg/1280px-D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg/1280px-D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg"
 excerpt: "德國杜塞道夫機場 12 月 21 日傍晚 IT 系統故障，機場一度暫停營運，部分進場班機折返出發地或轉降科隆／波昂等機場，系統重新啟動後恢復運作，機場表示目前沒有遭駭客攻擊的跡象。"
 description: "德國杜塞道夫機場 12 月 21 日 IT 系統故障，旅客與飛機地勤作業受影響、機場一度暫停營運，波蘭航空班機折返華沙，機場稱無駭客攻擊跡象，原因調查中。"
 photo_query: "Düsseldorf Airport|Flughafen Düsseldorf"
@@ -25,6 +27,8 @@ social: |
 social_x: "德國杜塞道夫機場 IT 系統當機，營運一度暫停，多班機折返或轉降，機場稱無駭客攻擊跡象。#杜塞道夫機場"
 ---
 德國杜塞道夫機場（DUS, Düsseldorf Airport）12 月 21 日（週一）傍晚 IT 系統突然故障，旅客與飛機的地勤作業都受到影響，機場一度暫停營運。部分正在飛往杜塞道夫的班機折返出發地，已接近降落的班機轉降附近機場，出發班機則延誤或取消。系統重新啟動後恢復運作，機場表示目前沒有遭駭客攻擊的跡象，故障原因仍在調查中。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg/1280px-D%C3%BCsseldorf_%28DE%29%2C_Flughafen_DUS_--_2024_--_0469.jpg" alt="德國杜塞道夫機場" loading="lazy"><figcaption>德國杜塞道夫機場（資料照，2024 年 9 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_(DE),_Flughafen_DUS_--_2024_--_0469.jpg">Anil Öztas / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 登機證查驗、停車場柵欄都失靈
 
