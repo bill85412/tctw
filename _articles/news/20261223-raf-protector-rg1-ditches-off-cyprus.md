@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-raf-protector-rg1-ditches-off-cyprus-card.jpg"
+share_image: "/assets/img/social/20261223-raf-protector-rg1-ditches-off-cyprus-card.jpg"
 title: "英國皇家空軍守護者無人機技術故障 賽普勒斯外海受控入海"
 slug: 20261223-raf-protector-rg1-ditches-off-cyprus
 section: news
