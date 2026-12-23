@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261223-mexico-volaris-viva-merger-approved-card.jpg"
+share_image: "/assets/img/social/20261223-mexico-volaris-viva-merger-approved-card.jpg"
 title: "墨西哥附條件核准 Volaris 與 Viva 合併 兩家廉航國內市占逾 7 成"
 slug: 20261223-mexico-volaris-viva-merger-approved
 section: news
 category: industry
 date: 2026-12-23 08:45:31 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261223-mexico-volaris-viva-merger-approved.jpg"
-image: "/assets/img/covers/20261223-mexico-volaris-viva-merger-approved.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg/1280px-Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg/1280px-Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg"
 excerpt: "墨西哥國家反壟斷委員會附條件核准國內兩大廉價航空 Volaris 與 Viva 合併，兩家今年前 10 個月合計載運約 74.5% 的墨西哥國內航線旅客，交易仍待其他交割條件完成。"
 description: "墨西哥反壟斷機關附條件核准廉價航空 Volaris 與 Viva 合併，兩家共組控股公司、保留各自品牌，合計約 261 架空巴客機，國內市占約 74.5%。"
 photo_query: "Volaris Airbus A320neo|Volaris Airbus A321neo|Volaris Airbus A320|Volaris Airbus|Volaris"
@@ -26,6 +28,8 @@ social_x: "墨西哥附條件核准廉航 Volaris 與 Viva 合併，兩家合計
 ---
 
 墨西哥國家反壟斷委員會（CNA, Comisión Nacional Antimonopolio）在 2026 年 12 月 18 日（星期五）的全體會議中，附條件核准國內兩大廉價航空 Volaris 與 Viva（Viva Aerobus）合併。Volaris 在 12 月 21 日接獲通知後對外發布聲明，表示會繼續推動完成與 Viva 的合併，但沒有說明條件內容。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg/1280px-Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg" alt="墨西哥 Volaris 航空空巴客機" loading="lazy"><figcaption>墨西哥 Volaris 航空空巴客機（資料照，2018 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_A320Neo_and_Airbus_A320_of_Volaris_line_up_at_Morelia_Airport_tarmac..jpg">Rod ajl / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 這項合併案是在 2025 年 12 月 19 日送交主管機關審查，距離送審將近整整一年才拍板。CNA 是 2025 年取代原本的聯邦經濟競爭委員會（Cofece）成立的新反壟斷機關。
 
