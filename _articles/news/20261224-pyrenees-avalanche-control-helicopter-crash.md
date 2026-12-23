@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-pyrenees-avalanche-control-helicopter-crash-card.jpg"
+share_image: "/assets/img/social/20261224-pyrenees-avalanche-control-helicopter-crash-card.jpg"
 title: "西班牙庇里牛斯山雪崩防治直升機墜毀 機上 3 人罹難"
 slug: 20261224-pyrenees-avalanche-control-helicopter-crash
 section: news
