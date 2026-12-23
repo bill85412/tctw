@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-american-airlines-pilots-alpa-merger-vote-card.jpg"
+share_image: "/assets/img/social/20261223-american-airlines-pilots-alpa-merger-vote-card.jpg"
 title: "美航機師工會通過合併案 明年初投票是否重返 ALPA"
 slug: 20261223-american-airlines-pilots-alpa-merger-vote
 section: news
