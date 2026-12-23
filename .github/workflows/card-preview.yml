@@ -1,0 +1,27 @@
+# 只在 card-preview 分支跑：測試用（不合併）
+name: 圖卡範例
+on:
+  push:
+    branches: [card-preview]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          python3 - <<'PY'
+          import sys, json, urllib.request, urllib.parse
+          sys.path.insert(0, "scripts")
+          import find_photo as fp
+          print("UA:", getattr(fp, "UA", None))
+          q = {"action":"query","format":"json","generator":"search","gsrsearch":"UH-60M Black Hawk filetype:bitmap","gsrnamespace":6,"gsrlimit":40,"prop":"imageinfo","iiprop":"url|size|extmetadata","iiurlwidth":1280,"iiextmetadatafilter":"LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|DateTime"}
+          try:
+              d = fp.api(q)
+              print("keys:", list(d.keys()), json.dumps(d)[:600])
+              for p in (d.get("query") or {}).get("pages", {}).values():
+                  ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata") or {}
+                  print(p["title"], "|", (m.get("LicenseShortName") or {}).get("value"), "|", ii.get("width"), ii.get("height"))
+          except Exception as e:
+              print("ERR", repr(e))
+          print("candidates:", [c["title"] for c in fp.candidates("UH-60M Black Hawk")][:10])
+          PY
