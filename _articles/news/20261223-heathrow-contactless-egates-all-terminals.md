@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-heathrow-contactless-egates-all-terminals-card.jpg"
+share_image: "/assets/img/social/20261223-heathrow-contactless-egates-all-terminals-card.jpg"
 title: "希斯洛機場 4 座航廈換上刷臉入境閘門 不必再刷護照"
 slug: 20261223-heathrow-contactless-egates-all-terminals
 section: news
