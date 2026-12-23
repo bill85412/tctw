@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-alaska-airlines-atlantic-joint-business-dot-filing-card.jpg"
+share_image: "/assets/img/social/20261224-alaska-airlines-atlantic-joint-business-dot-filing-card.jpg"
 title: "阿拉斯加航空申請加入美航跨大西洋聯營 擬再增最多 4 條歐洲航線"
 slug: 20261224-alaska-airlines-atlantic-joint-business-dot-filing
 section: news
