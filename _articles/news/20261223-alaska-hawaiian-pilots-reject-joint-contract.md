@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-alaska-hawaiian-pilots-reject-joint-contract-card.jpg"
+share_image: "/assets/img/social/20261223-alaska-hawaiian-pilots-reject-joint-contract-card.jpg"
 title: "阿拉斯加、夏威夷航空機師 62% 否決首份聯合合約"
 slug: 20261223-alaska-hawaiian-pilots-reject-joint-contract
 section: news
