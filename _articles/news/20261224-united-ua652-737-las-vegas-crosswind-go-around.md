@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-united-ua652-737-las-vegas-crosswind-go-around-card.jpg"
+share_image: "/assets/img/social/20261224-united-ua652-737-las-vegas-crosswind-go-around-card.jpg"
 title: "聯航 737 拉斯維加斯遇強陣風 機翼傾向跑道後重飛"
 slug: 20261224-united-ua652-737-las-vegas-crosswind-go-around
 section: news
