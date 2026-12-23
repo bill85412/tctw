@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-taiwan-air-force-commander-huang-chih-wei-official-card.jpg"
+share_image: "/assets/img/social/20261223-taiwan-air-force-commander-huang-chih-wei-official-card.jpg"
 title: "黃志偉正式接任空軍司令 李天龍掌陸軍 國軍 6 將領 23 日生效"
 slug: 20261223-taiwan-air-force-commander-huang-chih-wei-official
 section: news
