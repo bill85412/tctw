@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-mq-25a-first-ferry-flight-pax-river-card.jpg"
+share_image: "/assets/img/social/20261223-mq-25a-first-ferry-flight-pax-river-card.jpg"
 title: "MQ-25A 無人加油機首次轉場 不落地飛 1,400 公里抵帕塔克森河"
 slug: 20261223-mq-25a-first-ferry-flight-pax-river
 section: news
