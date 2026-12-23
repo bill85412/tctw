@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-finland-hornet-shoots-down-suspected-drone-card.jpg"
+share_image: "/assets/img/social/20261224-finland-hornet-shoots-down-suspected-drone-card.jpg"
 title: "芬蘭空軍大黃蜂擊落越境疑似無人機 二戰後首度境內開火"
 slug: 20261224-finland-hornet-shoots-down-suspected-drone
 section: news
