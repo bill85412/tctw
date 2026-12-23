@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261223-228-holiday-offshore-islands-flights-booking-card.jpg"
+share_image: "/assets/img/social/20261223-228-holiday-offshore-islands-flights-booking-card.jpg"
 title: "明年 228 連假澎金馬機位 12 月 28 日上午 9 時開訂"
 slug: 20261223-228-holiday-offshore-islands-flights-booking
 section: news
 category: industry
 date: 2026-12-23 22:55:09 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261223-228-holiday-offshore-islands-flights-booking.jpg"
-image: "/assets/img/covers/20261223-228-holiday-offshore-islands-flights-booking.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg"
 excerpt: "民航局公布 2027 年 228 連假離島管制航線運能，澎湖、金門、馬祖三條航線共 1,038 架次、79,638 個座位，12 月 28 日上午 9 時起開放訂位。"
 description: "2027 年 228 連假離島機票 12 月 28 日上午 9 時開訂，民航局公布澎湖、金門、馬祖航線共 1,038 架次、近 8 萬座位，尖峰機票限當日當班次並實施退票費用分級制。"
 photo_query: "UNI Air ATR 72-600|UNI Air ATR"
@@ -26,6 +28,8 @@ social_x: "明年 228 連假澎金馬機位 12/28 上午 9 時開訂，三航線
 ---
 
 交通部民用航空局（CAA, Civil Aeronautics Administration）12 月 23 日公布 2027 年 228 和平紀念日連假的離島航空疏運安排：澎湖、金門、馬祖三條離島管制航線，將在 12 月 28 日（星期一）上午 9 時起開放訂位，三條航線合計提供 1,038 架次、79,638 個座位。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg/1280px-%28TWN-Kaohsiung_City%29_UNI_Air_ATR_72-600_B-17011_%40_RCKH_2026-12-06.jpg" alt="立榮航空 ATR 72-600" loading="lazy"><figcaption>立榮航空 ATR 72-600（資料照，2026 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:(TWN-Kaohsiung_City)_UNI_Air_ATR_72-600_B-17011_@_RCKH_2026-12-06.jpg">S5A-0043 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 連假 3 天、疏運期 5 天
 
