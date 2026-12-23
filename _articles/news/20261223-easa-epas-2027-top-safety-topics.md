@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-easa-epas-2027-top-safety-topics-card.jpg"
+share_image: "/assets/img/social/20261223-easa-epas-2027-top-safety-topics-card.jpg"
 title: "EASA 公布 2027 歐洲飛安計畫 首度點名十大飛安議題"
 slug: 20261223-easa-epas-2027-top-safety-topics
 section: news
