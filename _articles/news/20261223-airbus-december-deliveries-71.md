@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261223-airbus-december-deliveries-71-card.jpg"
+share_image: "/assets/img/social/20261223-airbus-december-deliveries-71-card.jpg"
 title: "空巴 12 月前 21 天交機 71 架 年底 10 天需再交約 90 架"
 slug: 20261223-airbus-december-deliveries-71
 section: news
 category: industry
 date: 2026-12-23 09:46:08 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261223-airbus-december-deliveries-71.jpg"
-image: "/assets/img/covers/20261223-airbus-december-deliveries-71.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg"
 excerpt: "彭博引述 Cirium 數據報導，空中巴士 12 月 1 日至 21 日交機 71 架；要達成全年約 870 架的目標，今年最後 10 天還得再交約 90 架。"
 description: "空中巴士 12 月前 21 天交機 71 架，距全年約 870 架交機目標還差約 90 架，12 月需創下單月交機紀錄；引擎與零組件短缺仍是瓶頸。"
 photo_query: "Finkenwerder Airbus Industrie A321|Airbus Industrie A321|Toulouse Airbus Industrie A350"
@@ -25,6 +27,8 @@ social: |
 social_x: "空巴 12 月前 21 天交機 71 架，年底 10 天需再交約 90 架才能達成全年約 870 架目標。 #空中巴士"
 ---
 歐洲飛機製造商空中巴士（Airbus）的年底交機衝刺進入最後 10 天。彭博（Bloomberg）12 月 22 日引述航空數據公司 Cirium 的統計報導，空巴 12 月 1 日至 21 日共交付 71 架民航機；空巴今年前 11 個月已交機 709 架，累計約 780 架，距離全年約 870 架的目標還差約 90 架，換算下來，12 月 22 日到 31 日平均每天要交出約 9 架。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg/1280px-Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00581%29.jpg" alt="空中巴士 A321" loading="lazy"><figcaption>空中巴士 A321（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_(DSC00581).jpg">MarcelX42 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 12 月需創單月紀錄
 
