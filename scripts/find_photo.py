@@ -18,11 +18,25 @@ UA = "TrueCourseBot/1.0 (https://www.truecourse.tw; bill85412 on GitHub)"
 OK_LICENSE = re.compile(r"^(cc[- ]by(-sa)?[- ][0-9.]+.*|cc0.*|public domain|pd.*)$", re.I)
 
 
-def api(params):
+def api(params, tries=6):
+    """呼叫 Commons API。搜尋太忙（cirrussearch-too-busy-error）或被限速時會回傳 error，
+    以前被當成「0 張符合」，現在會等一下重試，最後仍失敗就丟出錯誤。"""
     url = API + "?" + urllib.parse.urlencode({**params, "format": "json"})
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.load(r)
+            if "error" not in d:
+                return d
+            last = d["error"].get("code") or d["error"]
+        except Exception as e:
+            last = e
+        wait = 15 * (i + 1)
+        print(f"  Commons API 暫時無法使用（{last}），{wait} 秒後重試")
+        time.sleep(wait)
+    raise RuntimeError(f"Commons API 重試 {tries} 次仍失敗：{last}")
 
 
 def strip_html(s):
