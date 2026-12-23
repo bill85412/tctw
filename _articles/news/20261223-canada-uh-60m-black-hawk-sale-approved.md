@@ -5,8 +5,8 @@ section: news
 category: military
 date: 2026-12-23 10:58:54 +0800
 author: "真航線編輯部"
-thumb: ""
-image: ""
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG/1280px-UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG/1280px-UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG"
 excerpt: "美國國務院 12 月 21 日宣布核准可能對加拿大出售最多 16 架 UH-60M 黑鷹直升機，總值約 12.95 億美元，供加拿大特種作戰部隊汰換老舊直升機；加拿大表示尚未承諾購買。"
 description: "美國國務院核准可能對加拿大出售 16 架 UH-60M 黑鷹直升機，含 38 具 T700 引擎，總值約 13 億美元，供加拿大特種作戰部隊使用；加國預計 2027 年初收到正式報價再決定。"
 photo_query: "UH-60M Black Hawk|UH-60M Blackhawk|UH-60 Black Hawk"
@@ -25,6 +25,8 @@ social: |
 social_x: "美國核准可能售加拿大 16 架 UH-60M 黑鷹直升機，總值約 13 億美元，供特種部隊使用；加國尚未決定是否購買。#加拿大 #黑鷹"
 ---
 美國國務院 12 月 21 日（星期一）宣布，核准可能透過對外軍售（FMS, Foreign Military Sales）管道，出售加拿大最多 16 架 UH-60M 黑鷹（Black Hawk）直升機及相關裝備與支援，總值約 12.95 億美元（約 13 億美元）。這批直升機將供加拿大特種作戰部隊司令部（CANSOFCOM, Canadian Special Operations Forces Command）使用，取代現有的老舊直升機。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG/1280px-UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_%28DDG-112%29_off_Hawaii_in_2014.JPG" alt="美國陸軍 UH-60M 黑鷹直升機降落在美國海軍驅逐艦麥可墨菲號的飛行甲板上" loading="lazy"><figcaption>美國陸軍 UH-60M 黑鷹直升機降落在美國海軍驅逐艦麥可墨菲號（DDG-112）（資料照，2014 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:UH-60M_Blackhawk_landing_on_USS_Michael_Murphy_(DDG-112)_off_Hawaii_in_2014.JPG">U.S. Navy / Ensign Joshua A. Flanagan / Wikimedia Commons</a>，公有領域</figcaption></figure>
 
 ## 軍售內容：16 架直升機與 38 具引擎
 

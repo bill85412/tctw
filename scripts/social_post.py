@@ -330,6 +330,11 @@ def main(argv):
             print("文章 10 分鐘內沒有上線，略過這篇")
             failed = True
             continue
+        if not p["instagram_image"]:
+            # 沒有照片也沒有圖卡：三個平台都不發（不發純文字貼文），修好照片後再手動重跑
+            print("這篇沒有任何照片或圖卡，三個平台都先不發。補上照片後，到 Actions 用 Run workflow 指定這個檔案重發。")
+            failed = True
+            continue
         only = [x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
         for name, keys, fn in PLATFORMS:
             if only and name.lower() not in only:
