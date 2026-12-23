@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261223-frontier-wins-dca-slot-appeal-card.jpg"
+share_image: "/assets/img/social/20261223-frontier-wins-dca-slot-appeal-card.jpg"
 title: "邊疆航空告贏美國運輸部 雷根機場 5 條新航線須重新分配"
 slug: 20261223-frontier-wins-dca-slot-appeal
 section: news
 category: reg
 date: 2026-12-23 13:51:50 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261223-frontier-wins-dca-slot-appeal.jpg"
-image: "/assets/img/covers/20261223-frontier-wins-dca-slot-appeal.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg/1280px-Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg/1280px-Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg"
 excerpt: "美國哥倫比亞特區聯邦上訴法院判決邊疆航空勝訴，撤銷運輸部 2024 年在華府雷根國家機場核發的 5 組新航線起降權，運輸部必須重新分配。"
 description: "邊疆航空控告美國運輸部雷根機場起降時段分配案勝訴，上訴法院認定阿拉斯加航空因與美國航空共用班號不具「有限既有業者」資格，5 條新航線須重新分配。"
 photo_query: "Frontier Airlines Airbus A321neo|Frontier Airlines Airbus A320neo|Frontier Airlines"
@@ -26,6 +28,8 @@ social_x: "邊疆航空告贏美國運輸部，上訴法院撤銷華府雷根機
 ---
 
 美國哥倫比亞特區聯邦上訴法院（U.S. Court of Appeals for the D.C. Circuit）美東時間 12 月 22 日判決邊疆航空（Frontier Airlines）勝訴，撤銷美國運輸部（DOT）2024 年 12 月在華府雷根國家機場（DCA）核發的 10 個新增起降豁免額度，也就是 5 組每日來回航班。運輸部必須依判決重新分配，原本分給阿拉斯加航空、美國航空、達美航空、西南航空與聯合航空的這 5 組航班，未來可能易手。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg/1280px-Frontier_Airlines_Airbus_A321neo_%28N641FR%29_%40_ORD%2C_April_2025.jpg" alt="邊疆航空空中巴士客機" loading="lazy"><figcaption>邊疆航空空中巴士客機（資料照，2025 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Frontier_Airlines_Airbus_A321neo_(N641FR)_@_ORD,_April_2025.jpg">Ziongarage / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 國會加開的 10 個額度
 
