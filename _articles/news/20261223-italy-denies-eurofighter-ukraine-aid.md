@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-italy-denies-eurofighter-ukraine-aid-card.jpg"
+share_image: "/assets/img/social/20261223-italy-denies-eurofighter-ukraine-aid-card.jpg"
 title: "義大利國防部否認援烏軍援含 12 架颱風戰機"
 slug: 20261223-italy-denies-eurofighter-ukraine-aid
 section: news
