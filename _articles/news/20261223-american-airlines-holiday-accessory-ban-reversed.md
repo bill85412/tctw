@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261223-american-airlines-holiday-accessory-ban-reversed-card.jpg"
+share_image: "/assets/img/social/20261223-american-airlines-holiday-accessory-ban-reversed-card.jpg"
 title: "美國航空收回空服員節慶飾品禁令 承認先前通知「沒做好」"
 slug: 20261223-american-airlines-holiday-accessory-ban-reversed
 section: news
