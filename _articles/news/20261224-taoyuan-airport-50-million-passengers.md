@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-taoyuan-airport-50-million-passengers-card.jpg"
+share_image: "/assets/img/social/20261224-taoyuan-airport-50-million-passengers-card.jpg"
 title: "桃園機場年旅客量首度突破 5,000 萬人次 創啟用以來新高"
 slug: 20261224-taoyuan-airport-50-million-passengers
 section: news
