@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-airbaltic-chapter-11-second-dip-tranche-card.jpg"
+share_image: "/assets/img/social/20261224-airbaltic-chapter-11-second-dip-tranche-card.jpg"
 title: "波羅的海航空破產重整 再獲 1.25 億歐元融資"
 slug: 20261224-airbaltic-chapter-11-second-dip-tranche
 section: news
