@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-egat-online-learning-system-security-incident-card.jpg"
+share_image: "/assets/img/social/20261224-egat-online-learning-system-security-incident-card.jpg"
 title: "長榮航太線上學習系統遭異常存取 員工姓名與公務聯繫資訊受波及"
 slug: 20261224-egat-online-learning-system-security-incident
 section: news
