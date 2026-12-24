@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-easyjet-portugal-cabin-crew-strike-card.jpg"
+share_image: "/assets/img/social/20261224-easyjet-portugal-cabin-crew-strike-card.jpg"
 title: "easyJet 葡萄牙空服員跨年罷工 5 天 政府指定 118 班照飛"
 slug: 20261224-easyjet-portugal-cabin-crew-strike
 section: news
