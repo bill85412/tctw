@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-swiss-lx147-a330-pilot-ill-baku-diversion-card.jpg"
+share_image: "/assets/img/social/20261224-swiss-lx147-a330-pilot-ill-baku-diversion-card.jpg"
 title: "瑞士航空新德里飛蘇黎世 機師不適 A330 轉降巴庫"
 slug: 20261224-swiss-lx147-a330-pilot-ill-baku-diversion
 section: news
