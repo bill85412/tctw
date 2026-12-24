@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-toki-air-civil-rehabilitation-niigata-card.jpg"
+share_image: "/assets/img/social/20261224-toki-air-civil-rehabilitation-niigata-card.jpg"
 title: "日本新潟區域航空 Toki Air 民事再生程序啟動 航班照常飛"
 slug: 20261224-toki-air-civil-rehabilitation-niigata
 section: news
