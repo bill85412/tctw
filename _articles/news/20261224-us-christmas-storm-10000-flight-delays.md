@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-us-christmas-storm-10000-flight-delays-card.jpg"
+share_image: "/assets/img/social/20261224-us-christmas-storm-10000-flight-delays-card.jpg"
 title: "美國耶誕尖峰日遇風暴 逾 1 萬班延誤、400 多班取消"
 slug: 20261224-us-christmas-storm-10000-flight-delays
 section: news
