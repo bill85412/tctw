@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-737-max-leap-1b-smoke-software-fix-card.jpg"
+share_image: "/assets/img/social/20261224-737-max-leap-1b-smoke-software-fix-card.jpg"
 title: "737 MAX 鳥擊後駕駛艙冒煙 引擎軟體修正傳近獲 FAA 批准"
 slug: 20261224-737-max-leap-1b-smoke-software-fix
 section: news
