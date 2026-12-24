@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-hybrid-air-vehicles-airlander-administration-card.jpg"
+share_image: "/assets/img/social/20261224-hybrid-air-vehicles-airlander-administration-card.jpg"
 title: "英國飛艇 Airlander 10 開發商 HAV 募資失敗 進入破產管理"
 slug: 20261224-hybrid-air-vehicles-airlander-administration
 section: news
