@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-westjet-encore-flight-attendants-strike-vote-card.jpg"
+share_image: "/assets/img/social/20261224-westjet-encore-flight-attendants-strike-vote-card.jpg"
 title: "西捷 Encore 空服員 99.4% 支持罷工 爭取無薪工時給薪"
 slug: 20261224-westjet-encore-flight-attendants-strike-vote
 section: news
