@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-delta-868-a321neo-slides-off-taxiway-msp-card.jpg"
+share_image: "/assets/img/social/20261225-delta-868-a321neo-slides-off-taxiway-msp-card.jpg"
 title: "達美 A321neo 平安夜在明尼亞波利斯偏出滑行道 196 人無傷"
 slug: 20261225-delta-868-a321neo-slides-off-taxiway-msp
 section: news
