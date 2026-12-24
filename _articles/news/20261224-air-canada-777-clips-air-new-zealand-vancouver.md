@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-air-canada-777-clips-air-new-zealand-vancouver-card.jpg"
+share_image: "/assets/img/social/20261224-air-canada-777-clips-air-new-zealand-vancouver-card.jpg"
 title: "加航 777 溫哥華推出時翼尖擦撞紐航客機 飛奧克蘭班機取消"
 slug: 20261224-air-canada-777-clips-air-new-zealand-vancouver
 section: news
