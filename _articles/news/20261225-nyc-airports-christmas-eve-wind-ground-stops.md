@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-nyc-airports-christmas-eve-wind-ground-stops-card.jpg"
+share_image: "/assets/img/social/20261225-nyc-airports-christmas-eve-wind-ground-stops-card.jpg"
 title: "耶誕夜強風襲紐約 FAA 對三大機場下地面停飛令"
 slug: 20261225-nyc-airports-christmas-eve-wind-ground-stops
 section: news
