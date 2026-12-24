@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-norse-atlantic-uk-liquidation-shortfall-card.jpg"
+share_image: "/assets/img/social/20261224-norse-atlantic-uk-liquidation-shortfall-card.jpg"
 title: "挪威大西洋航空英國子公司清算 無擔保債權達 1.71 億美元"
 slug: 20261224-norse-atlantic-uk-liquidation-shortfall
 section: news
