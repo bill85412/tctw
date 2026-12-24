@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-faa-part-108-bvlos-clears-oira-review-card.jpg"
+share_image: "/assets/img/social/20261225-faa-part-108-bvlos-clears-oira-review-card.jpg"
 title: "FAA 無人機超視距規則通過白宮審查 最終條文仍待公布"
 slug: 20261225-faa-part-108-bvlos-clears-oira-review
 section: news
