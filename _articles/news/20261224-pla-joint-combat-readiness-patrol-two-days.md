@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261224-pla-joint-combat-readiness-patrol-two-days-card.jpg"
+share_image: "/assets/img/social/20261224-pla-joint-combat-readiness-patrol-two-days-card.jpg"
 title: "共軍連 2 天聯合戰備警巡 23 架次擾台、19 架次越中線"
 slug: 20261224-pla-joint-combat-readiness-patrol-two-days
 section: news
 category: military
 date: 2026-12-24 21:00:53 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261224-pla-joint-combat-readiness-patrol-two-days.jpg"
-image: "/assets/img/covers/20261224-pla-joint-combat-readiness-patrol-two-days.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/PLAAF_J-16_20251209_-_1.jpg/1280px-PLAAF_J-16_20251209_-_1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/PLAAF_J-16_20251209_-_1.jpg/1280px-PLAAF_J-16_20251209_-_1.jpg"
 excerpt: "中共解放軍 12 月 22、23 日連續兩天在台灣周邊實施所謂「聯合戰備警巡」。國防部 24 日公布，前一天上午 6 時起 24 小時內偵獲共機 23 架次，其中 19 架次逾越海峽中線。"
 description: "中共解放軍 12 月 22、23 日連續兩天對台實施聯合戰備警巡，國防部 24 日公布共機 23 架次、19 架次越過海峽中線，國防部長顧立雄說共軍軍事恫嚇未見放鬆。"
 photo_query: "PLAAF J-10|PLAAF Su-30|PLAAF KJ-500|PLAAF YY-20|PLAAF J-16"
@@ -26,6 +28,8 @@ social_x: "共軍 12 月 22、23 日連 2 天聯合戰備警巡，國防部 24 �
 ---
 
 中共解放軍 12 月 22、23 日連續兩天在台灣周邊實施所謂「聯合戰備警巡」（joint combat readiness patrol）。國防部 24 日（星期四）上午公布，從 23 日上午 6 時到 24 日上午 6 時，共偵獲共機 23 架次，其中 19 架次逾越台灣海峽中線，進入北部、中部、西南及東部空域；同一時段另有共艦 6 艘、公務船 5 艘在台海周邊活動。國防部長顧立雄 24 日表示，共軍對台軍事恫嚇沒有放鬆的跡象。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/PLAAF_J-16_20251209_-_1.jpg/1280px-PLAAF_J-16_20251209_-_1.jpg" alt="中國解放軍空軍軍機" loading="lazy"><figcaption>中國解放軍空軍軍機（資料照，2025 年 12 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:PLAAF_J-16_20251209_-_1.jpg">日本防衛省・統合幕僚監部 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 兩天兩度「聯合戰備警巡」
 
