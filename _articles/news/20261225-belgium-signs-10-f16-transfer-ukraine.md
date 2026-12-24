@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-belgium-signs-10-f16-transfer-ukraine-card.jpg"
+share_image: "/assets/img/social/20261225-belgium-signs-10-f16-transfer-ukraine-card.jpg"
 title: "比利時簽署移交 10 架 F-16 給烏克蘭 交機時間未公布"
 slug: 20261225-belgium-signs-10-f16-transfer-ukraine
 section: news
