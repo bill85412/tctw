@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261224-endeavor-air-dot-fleet-growth-cap-lifted-card.jpg"
+share_image: "/assets/img/social/20261224-endeavor-air-dot-fleet-growth-cap-lifted-card.jpg"
 title: "達美子公司奮進航空擺脫擴編限制 美國運輸部解除 19 年監管"
 slug: 20261224-endeavor-air-dot-fleet-growth-cap-lifted
 section: news
 category: reg
 date: 2026-12-24 15:01:06 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261224-endeavor-air-dot-fleet-growth-cap-lifted.jpg"
-image: "/assets/img/covers/20261224-endeavor-air-dot-fleet-growth-cap-lifted.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg/1280px-N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg/1280px-N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg"
 excerpt: "美國運輸部核准達美航空的申請，解除旗下區域航空公司奮進航空增加飛機前須先經政府審查的限制；這項原本針對新航空公司的監管，從前身品尼高航空時期延續至今。"
 description: "美國運輸部解除達美航空子公司奮進航空（Endeavor Air）的機隊擴編限制，奮進航空可再增加 CRJ-900 區域客機，不必每次先證明適航營運能力。"
 photo_query: "Endeavor Air Bombardier CRJ-900|Endeavor Air CRJ-900|Endeavor Air"
@@ -26,6 +28,8 @@ social_x: "美國運輸部解除達美子公司奮進航空的機隊擴編限制
 ---
 
 美國運輸部（DOT, Department of Transportation）12 月 21 日核准達美航空（Delta Air Lines）的申請，解除旗下全資區域航空公司奮進航空（Endeavor Air）的機隊擴編限制。這項原本只針對新成立航空公司的監管規定，從奮進航空的前身品尼高航空（Pinnacle Airlines）時期一路延續，從 2007 年 10 月算起已約 19 年；今後奮進航空增加飛機，不必再一架一架向政府證明自己有能力營運。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg/1280px-N932XJ_%28Delta_Conn._-_Endeavor_Air%29_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg" alt="奮進航空龐巴迪 CRJ-900" loading="lazy"><figcaption>奮進航空龐巴迪 CRJ-900（資料照，2024 年 10 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N932XJ_(Delta_Conn._-_Endeavor_Air)_at_Toronto_Lester_B._Pearson_Airport_20241005.jpg">Reinhard Zinabold / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 原本只管 5 年的規定
 
