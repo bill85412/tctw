@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261224-vietjet-australia-first-737-max-brisbane-card.jpg"
+share_image: "/assets/img/social/20261224-vietjet-australia-first-737-max-brisbane-card.jpg"
 title: "越捷澳洲首架波音 737 MAX 8 飛抵布里斯本 仍待營運許可"
 slug: 20261224-vietjet-australia-first-737-max-brisbane
 section: news
