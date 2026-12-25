@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-finland-kh-101-haapajarvi-depot-russian-atc-warning-card.jpg"
+share_image: "/assets/img/social/20261226-finland-kh-101-haapajarvi-depot-russian-atc-warning-card.jpg"
 title: "芬蘭空軍司令：遭擊落的俄羅斯飛彈 原本飛向哈帕耶爾維軍火庫"
 slug: 20261226-finland-kh-101-haapajarvi-depot-russian-atc-warning
 section: news
