@@ -65,6 +65,16 @@ partners:
     via: Airbnb 房東推薦連結（對方建立房源才有獎勵，不是旅客訂房）
     show: true
 
+  - name: MAX 交易所
+    tag: 虛擬資產
+    title: 台灣合規交易所 MAX
+    desc: 已完成金管會洗錢防制登記的台灣交易所，可用新台幣出入金。虛擬資產價格波動大，投資前請評估風險。
+    cta: 註冊 MAX
+    url: https://max.maicoin.com/signup?r=214dff96
+    image: "https://images.unsplash.com/photo-1671459922221-be8beec5c9fa?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
+    via: MAX 推薦連結（MaiCoin／現代財富科技，金管會洗錢防制登記業者）
+    show: true
+
   - name: 蝦皮購物
     tag: 搭機好物
     title: 15000mAh 磁吸行動電源（自帶線）
