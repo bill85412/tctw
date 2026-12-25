@@ -75,7 +75,7 @@ partners:
 # Klook 動態廣告（Dynamic Widget）：Klook 自動挑選並更新熱門活動，顯示在每頁頁尾、旅行好物頁和彈出式廣告。
 # 注意：Widget 顯示哪個城市，是由 Klook 後台儲存的「廣告 ID（adid）」決定，不是 dest_id。
 # 每個城市都要在 Klook 聯盟後台「我的廣告 → 其他工具 → 動態廣告」各自「儲存並生成編碼」一次，
-# 取得不同的 data-adid 再填到這裡。（2026/12/25 實測：adid 1705492 顯示紐約、1705948 顯示首爾、1706011 顯示東京、1706021 顯示台北。）
+# 取得不同的 data-adid 再填到這裡。（2026/12/25 實測：adid 1705492 顯示紐約、1705948 顯示首爾、1706011 顯示東京、1706021 顯示台北、1706026 顯示沖繩。）
 # 小提醒：在 Klook 後台做下一個城市前要先重新整理頁面，否則會覆蓋同一個 adid，而不是產生新的。
 # 文章要放某個城市的 Widget：在文章 front matter 加一行 klook_city: newyork（填下面的 key）。
 klook_widgets:
@@ -97,6 +97,13 @@ klook_widgets:
     city: 台北
     adid: "1706021"
     dest_id: "19"
+    amount: 4
+    show: true
+
+  - key: okinawa
+    city: 沖繩
+    adid: "1706026"
+    dest_id: "12571"
     amount: 4
     show: true
 
