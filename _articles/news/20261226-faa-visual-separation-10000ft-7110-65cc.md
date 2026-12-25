@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-faa-visual-separation-10000ft-7110-65cc-card.jpg"
+share_image: "/assets/img/social/20261226-faa-visual-separation-10000ft-7110-65cc-card.jpg"
 title: "FAA 收緊目視隔離 上限降到 1 萬呎 直升機穿越限制轉為永久"
 slug: 20261226-faa-visual-separation-10000ft-7110-65cc
 section: news
