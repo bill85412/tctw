@@ -45,6 +45,16 @@ partners:
     via: Travelpayouts
     show: true
 
+  - name: Uber
+    tag: 叫車
+    title: 出國叫車用 Uber
+    desc: 下載 Uber App，機場、市區移動都能用手機叫車。
+    cta: 下載 Uber
+    url: https://referrals.uber.com/refer?id=hr5kzybcb387
+    image: "https://images.unsplash.com/photo-1645219187062-9c38c3cb55bb?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
+    via: Uber 推薦連結（乘客）
+    show: true
+
   - name: 蝦皮購物
     tag: 搭機好物
     title: 15000mAh 磁吸行動電源（自帶線）
