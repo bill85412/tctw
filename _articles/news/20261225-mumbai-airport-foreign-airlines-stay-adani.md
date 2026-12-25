@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-mumbai-airport-foreign-airlines-stay-adani-card.jpg"
+share_image: "/assets/img/social/20261225-mumbai-airport-foreign-airlines-stay-adani-card.jpg"
 title: "孟買機場 12 家外籍航空不必搬遷 阿達尼放棄移往新孟買"
 slug: 20261225-mumbai-airport-foreign-airlines-stay-adani
 section: news
