@@ -21,7 +21,7 @@
     </a>
     <div class="tc-pop-klk" id="tcPopKlk" hidden>
       <div class="klk-head"><h3 class="klk-title" id="tcPopKlkTitle"></h3></div>
-      <iframe class="klk-frame" id="tcPopKlkFrame" title="Klook 熱門行程" scrolling="no"></iframe>
+      <iframe class="klk-frame" id="tcPopKlkFrame" scrolling="no" aria-label="Klook 熱門行程"></iframe>
     </div>
   </div>
 </div>
@@ -38,7 +38,10 @@
   } catch (e) {}
   var pop = document.getElementById('tcPop'); if (!pop || (!items.length && !klk.length)) return;
   function $(id) { return document.getElementById(id); }
-  var useKlk = klk.length && (!items.length || Math.random() < klkShare);
+  // Klook 版只在寬螢幕顯示（一排 4 張需要約 980px 寬、500px 高）；窄螢幕改顯示推薦卡片
+  var wideEnough = window.innerWidth >= 1020 && window.innerHeight >= 600;
+  var useKlk = klk.length && wideEnough && (!items.length || Math.random() < klkShare);
+  if (!useKlk && !items.length) return;
   if (useKlk) {
     var k = klk[Math.floor(Math.random() * klk.length)];
     $('tcPopLink').hidden = true; $('tcPopKlk').hidden = false; pop.classList.add('tc-pop-wide');

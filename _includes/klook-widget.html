@@ -8,6 +8,6 @@
 {%- capture klk_src -%}https://affiliate.klook.com/widget/render?adid={{ w.adid }}&lang=zh-TW&currency=TWD&cardh=126&padding=92&lgh=470&edgevalue=655&dest_id={{ w.dest_id }}&tid=-1&amount={{ w.amount | default: 4 }}&prod=dynamic_widget&uid=1{%- endcapture -%}
 <section class="klk-box" aria-label="{{ w.city }}熱門行程">
   <div class="klk-head"><h3 class="klk-title">{{ w.city }}熱門行程</h3></div>
-  <iframe class="klk-frame" src="{{ klk_src }}" title="Klook {{ w.city }}熱門行程" loading="{{ include.loading | default: 'lazy' }}" scrolling="no"></iframe>
+  <iframe class="klk-frame" src="{{ klk_src }}" aria-label="Klook {{ w.city }}熱門行程" loading="{{ include.loading | default: 'lazy' }}" scrolling="no"></iframe>
 </section>
 {%- endif -%}
