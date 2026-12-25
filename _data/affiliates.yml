@@ -21,6 +21,7 @@ partners:
     desc: 出國前先把樂園門票、機場接送和鐵路票訂好。
     cta: 到 Klook 看看
     url: https://affiliate.klook.com/redirect?aid=144628&aff_adid=1705486&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2F
+    image: "https://images.unsplash.com/photo-1742268350534-d453e71222cf?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
     via: Klook 官方聯盟（舊的 Travelpayouts 連結：https://klook.tpk.ro/ImmUvEyr）
     show: true
 
@@ -30,6 +31,7 @@ partners:
     desc: 找目的地的半日遊、一日遊和包車行程。
     cta: 到 KKday 看看
     url: https://kkday.tpk.ro/5e9yjP9Z
+    image: "https://images.unsplash.com/photo-1782022536257-4a6934c51ab2?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
     via: Travelpayouts
     show: true
 
@@ -39,6 +41,7 @@ partners:
     desc: 依目的地選購 eSIM 上網方案，手機支援 eSIM 才能使用。
     cta: 到 Saily 看看
     url: https://saily.tpk.ro/g2QGjjgP
+    image: "https://images.unsplash.com/photo-1498982771025-0af0bf16a927?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
     via: Travelpayouts
     show: true
 
