@@ -460,3 +460,7 @@
 .tc-pop-klk .klk-frame{border-radius:0;height:410px}
 .tc-pop-wide .tc-pop-x{color:#4b5563;background:rgba(0,0,0,.05)}
 .tc-pop-wide .tc-pop-x:hover{color:#111;background:rgba(0,0,0,.1)}
+/* Klook 區塊標題不要套用文章內 h3 的上邊距（旅行好物頁、文章內會出現多餘空白） */
+.klk-box .klk-head .klk-title,.article-body .klk-box .klk-title{margin:0}
+.klk-box p:empty{display:none}
+.klk-box > p{margin:0}
