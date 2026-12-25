@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261225-united-ua800-first-officer-incapacitated-denver-card.jpg"
+share_image: "/assets/img/social/20261225-united-ua800-first-officer-incapacitated-denver-card.jpg"
 title: "聯航副機師飛行中失能 空服員進駕駛艙協助機長降落丹佛"
 slug: 20261225-united-ua800-first-officer-incapacitated-denver
 section: news
 category: safety
 date: 2026-12-25 18:52:41 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261225-united-ua800-first-officer-incapacitated-denver.jpg"
-image: "/assets/img/covers/20261225-united-ua800-first-officer-incapacitated-denver.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg/1280px-United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg/1280px-United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg"
 excerpt: "聯合航空 UA800 波士頓飛丹佛途中，副機師身體不適失能，機上沒有其他機師，機長請一名空服員進駕駛艙協助，最後由機長操作降落丹佛。"
 description: "聯合航空 UA800 波士頓飛丹佛途中副機師失能，機長單獨駕駛並請空服員進駕駛艙協助，平安降落丹佛，醫護人員到場，失能原因未公布。"
 photo_query: "United Airlines Airbus A321neo|United A321neo|United Airlines A321"
@@ -26,6 +28,8 @@ social_x: "聯航 UA800 波士頓飛丹佛途中副機師失能，機長請空�
 ---
 
 美國聯合航空（United Airlines）一架從波士頓飛往丹佛的客機，12 月 23 日（星期三）飛行途中副機師出現身體狀況、無法執勤。機長向航管通報駕駛艙只剩自己一人，並在確認機上沒有其他機師後，請一名空服員進駕駛艙協助，最後由機長操作，班機平安降落丹佛國際機場（DEN）。聯航表示，醫護人員在班機抵達時到場照料這名組員。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg/1280px-United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg" alt="聯合航空空中巴士 A321neo" loading="lazy"><figcaption>聯合航空空中巴士 A321neo（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:United_Airlines_Airbus_A321neo_N14511_on_final_approach_to_Boston_June_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 機長：駕駛艙只剩我一人
 
