@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-finland-downed-object-likely-russian-kh-101-card.jpg"
+share_image: "/assets/img/social/20261225-finland-downed-object-likely-russian-kh-101-card.jpg"
 title: "芬蘭總統：大黃蜂擊落的越境物體 極可能是俄羅斯 Kh-101 巡弋飛彈"
 slug: 20261225-finland-downed-object-likely-russian-kh-101
 section: news
