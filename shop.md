@@ -12,6 +12,7 @@ description: 真航線整理的出國實用服務與旅行好物：景點門票�
 <div class="aff-grid aff-page">
 {%- for p in aff -%}
   <a class="aff-card" href="{{ p.url }}" target="_blank" rel="sponsored nofollow noopener" data-aff="{{ p.name | slugify }}">
+    {% if p.image %}<span class="aff-img"><img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy"></span>{% endif %}
     <span class="aff-top"><span class="aff-name">{{ p.name }}</span><span class="aff-tag">{{ p.tag }}</span></span>
     <span class="aff-title">{{ p.title }}</span>
     <span class="aff-desc">{{ p.desc }}</span>

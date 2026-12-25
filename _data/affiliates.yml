@@ -7,6 +7,7 @@
 #   title  卡片標題（一句話，說明讀者可以在那裡做什麼）
 #   desc   補充說明（一句話）
 #   cta    按鈕文字
+#   image  卡片圖片（選填）：圖片網址，或放在 assets/img/aff/ 的檔案路徑，例如 /assets/img/aff/klook.jpg；建議橫式 16:9
 #   url    你的分潤連結（Travelpayouts、Klook、蝦皮等後台產生的連結，原樣貼上，不要再包短網址）
 #   via    分潤來源（只給自己看，不會顯示）
 #   show   true = 顯示，false = 暫時不顯示

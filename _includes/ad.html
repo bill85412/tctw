@@ -14,6 +14,7 @@
       {%- assign k = seed | plus: i | minus: 1 | modulo: n -%}
       {%- assign p = aff[k] -%}
       <a class="aff-card" href="{{ p.url }}" target="_blank" rel="sponsored nofollow noopener" data-aff="{{ p.name | slugify }}">
+        {% if p.image %}<span class="aff-img"><img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy"></span>{% endif %}
         <span class="aff-top"><span class="aff-name">{{ p.name }}</span><span class="aff-tag">{{ p.tag }}</span></span>
         <span class="aff-title">{{ p.title }}</span>
         <span class="aff-desc">{{ p.desc }}</span>
