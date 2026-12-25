@@ -92,7 +92,7 @@ klook_widgets:
     show: true
 
 
-# 彈出式廣告：每次打開網頁時跳出一張推薦卡片（從上面 partners 裡 show: true 的項目隨機挑一張）。
+# 彈出式廣告：每次打開網頁時跳出一張推薦卡片（從上面 partners 裡 show: true、而且有 image 的項目隨機挑一張）。
 #   enabled    true = 開啟，false = 關閉
 #   frequency  every_page = 每次打開網頁都出現
 #              once_per_session = 每次造訪（瀏覽器分頁關掉前）只出現一次
