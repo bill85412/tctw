@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-lanzarote-calima-crosswind-18-diversions-card.jpg"
+share_image: "/assets/img/social/20261225-lanzarote-calima-crosswind-18-diversions-card.jpg"
 title: "撒哈拉沙塵加側風 西班牙蘭薩羅特機場平安夜 18 班機轉降"
 slug: 20261225-lanzarote-calima-crosswind-18-diversions
 section: news
