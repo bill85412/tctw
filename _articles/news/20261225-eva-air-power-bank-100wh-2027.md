@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-eva-air-power-bank-100wh-2027-card.jpg"
+share_image: "/assets/img/social/20261225-eva-air-power-bank-100wh-2027-card.jpg"
 title: "長榮航空明年元旦起 超過 100Wh 行動電源禁止上機"
 slug: 20261225-eva-air-power-bank-100wh-2027
 section: news
