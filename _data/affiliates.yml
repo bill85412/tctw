@@ -59,7 +59,6 @@ partners:
     via: 蝦皮分潤計畫
     show: true
 
-  # adidas SAMBA OG 休閒鞋，和旅行、航空主題關聯較弱，先不顯示；要放就把 show 改成 true
   - name: 蝦皮購物
     tag: 穿搭
     title: adidas SAMBA OG 休閒鞋
@@ -67,7 +66,7 @@ partners:
     cta: 到蝦皮看看
     url: https://s.shopee.tw/9fNVZPr490
     via: 蝦皮分潤計畫
-    show: false
+    show: true
 
 # Klook 動態廣告（Dynamic Widget）：Klook 自動挑選並更新該城市的熱門活動。
 # 在 Klook 聯盟後台「我的廣告 → 其他工具 → 動態廣告」產生，把程式碼裡的
