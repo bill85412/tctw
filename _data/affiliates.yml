@@ -11,7 +11,7 @@
 #   via    分潤來源（只給自己看，不會顯示）
 #   show   true = 顯示，false = 暫時不顯示
 #
-# 每頁底部會依序輪流顯示，每次最多 3 張。
+# 每頁底部會依序輪流顯示，每次最多 3 張（手機 2 張）；「旅行好物」頁 /shop/ 會列出全部 show: true 的項目。
 
 partners:
   - name: Klook
@@ -40,3 +40,32 @@ partners:
     url: https://saily.tpk.ro/g2QGjjgP
     via: Travelpayouts
     show: true
+
+  - name: 蝦皮購物
+    tag: 搭機好物
+    title: 15000mAh 磁吸行動電源（自帶線）
+    desc: 外殼標示容量與 Wh 數。行動電源搭機須隨身攜帶、不可託運，使用規定以各航空公司公告為準。
+    cta: 到蝦皮看看
+    url: https://s.shopee.tw/50bg0oVV6c
+    via: 蝦皮分潤計畫
+    show: true
+
+  - name: 蝦皮購物
+    tag: 旅行好物
+    title: 自動折疊雨傘（晴雨兩用）
+    desc: 一鍵開收的折疊傘，放隨身行李出國剛好。
+    cta: 到蝦皮看看
+    url: https://s.shopee.tw/1gLE2jGvKz
+    via: 蝦皮分潤計畫
+    show: true
+
+  # adidas SAMBA OG 休閒鞋，和旅行、航空主題關聯較弱，先不顯示；要放就把 show 改成 true
+  - name: 蝦皮購物
+    tag: 穿搭
+    title: adidas SAMBA OG 休閒鞋
+    desc: 官方直營的經典復古休閒鞋。
+    cta: 到蝦皮看看
+    url: https://s.shopee.tw/9fNVZPr490
+    via: 蝦皮分潤計畫
+    show: false
+
