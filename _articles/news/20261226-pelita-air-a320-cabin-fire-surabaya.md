@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-pelita-air-a320-cabin-fire-surabaya-card.jpg"
+share_image: "/assets/img/social/20261226-pelita-air-a320-cabin-fire-surabaya-card.jpg"
 title: "印尼 Pelita Air 客機置物櫃起火 18 分鐘折返泗水"
 slug: 20261226-pelita-air-a320-cabin-fire-surabaya
 section: news
