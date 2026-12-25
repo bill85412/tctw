@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-jetstar-jq419-sydney-curfew-brisbane-diversion-card.jpg"
+share_image: "/assets/img/social/20261226-jetstar-jq419-sydney-curfew-brisbane-diversion-card.jpg"
 title: "捷星 A320 雪梨宵禁前重飛 耶誕夜轉降布里斯本"
 slug: 20261226-jetstar-jq419-sydney-curfew-brisbane-diversion
 section: news
