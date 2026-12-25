@@ -1,1 +1,16 @@
-<script async src="https://affiliate.klook.com/widget/fetch-iframe-init.js"></script>
+{%- comment -%}
+  載入 Klook 動態廣告程式。先用 Klook 官方的載入器；如果載入器被擋（例如部分擋廣告外掛），
+  改直接載入它指向的 CDN 程式（2026/12 版本：iframe-init-v1.0.10.js）。
+{%- endcomment -%}
+<script>
+(function () {
+  function add(src, onerror) {
+    var s = document.createElement('script');
+    s.async = true; s.src = src; if (onerror) s.onerror = onerror;
+    document.head.appendChild(s);
+  }
+  add('https://affiliate.klook.com/widget/fetch-iframe-init.js', function () {
+    add('https://cdn.klook.com/s/dist_web/klook-affiliate-front/static/widget/iframe/iframe-init-v1.0.10.js');
+  });
+})();
+</script>
