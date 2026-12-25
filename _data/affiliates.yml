@@ -1,0 +1,42 @@
+# 真航線 合作推廣（分潤連結）
+# 這裡是網站上所有分潤廣告的來源。要新增、修改或暫停某個廣告，只要改這個檔案。
+#
+# 欄位說明：
+#   name   品牌名稱（顯示在卡片上方）
+#   tag    一個短分類，例如「行程票券」
+#   title  卡片標題（一句話，說明讀者可以在那裡做什麼）
+#   desc   補充說明（一句話）
+#   cta    按鈕文字
+#   url    你的分潤連結（Travelpayouts、Klook、蝦皮等後台產生的連結，原樣貼上，不要再包短網址）
+#   via    分潤來源（只給自己看，不會顯示）
+#   show   true = 顯示，false = 暫時不顯示
+#
+# 每頁底部會依序輪流顯示，每次最多 3 張。
+
+partners:
+  - name: Klook
+    tag: 行程票券
+    title: 景點門票、當地行程、交通票券
+    desc: 出國前先把樂園門票、機場接送和鐵路票訂好。
+    cta: 到 Klook 看看
+    url: https://klook.tpk.ro/ImmUvEyr
+    via: Travelpayouts
+    show: true
+
+  - name: KKday
+    tag: 當地體驗
+    title: 一日遊、包車、在地體驗
+    desc: 找目的地的半日遊、一日遊和包車行程。
+    cta: 到 KKday 看看
+    url: https://kkday.tpk.ro/5e9yjP9Z
+    via: Travelpayouts
+    show: true
+
+  - name: Saily
+    tag: 旅遊上網
+    title: 出國上網用的 eSIM
+    desc: 依目的地選購 eSIM 上網方案，手機支援 eSIM 才能使用。
+    cta: 到 Saily 看看
+    url: https://saily.tpk.ro/g2QGjjgP
+    via: Travelpayouts
+    show: true

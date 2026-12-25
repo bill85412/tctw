@@ -1,8 +1,23 @@
 ---
 layout: page
-title: 航空商城
+title: 旅行好物
 permalink: /shop/
-kicker: 航空商城
-crumb: 航空商城
+kicker: 旅行好物
+crumb: 旅行好物
+description: 真航線整理的出國實用服務：景點門票、當地行程、旅遊上網 eSIM。
 ---
-<p>真航線航空商城正在籌備中...</p>
+<p class="lede">出國前常用的幾個訂票、行程和上網服務，整理在這裡。</p>
+
+<p class="aff-note">本頁連結皆為分潤連結：透過這些連結消費，真航線可能獲得分潤，你付的價格不會因此改變。真航線不經手任何訂單，訂購、付款、退改與客服都由各服務商負責。</p>
+
+{%- assign aff = site.data.affiliates.partners | where: "show", true -%}
+<div class="aff-grid aff-page">
+{%- for p in aff -%}
+  <a class="aff-card" href="{{ p.url }}" target="_blank" rel="sponsored nofollow noopener" data-aff="{{ p.name | slugify }}">
+    <span class="aff-top"><span class="aff-name">{{ p.name }}</span><span class="aff-tag">{{ p.tag }}</span></span>
+    <span class="aff-title">{{ p.title }}</span>
+    <span class="aff-desc">{{ p.desc }}</span>
+    <span class="aff-cta">{{ p.cta }} <span aria-hidden="true">→</span></span>
+  </a>
+{%- endfor -%}
+</div>
