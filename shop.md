@@ -8,7 +8,7 @@ description: 真航線整理的出國實用服務與旅行好物：景點門票�
 ---
 <p class="lede">出國前常用的訂票、行程、上網服務和旅行好物，都整理在這裡。</p>
 
-{%- assign aff = site.data.affiliates.partners | where: "show", true -%}
+{%- assign aff = site.data.affiliates.partners | where_exp: "p", "p.show and p.image" -%}
 <div class="aff-grid aff-page">
 {%- for p in aff -%}
   <a class="aff-card" href="{{ p.url }}" target="_blank" rel="sponsored nofollow noopener" data-aff="{{ p.name | slugify }}">
