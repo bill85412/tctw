@@ -1,0 +1,12 @@
+{%- comment -%}
+  Klook 動態廣告。用法：{% include klook-widget.html key="tokyo" %}
+  設定在 _data/affiliates.yml 的 klook_widgets。
+  頁面上放完所有 Widget 後，要再加一次 {% include klook-script.html %} 載入 Klook 的程式。
+{%- endcomment -%}
+{%- assign w = site.data.affiliates.klook_widgets | where: "key", include.key | first -%}
+{%- if w and w.show -%}
+<section class="klk-box" aria-label="Klook {{ w.city }}熱門行程（合作推廣）">
+  <div class="klk-head"><span class="aff-kicker">合作推廣</span><h3 class="klk-title">{{ w.city }}熱門行程</h3><span class="aff-note">Klook 分潤連結，內容與價格由 Klook 提供並自動更新。</span></div>
+  <ins class="klk-aff-widget" data-adid="{{ w.adid }}" data-lang="zh-TW" data-currency="TWD" data-cardH="126" data-padding="92" data-lgH="470" data-edgeValue="655" data-dest_id="{{ w.dest_id }}" data-tid="-1" data-amount="{{ w.amount | default: 4 }}" data-prod="dynamic_widget"><a href="//www.klook.com/" rel="sponsored nofollow noopener">Klook.com</a></ins>
+</section>
+{%- endif -%}

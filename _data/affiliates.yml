@@ -19,8 +19,8 @@ partners:
     title: 景點門票、當地行程、交通票券
     desc: 出國前先把樂園門票、機場接送和鐵路票訂好。
     cta: 到 Klook 看看
-    url: https://klook.tpk.ro/ImmUvEyr
-    via: Travelpayouts
+    url: https://affiliate.klook.com/redirect?aid=144628&aff_adid=1705486&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2F
+    via: Klook 官方聯盟（舊的 Travelpayouts 連結：https://klook.tpk.ro/ImmUvEyr）
     show: true
 
   - name: KKday
@@ -68,4 +68,23 @@ partners:
     url: https://s.shopee.tw/9fNVZPr490
     via: 蝦皮分潤計畫
     show: false
+
+# Klook 動態廣告（Dynamic Widget）：Klook 自動挑選並更新該城市的熱門活動。
+# 在 Klook 聯盟後台「我的廣告 → 其他工具 → 動態廣告」產生，把程式碼裡的
+# data-adid、data-dest_id 抄到這裡。dest_id 就是 Klook 城市頁網址 klook.com/zh-TW/city/<dest_id>/ 的數字。
+# 文章要放某個城市的 Widget：在文章 front matter 加一行 klook_city: tokyo（填下面的 key）。
+klook_widgets:
+  - key: tokyo
+    city: 東京
+    adid: "1705492"
+    dest_id: "28"
+    amount: 4
+    show: true
+
+  - key: newyork
+    city: 紐約
+    adid: "1705492"
+    dest_id: "93"
+    amount: 4
+    show: true
 

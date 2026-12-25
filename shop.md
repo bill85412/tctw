@@ -21,3 +21,10 @@ description: 真航線整理的出國實用服務與旅行好物：景點門票�
   </a>
 {%- endfor -%}
 </div>
+
+<h2 class="klk-sec">Klook 熱門目的地行程</h2>
+{%- assign kw = site.data.affiliates.klook_widgets | where: "show", true -%}
+{%- for w in kw -%}
+{% include klook-widget.html key=w.key %}
+{%- endfor -%}
+{% include klook-script.html %}
