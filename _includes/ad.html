@@ -9,9 +9,6 @@
 {%- assign seed = page.url | size | plus: page.title.size | modulo: n -%}
 <aside class="aff" role="complementary" aria-label="合作推廣">
   <div class="aff-inner">
-    <div class="aff-head">
-      <span class="aff-kicker">合作推廣</span>
-    </div>
     <div class="aff-grid">
       {%- for i in (1..shown) -%}
       {%- assign k = seed | plus: i | minus: 1 | modulo: n -%}
