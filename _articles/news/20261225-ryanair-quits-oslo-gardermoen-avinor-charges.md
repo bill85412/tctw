@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-ryanair-quits-oslo-gardermoen-avinor-charges-card.jpg"
+share_image: "/assets/img/social/20261225-ryanair-quits-oslo-gardermoen-avinor-charges-card.jpg"
 title: "瑞安航空明年 3 月底撤出奧斯陸加勒穆恩機場 怪罪 Avinor 調漲費用"
 slug: 20261225-ryanair-quits-oslo-gardermoen-avinor-charges
 section: news
