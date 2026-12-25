@@ -2,7 +2,7 @@
   每頁底部的合作推廣區塊。內容來自 _data/affiliates.yml。
   依頁面網址輪流挑選起點，讓不同頁面看到的順序不同（不需要 JavaScript）。
 {%- endcomment -%}
-{%- assign aff = site.data.affiliates.partners | where_exp: "p", "p.show and p.image" -%}
+{%- assign aff = site.data.affiliates.partners | where: "show", true | where_exp: "p", "p.image" -%}
 {%- if aff.size > 0 -%}
 {%- assign n = aff.size -%}
 {%- assign shown = 3 -%}{%- if n < shown -%}{%- assign shown = n -%}{%- endif -%}

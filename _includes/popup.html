@@ -3,7 +3,7 @@
   讀者可以按 ×、按 Esc 或點卡片外面關閉。
 {%- endcomment -%}
 {%- assign pc = site.data.affiliates.popup -%}
-{%- assign pp = site.data.affiliates.partners | where_exp: "p", "p.show and p.image" -%}
+{%- assign pp = site.data.affiliates.partners | where: "show", true | where_exp: "p", "p.image" -%}
 {%- if pc.enabled and pp.size > 0 -%}
 <div class="tc-pop" id="tcPop" hidden>
   <div class="tc-pop-card" role="dialog" aria-modal="true" aria-labelledby="tcPopTitle">
