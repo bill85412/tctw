@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-eastar-jet-taoyuan-checkin-outage-jeju-card.jpg"
+share_image: "/assets/img/social/20261225-eastar-jet-taoyuan-checkin-outage-jeju-card.jpg"
 title: "易斯達航空桃機劃位系統當機 飛釜山班機延誤後改停濟州"
 slug: 20261225-eastar-jet-taoyuan-checkin-outage-jeju
 section: news
