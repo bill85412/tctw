@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-yunlin-huwei-light-aircraft-farmland-pilot-left-card.jpg"
+share_image: "/assets/img/social/20261225-yunlin-huwei-light-aircraft-farmland-pilot-left-card.jpg"
 title: "雲林虎尾農田驚見輕航機 駕駛疑由友人載離 民航局將調查"
 slug: 20261225-yunlin-huwei-light-aircraft-farmland-pilot-left
 section: news
