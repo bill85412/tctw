@@ -108,7 +108,7 @@ def after_facebook(r, pid):
 def prepare_instagram(r, mp4, url):
     uid, tok = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
     base = GRAPH_FB if tok.startswith("EAA") else GRAPH_IG
-    args = {"media_type": "REELS", "caption": r["caption"], "share_to_feed": "true", "is_ai_generated": "true",
+    args = {"media_type": "REELS", "caption": r["caption"], "share_to_feed": "true",
             "access_token": tok}
 
     # 用影片網址讓 Meta 來抓（2026/12 實測直接上傳 rupload 會回 ProcessingFailedError）
