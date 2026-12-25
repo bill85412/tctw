@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-delta-377-a321neo-engine-msp-return-card.jpg"
+share_image: "/assets/img/social/20261225-delta-377-a321neo-engine-msp-return-card.jpg"
 title: "達美 A321neo 飛安克拉治 起飛後引擎異常 29 分鐘折返明尼亞波利斯"
 slug: 20261225-delta-377-a321neo-engine-msp-return
 section: news
