@@ -1,27 +1,14 @@
 {%- comment -%}
-  每頁底部的合作推廣區塊。內容來自 _data/affiliates.yml。
-  依頁面網址輪流挑選起點，讓不同頁面看到的順序不同（不需要 JavaScript）。
+  每頁頁尾的廣告：Klook 熱門目的地行程（_data/affiliates.yml 的 klook_widgets）。
+  有多個城市時，依頁面網址輪流挑一個城市。
 {%- endcomment -%}
-{%- assign aff = site.data.affiliates.partners | where: "show", true | where_exp: "p", "p.image" -%}
-{%- if aff.size > 0 -%}
-{%- assign n = aff.size -%}
-{%- assign shown = 3 -%}{%- if n < shown -%}{%- assign shown = n -%}{%- endif -%}
-{%- assign seed = page.url | size | plus: page.title.size | modulo: n -%}
-<aside class="aff" role="complementary" aria-label="合作推廣">
+{%- assign kws = site.data.affiliates.klook_widgets | where: "show", true | where_exp: "w", "w.adid != ''" -%}
+{%- if kws.size > 0 -%}
+{%- assign seed = page.url | size | plus: page.title.size | modulo: kws.size -%}
+{%- assign kw = kws[seed] -%}
+<aside class="aff aff-klook" role="complementary" aria-label="熱門目的地行程">
   <div class="aff-inner">
-    <div class="aff-grid">
-      {%- for i in (1..shown) -%}
-      {%- assign k = seed | plus: i | minus: 1 | modulo: n -%}
-      {%- assign p = aff[k] -%}
-      <a class="aff-card" href="{{ p.url }}" target="_blank" rel="sponsored nofollow noopener" data-aff="{{ p.name | slugify }}">
-        {% if p.image %}<span class="aff-img"><img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy"></span>{% endif %}
-        <span class="aff-top"><span class="aff-name">{{ p.name }}</span><span class="aff-tag">{{ p.tag }}</span></span>
-        <span class="aff-title">{{ p.title }}</span>
-        <span class="aff-desc">{{ p.desc }}</span>
-        <span class="aff-cta">{{ p.cta }} <span aria-hidden="true">→</span></span>
-      </a>
-      {%- endfor -%}
-    </div>
+    {% include klook-widget.html key=kw.key %}
   </div>
 </aside>
 {%- endif -%}

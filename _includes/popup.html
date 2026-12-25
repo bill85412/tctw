@@ -1,10 +1,14 @@
 {%- comment -%}
-  彈出式廣告。設定在 _data/affiliates.yml 的 popup，內容來自 partners（show: true 而且有 image 的項目，沒有圖片的不會跳出）。
+  彈出式廣告。設定在 _data/affiliates.yml 的 popup。
+  每次隨機顯示兩種之一：(1) partners 裡 show: true 而且有 image 的推薦卡片；(2) Klook 熱門行程（klook_widgets）。
+  兩種的比例由 popup.klook_share 決定。
   讀者可以按 ×、按 Esc 或點卡片外面關閉。
 {%- endcomment -%}
 {%- assign pc = site.data.affiliates.popup -%}
 {%- assign pp = site.data.affiliates.partners | where: "show", true | where_exp: "p", "p.image" -%}
-{%- if pc.enabled and pp.size > 0 -%}
+{%- assign pk = site.data.affiliates.klook_widgets | where: "show", true | where_exp: "w", "w.adid != ''" -%}
+{%- assign pop_total = pp.size | plus: pk.size -%}
+{%- if pc.enabled and pop_total > 0 -%}
 <div class="tc-pop" id="tcPop" hidden>
   <div class="tc-pop-card" role="dialog" aria-modal="true" aria-labelledby="tcPopTitle">
     <button type="button" class="tc-pop-x" id="tcPopX" aria-label="關閉">×</button>
@@ -15,24 +19,39 @@
       <span class="aff-desc" id="tcPopDesc"></span>
       <span class="tc-pop-cta" id="tcPopCta"></span>
     </a>
+    <div class="tc-pop-klk" id="tcPopKlk" hidden>
+      <div class="klk-head"><h3 class="klk-title" id="tcPopKlkTitle"></h3></div>
+      <iframe class="klk-frame" id="tcPopKlkFrame" title="Klook 熱門行程" scrolling="no"></iframe>
+    </div>
   </div>
 </div>
 <script>
 (function () {
   var items = [{% for p in pp %}{name:{{ p.name | jsonify }},tag:{{ p.tag | jsonify }},title:{{ p.title | jsonify }},desc:{{ p.desc | jsonify }},cta:{{ p.cta | jsonify }},url:{{ p.url | jsonify }},image:{% if p.image %}{{ p.image | relative_url | jsonify }}{% else %}""{% endif %}}{% unless forloop.last %},{% endunless %}{% endfor %}];
+  var klk = [{% for w in pk %}{city:{{ w.city | jsonify }},src:{{ "https://affiliate.klook.com/widget/render?adid=" | append: w.adid | append: "&lang=zh-TW&currency=TWD&cardh=126&padding=92&lgh=470&edgevalue=655&dest_id=" | append: w.dest_id | append: "&tid=-1&amount=" | append: w.amount | append: "&prod=dynamic_widget&uid=1" | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}];
+  var klkShare = {{ pc.klook_share | default: 0.5 }};
   var freq = {{ pc.frequency | default: "every_page" | jsonify }}, delay = {{ pc.delay_ms | default: 1000 }};
   var key = 'tcPopSeen', today = new Date().toISOString().slice(0, 10);
   try {
     if (freq === 'once_per_session' && sessionStorage.getItem(key)) return;
     if (freq === 'once_per_day' && localStorage.getItem(key) === today) return;
   } catch (e) {}
-  var pop = document.getElementById('tcPop'); if (!pop || !items.length) return;
-  var it = items[Math.floor(Math.random() * items.length)];
+  var pop = document.getElementById('tcPop'); if (!pop || (!items.length && !klk.length)) return;
   function $(id) { return document.getElementById(id); }
-  $('tcPopName').textContent = it.name; $('tcPopTag').textContent = it.tag;
-  $('tcPopTitle').textContent = it.title; $('tcPopDesc').textContent = it.desc;
-  $('tcPopCta').textContent = it.cta + ' →'; $('tcPopLink').href = it.url;
-  if (it.image) { $('tcPopImg').src = it.image; $('tcPopImg').alt = it.title; $('tcPopImgWrap').hidden = false; }
+  var useKlk = klk.length && (!items.length || Math.random() < klkShare);
+  if (useKlk) {
+    var k = klk[Math.floor(Math.random() * klk.length)];
+    $('tcPopLink').hidden = true; $('tcPopKlk').hidden = false; pop.classList.add('tc-pop-wide');
+    $('tcPopKlkTitle').textContent = k.city + '熱門行程';
+    $('tcPopKlk').parentNode.setAttribute('aria-labelledby', 'tcPopKlkTitle');
+    $('tcPopKlkFrame').dataset.src = k.src;
+  } else {
+    var it = items[Math.floor(Math.random() * items.length)];
+    $('tcPopName').textContent = it.name; $('tcPopTag').textContent = it.tag;
+    $('tcPopTitle').textContent = it.title; $('tcPopDesc').textContent = it.desc;
+    $('tcPopCta').textContent = it.cta + ' →'; $('tcPopLink').href = it.url;
+    if (it.image) { $('tcPopImg').src = it.image; $('tcPopImg').alt = it.title; $('tcPopImgWrap').hidden = false; }
+  }
   function close() {
     pop.classList.remove('show'); document.removeEventListener('keydown', onKey);
     setTimeout(function () { pop.hidden = true; }, 200);
@@ -43,6 +62,7 @@
   $('tcPopLink').addEventListener('click', function () { setTimeout(close, 100); });
   setTimeout(function () {
     var sm = document.getElementById('searchModal'); if (sm && !sm.hidden) return;
+    var fr = $('tcPopKlkFrame'); if (fr.dataset.src && !fr.src) fr.src = fr.dataset.src;
     pop.hidden = false; requestAnimationFrame(function () { pop.classList.add('show'); });
     document.addEventListener('keydown', onKey);
     try {
