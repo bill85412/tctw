@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261225-azal-8243-aktau-final-report-2027-card.jpg"
+share_image: "/assets/img/social/20261225-azal-8243-aktau-final-report-2027-card.jpg"
 title: "亞塞拜然航空阿克套空難兩週年 哈薩克：最終報告明年首季核定"
 slug: 20261225-azal-8243-aktau-final-report-2027
 section: news
 category: safety
 date: 2026-12-25 13:59:00 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261225-azal-8243-aktau-final-report-2027.jpg"
-image: "/assets/img/covers/20261225-azal-8243-aktau-final-report-2027.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Azerbaijan_Airlines_-_Embraer_190AR_%28ERJ-190-100IGW%29_4K-AZ65_Antalya_Airport_June_18%2C_2016.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Azerbaijan_Airlines_-_Embraer_190AR_%28ERJ-190-100IGW%29_4K-AZ65_Antalya_Airport_June_18%2C_2016.jpg"
 excerpt: "亞塞拜然航空 8243 號班機在哈薩克阿克套墜毀、38 人罹難滿兩週年。哈薩克交通部副部長表示，飛航紀錄器等實驗室檢驗已全部完成，最終報告預計 2027 年第一季核定。"
 description: "亞塞拜然航空 8243 號班機 E190 阿克套空難滿兩週年，哈薩克交通部副部長拉斯塔耶夫表示飛航紀錄器檢驗完成，事故調查最終報告草案將送各方審閱，預計 2027 年第一季核定。"
 photo_query: "4K-AZ65|Azerbaijan Airlines Embraer 190|Azerbaijan Airlines Embraer"
@@ -26,6 +28,8 @@ social: |
 social_x: "亞塞拜然航空 8243 號班機阿克套空難滿兩週年，哈薩克表示最終報告預計 2027 年第一季核定。#亞塞拜然航空 #飛安"
 ---
 2024 年 12 月 25 日墜毀在哈薩克阿克套（Aktau）、造成 38 人罹難的亞塞拜然航空（Azerbaijan Airlines，AZAL）8243 號班機，今天屆滿兩週年。負責主導調查的哈薩克表示，事故調查已進入最後階段，飛航紀錄器等設備的實驗室檢驗全部完成，最終報告預計在 2027 年第一季核定公布。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Azerbaijan_Airlines_-_Embraer_190AR_%28ERJ-190-100IGW%29_4K-AZ65_Antalya_Airport_June_18%2C_2016.jpg" alt="亞塞拜然航空巴西航空工業 E190" loading="lazy"><figcaption>亞塞拜然航空巴西航空工業 E190（資料照，2016 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Azerbaijan_Airlines_-_Embraer_190AR_(ERJ-190-100IGW)_4K-AZ65_Antalya_Airport_June_18,_2016.jpg">Mehmet Mustafa Celik / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 紀錄器檢驗完成 報告草案送各方審閱
 
