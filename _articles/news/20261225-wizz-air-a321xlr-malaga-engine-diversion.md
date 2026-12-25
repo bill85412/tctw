@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261225-wizz-air-a321xlr-malaga-engine-diversion-card.jpg"
+share_image: "/assets/img/social/20261225-wizz-air-a321xlr-malaga-engine-diversion-card.jpg"
 title: "威茲航空 A321XLR 單引擎轉降馬拉加 特內里費飛布達佩斯"
 slug: 20261225-wizz-air-a321xlr-malaga-engine-diversion
 section: news
