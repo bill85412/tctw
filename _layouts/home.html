@@ -18,7 +18,7 @@ layout: default
 <div id="home">
 <section class="topstories" id="top">
   <div class="wrap ts-grid">
-    <div class="ts-carousel reveal" id="tsCarousel" role="region" aria-roledescription="carousel" aria-label="各主題封面故事">
+    <div class="ts-carousel" id="tsCarousel" role="region" aria-roledescription="carousel" aria-label="各主題封面故事">
       <div class="ts-track">
       {% for f in slides %}{% assign fcat = site.data.tax.categories[f.category] %}{% assign fsec = site.data.tax.sections[f.section] %}
       <article class="ts-feat ts-slide{% if forloop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} / {{ slides.size }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
@@ -44,7 +44,7 @@ layout: default
       </div>
       {% endif %}
     </div>
-    <div class="ts-side reveal">
+    <div class="ts-side">
       <div class="ts-side-head">最新文章 · LATEST</div>
     <div class="ts-side-list">
       {% assign shown = 0 %}

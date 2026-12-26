@@ -85,7 +85,7 @@
   // reveal on scroll
   var rev=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window&&rev.length){
-    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:0,rootMargin:'0px 0px -20px 0px'});
     Array.prototype.forEach.call(rev,function(el){io.observe(el);});
   }else{Array.prototype.forEach.call(rev,function(el){el.classList.add('in');});}
 
