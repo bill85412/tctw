@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-finland-porvoo-russian-aircraft-airspace-violation-card.jpg"
+share_image: "/assets/img/social/20261226-finland-porvoo-russian-aircraft-airspace-violation-card.jpg"
 title: "俄軍機疑闖芬蘭領空 波爾沃外海 擊落飛彈兩天後再傳越界"
 slug: 20261226-finland-porvoo-russian-aircraft-airspace-violation
 section: news
