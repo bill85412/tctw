@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-spicejet-aai-vacate-offices-card.jpg"
+share_image: "/assets/img/social/20261226-spicejet-aai-vacate-offices-card.jpg"
 title: "香料航空遭印度機場管理局要求搬離辦公室 停飛延到年底"
 slug: 20261226-spicejet-aai-vacate-offices
 section: news
