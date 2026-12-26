@@ -45,6 +45,16 @@ partners:
     via: Travelpayouts
     show: true
 
+  - name: Trip.com
+    tag: 機加酒
+    title: 台北飛東京機加酒
+    desc: 機票加飯店一起訂，比較台北出發的東京自由行套裝組合。
+    cta: 到 Trip.com 看看
+    url: https://tw.trip.com/packages/list/taipei-to-tokyo/tpe-to-tyo?dCity=tpe&aCity=tyo&Allianceid=11844995&SID=339204475&trip_sub1=&trip_sub3=D22670433
+    image: "https://images.unsplash.com/photo-1766800152942-afb876a64c75?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
+    via: Trip.com 聯盟計畫（Allianceid 11844995）
+    show: true
+
   - name: Uber
     tag: 叫車
     title: 出國叫車用 Uber
@@ -53,16 +63,6 @@ partners:
     url: https://referrals.uber.com/refer?id=hr5kzybcb387
     image: "https://images.unsplash.com/photo-1645219187062-9c38c3cb55bb?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
     via: Uber 推薦連結（乘客）
-    show: true
-
-  - name: Airbnb
-    tag: 當房東
-    title: 把空房間上架 Airbnb
-    desc: 有空房或閒置房子？用邀請連結在 Airbnb 建立第一間房源，開始當房東。
-    cta: 開始當房東
-    url: https://www.airbnb.com.tw/rp/billl25?s=67&unique_share_id=06f76fa3-4017-485d-87be-219ef3098e1b
-    image: "https://images.unsplash.com/photo-1778766017582-44ba4512f532?w=800&q=75&auto=format&fit=crop&ar=16:9"  # Unsplash License（免費商用、免標示作者）
-    via: Airbnb 房東推薦連結（對方建立房源才有獎勵，不是旅客訂房）
     show: true
 
   - name: MAX 交易所
