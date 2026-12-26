@@ -7,7 +7,7 @@ date: 2026-12-26 17:54:51 +0800
 author: "真航線編輯部"
 thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Atlas_Air_N854GT_Boeing_747-8F_%2834448998950%29.jpg/1280px-Atlas_Air_N854GT_Boeing_747-8F_%2834448998950%29.jpg"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Atlas_Air_N854GT_Boeing_747-8F_%2834448998950%29.jpg/1280px-Atlas_Air_N854GT_Boeing_747-8F_%2834448998950%29.jpg"
-excerpt: "亞特拉斯航空一架波音 747-8 貨機 12 月 25 日從芝加哥飛往比利時列日途中，在加拿大拉布拉多上空失去艙壓，緊急下降後先後放棄鵝灣與紐約甘迺迪機場，最後在重飛一次後降落蒙克頓。"
+excerpt: "亞特拉斯航空一架波音 747-8 貨機 12 月 25 日從芝加哥飛往比利時列日途中，在加拿大鵝灣附近上空失去艙壓，緊急下降後先後放棄鵝灣與紐約甘迺迪機場，最後在重飛一次後降落蒙克頓。"
 description: "亞特拉斯航空 747-8 貨機 N857GT 芝加哥飛列日途中於鵝灣附近失壓，疑似引氣管路故障，緊急下降至 1 萬呎，原改飛紐約，因無法進入結冰區轉降加拿大蒙克頓。"
 photo_query: "Atlas Air Boeing 747-8F|Atlas Air 747-8|Atlas Air"
 photo_subject: "亞特拉斯航空波音 747-8 貨機"
