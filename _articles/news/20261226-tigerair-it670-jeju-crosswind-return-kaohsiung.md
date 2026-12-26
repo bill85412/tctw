@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-tigerair-it670-jeju-crosswind-return-kaohsiung-card.jpg"
+share_image: "/assets/img/social/20261226-tigerair-it670-jeju-crosswind-return-kaohsiung-card.jpg"
 title: "虎航高雄飛濟州 側風超限重飛後折返 航班延至隔天出發"
 slug: 20261226-tigerair-it670-jeju-crosswind-return-kaohsiung
 section: news
