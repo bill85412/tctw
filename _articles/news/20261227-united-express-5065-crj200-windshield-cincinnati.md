@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261227-united-express-5065-crj200-windshield-cincinnati-card.jpg"
+share_image: "/assets/img/social/20261227-united-express-5065-crj200-windshield-cincinnati-card.jpg"
 title: "聯航區域客機擋風玻璃異常 6 分鐘下降 2 萬呎 轉降辛辛那提"
 slug: 20261227-united-express-5065-crj200-windshield-cincinnati
 section: news
 category: safety
 date: 2026-12-27 05:45:21 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261227-united-express-5065-crj200-windshield-cincinnati.jpg"
-image: "/assets/img/covers/20261227-united-express-5065-crj200-windshield-cincinnati.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/N945SW_%2855039365217%29.jpg/1280px-N945SW_%2855039365217%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/N945SW_%2855039365217%29.jpg/1280px-N945SW_%2855039365217%29.jpg"
 excerpt: "天西航空以聯合快運名義執飛的 CRJ200 從維吉尼亞州林奇堡飛芝加哥，途中快速下降約 2 萬呎並發出緊急代碼，轉降辛辛那提機場，航空公司說是多層擋風玻璃其中一層出問題。"
 description: "聯合快運 5065 號班機（天西航空 CRJ200，N945SW）林奇堡飛芝加哥途中擋風玻璃異常，6 分鐘內下降約 2 萬呎後轉降辛辛那提，無人受傷。"
 photo_query: "N945SW|United Express CRJ200|SkyWest CRJ200|SkyWest CRJ-200"
@@ -27,6 +29,8 @@ social_x: "聯合快運 CRJ200 擋風玻璃異常，6 分鐘下降約 2 萬呎�
 ---
 
 美國天西航空（SkyWest Airlines）以聯合快運（United Express）名義執飛的一架龐巴迪 CRJ200 區域客機，12 月 26 日（星期六）從維吉尼亞州林奇堡飛往芝加哥途中，在幾分鐘內從巡航高度下降約 2 萬呎，並發出緊急代碼，最後轉降辛辛那提／北肯塔基國際機場（CVG）。天西航空表示，問題出在駕駛艙多層擋風玻璃的其中一層，飛機平安落地，沒有人受傷。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/N945SW_%2855039365217%29.jpg/1280px-N945SW_%2855039365217%29.jpg" alt="天西航空（聯合快運）龐巴迪 CRJ200" loading="lazy"><figcaption>天西航空（聯合快運）龐巴迪 CRJ200（資料照，2026 年 1 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:N945SW_(55039365217).jpg">Liam Thompson / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 巡航途中快速下降
 
