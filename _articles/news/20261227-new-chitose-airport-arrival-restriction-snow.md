@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-new-chitose-airport-arrival-restriction-snow-card.jpg"
+share_image: "/assets/img/social/20261227-new-chitose-airport-arrival-restriction-snow-card.jpg"
 title: "北海道大雪 新千歲機場暫停受理抵達航班 防旅客滯留重演"
 slug: 20261227-new-chitose-airport-arrival-restriction-snow
 section: news
