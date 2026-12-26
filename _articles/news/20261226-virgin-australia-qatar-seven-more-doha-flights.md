@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-virgin-australia-qatar-seven-more-doha-flights-card.jpg"
+share_image: "/assets/img/social/20261226-virgin-australia-qatar-seven-more-doha-flights-card.jpg"
 title: "維珍澳洲獲准每週再增 7 班杜哈航班 由卡達航空 777 代飛"
 slug: 20261226-virgin-australia-qatar-seven-more-doha-flights
 section: news
