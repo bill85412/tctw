@@ -227,8 +227,6 @@
   @media(max-width:760px){
     .ad .slot{max-width:336px;min-height:250px}
   }
-  .reveal{opacity:0;transform:translateY(16px)}
-  .reveal.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
 
   /* ── RWD ────────────────────────────────── */
   @media(max-width:900px){
@@ -258,7 +256,6 @@
   }
   @media (prefers-reduced-motion:reduce){
     *{animation:none!important;scroll-behavior:auto!important;transition:none!important}
-    .reveal{opacity:1;transform:none}
   }
 
   /* ── 多頁面 / 文章版型 ── */

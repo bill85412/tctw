@@ -1,4 +1,4 @@
-/* 真航線 True Course — 前端互動:Zulu 時鐘、METAR、選單、搜尋、reveal、影片、篩選 */
+/* 真航線 True Course — 前端互動:Zulu 時鐘、METAR、選單、搜尋、影片、篩選 */
 (function(){
   'use strict';
   function pad(n){return String(n).padStart(2,'0');}
@@ -81,13 +81,6 @@
   document.addEventListener('keydown',function(e){
     if((e.key==='/'||((e.metaKey||e.ctrlKey)&&(e.key==='k'||e.key==='K')))&&sModal&&sModal.hidden){e.preventDefault();openSearch();}
     if(e.key==='Escape'&&sModal&&!sModal.hidden){closeSearch();}});
-
-  // reveal on scroll
-  var rev=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window&&rev.length){
-    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:0,rootMargin:'0px 0px -20px 0px'});
-    Array.prototype.forEach.call(rev,function(el){io.observe(el);});
-  }else{Array.prototype.forEach.call(rev,function(el){el.classList.add('in');});}
 
   // 首頁封面輪播：各主題文章自動輪流，滑鼠移上或聚焦時暫停，可點圓點／箭頭或左右滑動切換
   var car=document.getElementById('tsCarousel');
