@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261226-ana-starlink-787-free-wifi-2028-card.jpg"
+share_image: "/assets/img/social/20261226-ana-starlink-787-free-wifi-2028-card.jpg"
 title: "全日空波音 787 將換裝星鏈 2028 年起機上 Wi-Fi 全艙等免費"
 slug: 20261226-ana-starlink-787-free-wifi-2028
 section: news
 category: industry
 date: 2026-12-26 11:50:51 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261226-ana-starlink-787-free-wifi-2028.jpg"
-image: "/assets/img/covers/20261226-ana-starlink-787-free-wifi-2028.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg/1280px-All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg/1280px-All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg"
 excerpt: "全日空 12 月 25 日宣布，2028 年起陸續在波音 787 機隊裝上 SpaceX 的星鏈衛星網路，國際線與國內線所有艙等都可免費上網；未來的巴西航空工業 E190-E2 則採用 SES 多軌道系統。"
 description: "全日空宣布波音 787-8、787-9、787-10 將自 2028 年起換裝 SpaceX 星鏈 Starlink 機上 Wi-Fi，全艙等免費；E190-E2 採 SES 多軌道衛星網路。"
 photo_query: "All Nippon Airways Boeing 787|All Nippon Airways 787|ANA Boeing 787"
@@ -25,6 +27,8 @@ social: |
 social_x: "全日空 787 將換裝星鏈，2028 年起國際線、國內線全艙等免費 Wi-Fi #全日空 #星鏈"
 ---
 全日空（ANA, All Nippon Airways）12 月 25 日（星期五）宣布，將從 2028 年起陸續在波音 787 機隊裝上 SpaceX 的星鏈（Starlink）低軌衛星網路，國際線與國內線航班都會提供，所有艙等的旅客都能免費上網。同一天全日空也宣布，未來加入國內線機隊的巴西航空工業（Embraer）E190-E2，將採用衛星營運商 SES 的多軌道機上網路系統。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg/1280px-All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg" alt="全日空波音 787" loading="lazy"><figcaption>全日空波音 787（資料照，2026 年 4 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_787-9_JA899A_landing_at_Taipei_Songshan_April_2026_2.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 787 三種型號都在範圍內
 
