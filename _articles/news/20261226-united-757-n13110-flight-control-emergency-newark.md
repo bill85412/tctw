@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-united-757-n13110-flight-control-emergency-newark-card.jpg"
+share_image: "/assets/img/social/20261226-united-757-n13110-flight-control-emergency-newark-card.jpg"
 title: "聯航 32 歲波音 757 進場紐華克前飛控故障 宣告緊急後平安落地"
 slug: 20261226-united-757-n13110-flight-control-emergency-newark
 section: news
