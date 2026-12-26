@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-taoyuan-airport-drone-defense-22-agencies-card.jpg"
+share_image: "/assets/img/social/20261226-taoyuan-airport-drone-defense-22-agencies-card.jpg"
 title: "桃機無人機聯防擴大到 22 個單位 違規飛行最高罰 150 萬元"
 slug: 20261226-taoyuan-airport-drone-defense-22-agencies
 section: news
