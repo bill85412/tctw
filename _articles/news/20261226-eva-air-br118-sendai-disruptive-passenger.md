@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-eva-air-br118-sendai-disruptive-passenger-card.jpg"
+share_image: "/assets/img/social/20261226-eva-air-br118-sendai-disruptive-passenger-card.jpg"
 title: "長榮桃園飛仙台班機 旅客失序屢勸不聽 落地後遭警方帶離"
 slug: 20261226-eva-air-br118-sendai-disruptive-passenger
 section: news
