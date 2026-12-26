@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-usaf-tankers-florida-cuba-tensions-card.jpg"
+share_image: "/assets/img/social/20261227-usaf-tankers-florida-cuba-tensions-card.jpg"
 title: "美國空軍加油機集結佛州 川普考慮對古巴動武之際五角大廈未說明"
 slug: 20261227-usaf-tankers-florida-cuba-tensions
 section: news
