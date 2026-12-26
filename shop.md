@@ -8,6 +8,8 @@ description: 真航線整理的出國實用服務與旅行好物：景點門票�
 ---
 <p class="lede">出國前常用的訂票、行程、上網服務和旅行好物，都整理在這裡。</p>
 
+{% include trip-widgets.html %}
+
 {%- assign aff = site.data.affiliates.partners | where: "show", true | where_exp: "p", "p.image" -%}
 <div class="aff-grid aff-page">
 {%- for p in aff -%}

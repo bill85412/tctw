@@ -462,3 +462,9 @@
 .klk-box .klk-head .klk-title,.article-body .klk-box .klk-title{margin:0}
 .klk-box p:empty{display:none}
 .klk-box > p{margin:0}
+/* Trip.com 聯盟廣告（_includes/trip-widgets.html）：固定尺寸 iframe 並排，窄螢幕自動換行置中 */
+.trip-box{margin:32px 0 8px;padding:18px 18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.trip-box .trip-title,.article-body .trip-box .trip-title{margin:0 0 14px;font-size:17px;color:var(--gold)}
+.trip-row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:center}
+.trip-frame{display:block;border:0;border-radius:10px;overflow:hidden;background:#fff;max-width:100%}
+@media(max-width:480px){.trip-box{padding:14px 6px 16px}.trip-box .trip-title{padding:0 8px}}

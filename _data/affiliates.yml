@@ -156,3 +156,31 @@ popup:
   klook_share: 0.5
   frequency: every_page
   delay_ms: 1000
+
+# Trip.com 聯盟廣告（固定尺寸的 iframe，在 Trip.com 聯盟後台「靜態／動態橫額廣告」產生）
+# 每篇文章結尾和旅行好物頁最上方會並排顯示 show: true 的項目（手機上下排）。
+#   id      程式碼網址 partners/widgets/ 後面那一段，例如 S22670524
+#   width / height  程式碼裡的尺寸
+trip_widgets:
+  title: 查機票、訂飯店
+  alliance_id: "11844995"
+  sid: "339204475"
+  items:
+    - name: 機票搜尋框
+      id: S22670524
+      width: 320
+      height: 320
+      show: true
+
+    - name: 動態飯店推薦
+      id: DB22670440
+      width: 300
+      height: 250
+      show: true
+
+    # 靜態橫幅（聖托里尼照片），和台灣讀者行程關聯較低，先不顯示
+    - name: 靜態橫幅
+      id: SB22670531
+      width: 300
+      height: 250
+      show: false

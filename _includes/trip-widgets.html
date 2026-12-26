@@ -1,0 +1,16 @@
+{%- comment -%}
+  Trip.com 聯盟廣告（機票搜尋框、動態飯店）。設定在 _data/affiliates.yml 的 trip_widgets。
+  用法：{% include trip-widgets.html %}
+{%- endcomment -%}
+{%- assign tw = site.data.affiliates.trip_widgets -%}
+{%- assign twi = tw.items | where: "show", true -%}
+{%- if twi.size > 0 -%}
+<section class="trip-box" aria-label="{{ tw.title }}">
+  <h3 class="trip-title">{{ tw.title }}</h3>
+  <div class="trip-row">
+    {%- for w in twi -%}
+    <iframe class="trip-frame" src="https://tw.trip.com/partners/widgets/{{ w.id }}?Allianceid={{ tw.alliance_id }}&amp;SID={{ tw.sid }}&amp;trip_sub1=" width="{{ w.width }}" height="{{ w.height }}" style="width:{{ w.width }}px;height:{{ w.height }}px" scrolling="no" loading="lazy" aria-label="Trip.com {{ w.name }}"></iframe>
+    {%- endfor -%}
+  </div>
+</section>
+{%- endif -%}
