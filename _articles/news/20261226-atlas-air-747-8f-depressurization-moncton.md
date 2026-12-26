@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-atlas-air-747-8f-depressurization-moncton-card.jpg"
+share_image: "/assets/img/social/20261226-atlas-air-747-8f-depressurization-moncton-card.jpg"
 title: "亞特拉斯航空 747-8 貨機失壓 放棄鵝灣、紐約後轉降蒙克頓"
 slug: 20261226-atlas-air-747-8f-depressurization-moncton
 section: news
