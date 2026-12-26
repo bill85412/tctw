@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-american-airlines-aa169-lax-haneda-christmas-delay-card.jpg"
+share_image: "/assets/img/social/20261226-american-airlines-aa169-lax-haneda-christmas-delay-card.jpg"
 title: "美航洛杉磯飛羽田班機耶誕節延誤逾 24 小時 改派飛機才出發"
 slug: 20261226-american-airlines-aa169-lax-haneda-christmas-delay
 section: news
