@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261226-japan-heavy-snow-jal-ana-117-cancellations-card.jpg"
+share_image: "/assets/img/social/20261226-japan-heavy-snow-jal-ana-117-cancellations-card.jpg"
 title: "日本大雪 日航、全日空國內線取消 117 班 逾 8,700 人受影響"
 slug: 20261226-japan-heavy-snow-jal-ana-117-cancellations
 section: news
