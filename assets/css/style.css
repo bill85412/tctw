@@ -462,9 +462,20 @@
 .klk-box .klk-head .klk-title,.article-body .klk-box .klk-title{margin:0}
 .klk-box p:empty{display:none}
 .klk-box > p{margin:0}
-/* Trip.com 聯盟廣告（_includes/trip-widgets.html）：固定尺寸 iframe 並排，窄螢幕自動換行置中 */
-.trip-box{margin:32px 0 8px;padding:18px 18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.trip-box .trip-title,.article-body .trip-box .trip-title{margin:0 0 14px;font-size:17px;color:var(--gold)}
-.trip-row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:center}
-.trip-frame{display:block;border:0;border-radius:10px;overflow:hidden;background:#fff;max-width:100%}
-@media(max-width:480px){.trip-box{padding:14px 6px 16px}.trip-box .trip-title{padding:0 8px}}
+/* Trip.com 聯盟廣告（_includes/trip-widgets.html）
+   寬螢幕：左邊說明文字＋右邊兩個固定尺寸廣告，垂直置中；窄螢幕：說明在上、廣告換行置中。 */
+.trip-box{display:grid;grid-template-columns:minmax(180px,1fr) auto;align-items:center;gap:28px;
+  margin:32px 0 8px;padding:24px 28px;border:1px solid var(--line);border-radius:14px;
+  background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%)}
+.trip-intro{min-width:0}
+.trip-box .trip-title,.article-body .trip-box .trip-title{margin:0 0 8px;font-size:22px;line-height:1.3;color:var(--text)}
+.trip-box .trip-desc,.article-body .trip-box .trip-desc{margin:0 0 14px;font-size:14px;line-height:1.7;color:var(--dim)}
+.trip-box .trip-by,.article-body .trip-box .trip-by{margin:0;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--gold)}
+.trip-row{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:center}
+.trip-frame{display:block;border:0;border-radius:12px;overflow:hidden;background:#fff;max-width:100%;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media(max-width:1000px){
+  .trip-box{grid-template-columns:1fr;gap:18px;padding:20px 18px}
+  .trip-intro{text-align:center}
+}
+@media(max-width:480px){.trip-box{padding:18px 6px}}

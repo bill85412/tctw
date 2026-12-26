@@ -163,6 +163,7 @@ popup:
 #   width / height  程式碼裡的尺寸
 trip_widgets:
   title: 查機票、訂飯店
+  desc: 台北出發的機票、熱門飯店，在 Trip.com 一次比價。
   alliance_id: "11844995"
   sid: "339204475"
   items:

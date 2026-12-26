@@ -6,7 +6,11 @@
 {%- assign twi = tw.items | where: "show", true -%}
 {%- if twi.size > 0 -%}
 <section class="trip-box" aria-label="{{ tw.title }}">
-  <h3 class="trip-title">{{ tw.title }}</h3>
+  <div class="trip-intro">
+    <h3 class="trip-title">{{ tw.title }}</h3>
+    <p class="trip-desc">{{ tw.desc | default: "台北出發的機票、熱門飯店，在 Trip.com 一次比價。" }}</p>
+    <p class="trip-by">由 Trip.com 提供</p>
+  </div>
   <div class="trip-row">
     {%- for w in twi -%}
     <iframe class="trip-frame" src="https://tw.trip.com/partners/widgets/{{ w.id }}?Allianceid={{ tw.alliance_id }}&amp;SID={{ tw.sid }}&amp;trip_sub1=" width="{{ w.width }}" height="{{ w.height }}" style="width:{{ w.width }}px;height:{{ w.height }}px" scrolling="no" loading="lazy" aria-label="Trip.com {{ w.name }}"></iframe>
