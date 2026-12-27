@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-belgium-francken-ukraine-f16-engine-shortage-boneyard-card.jpg"
+share_image: "/assets/img/social/20261228-belgium-francken-ukraine-f16-engine-shortage-boneyard-card.jpg"
 title: "烏克蘭 F-16 送修卡在缺引擎 比利時國防部長提議買美國封存庫存"
 slug: 20261228-belgium-francken-ukraine-f16-engine-shortage-boneyard
 section: news
