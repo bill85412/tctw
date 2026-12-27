@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-ryanair-portugal-handling-strike-easyjet-175-cancellations-card.jpg"
+share_image: "/assets/img/social/20261227-ryanair-portugal-handling-strike-easyjet-175-cancellations-card.jpg"
 title: "瑞安航空葡萄牙地勤罷工 48 小時 easyJet 跨年先砍 175 班"
 slug: 20261227-ryanair-portugal-handling-strike-easyjet-175-cancellations
 section: news
