@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-british-airways-ba84-vancouver-oxygen-offload-card.jpg"
+share_image: "/assets/img/social/20261228-british-airways-ba84-vancouver-oxygen-offload-card.jpg"
 title: "英航 A350 溫哥華飛倫敦 機上氧氣瓶不足 約 50 名旅客無法登機"
 slug: 20261228-british-airways-ba84-vancouver-oxygen-offload
 section: news
