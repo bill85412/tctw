@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261227-delta-dl923-boston-pilot-wrong-aircraft-card.jpg"
+share_image: "/assets/img/social/20261227-delta-dl923-boston-pilot-wrong-aircraft-card.jpg"
 title: "達美機師登錯飛機 波士頓飛亞特蘭大耶誕班機延誤逾 2 小時"
 slug: 20261227-delta-dl923-boston-pilot-wrong-aircraft
 section: news
 category: safety
 date: 2026-12-27 09:52:19 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261227-delta-dl923-boston-pilot-wrong-aircraft.jpg"
-image: "/assets/img/covers/20261227-delta-dl923-boston-pilot-wrong-aircraft.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg"
 excerpt: "達美航空 DL923 耶誕節早上在波士頓羅根機場出發前，一名不屬於這班的機師誤登飛機，航空公司審查後確認是無心之過，班機延誤逾 2 小時。"
 description: "達美航空 DL923 波士頓飛亞特蘭大班機 12 月 25 日因一名機師登錯飛機延誤逾 2 小時，達美表示機師本該飛隔壁登機門的班機，審查後確認是無心之過。"
 photo_query: "Delta Air Lines Airbus A321neo|Delta A321neo|Delta Air Lines Airbus A321"
@@ -26,6 +28,8 @@ social_x: "達美 DL923 耶誕節在波士頓因一名機師登錯飛機延誤�
 ---
 
 達美航空（Delta Air Lines）一班耶誕節早上從波士頓飛往亞特蘭大的班機，因為一名機師登錯飛機而延誤超過 2 小時。達美 12 月 26 日向波士頓地方電視台 WCVB 證實，一名配戴識別證、穿著制服的機師登上 DL923 號班機，誤以為那是自己要執勤的飛機；他原本排定的是隔壁登機門的航班，發現弄錯後便回到正確的飛機上。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg/1280px-Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg" alt="達美航空空中巴士 A321neo" loading="lazy"><figcaption>達美航空空中巴士 A321neo（資料照，2026 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321neo_N503DZ_on_final_approach_to_Boston_June_2026_1.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 出發前延誤約 2 小時 39 分
 
