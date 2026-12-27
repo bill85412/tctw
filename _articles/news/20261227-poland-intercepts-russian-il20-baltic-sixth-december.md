@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-poland-intercepts-russian-il20-baltic-sixth-december-card.jpg"
+share_image: "/assets/img/social/20261227-poland-intercepts-russian-il20-baltic-sixth-december-card.jpg"
 title: "波蘭戰機再攔截俄軍 Il-20 偵察機 本月至少第六起"
 slug: 20261227-poland-intercepts-russian-il20-baltic-sixth-december
 section: news
