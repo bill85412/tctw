@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-jeju-air-2216-second-anniversary-report-delay-card.jpg"
+share_image: "/assets/img/social/20261228-jeju-air-2216-second-anniversary-report-delay-card.jpg"
 title: "濟州航空務安空難將滿兩週年 最終調查報告延至 2027 年"
 slug: 20261228-jeju-air-2216-second-anniversary-report-delay
 section: news
