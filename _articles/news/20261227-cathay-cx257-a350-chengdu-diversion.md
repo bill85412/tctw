@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261227-cathay-cx257-a350-chengdu-diversion-card.jpg"
+share_image: "/assets/img/social/20261227-cathay-cx257-a350-chengdu-diversion-card.jpg"
 title: "國泰 A350 香港飛倫敦 蘭州附近折返 轉降成都"
 slug: 20261227-cathay-cx257-a350-chengdu-diversion
 section: news
 category: safety
 date: 2026-12-27 21:52:38 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261227-cathay-cx257-a350-chengdu-diversion.jpg"
-image: "/assets/img/covers/20261227-cathay-cx257-a350-chengdu-diversion.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg/1280px-CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg/1280px-CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg"
 excerpt: "國泰航空 CX257 班機 12 月 27 日從香港飛倫敦途中，因技術問題在甘肅蘭州附近折返，在成都上空盤旋後降落成都雙流機場，國泰表示全員平安，將派替代飛機接回旅客。"
 description: "國泰航空 CX257 香港飛倫敦希斯洛班機因技術問題轉降成都雙流機場，國泰稱屬預防措施、乘客與機組員平安，技術問題細節未公布。"
 photo_query: "Cathay Pacific Airbus A350-1000|Cathay Pacific A350|Cathay Pacific"
@@ -27,6 +29,8 @@ social_x: "國泰 CX257 香港飛倫敦途中因技術問題轉降成都，國�
 ---
 
 國泰航空（Cathay Pacific）一班從香港飛往倫敦希斯洛機場的 CX257 班機，12 月 27 日（星期日）在途中因技術問題轉降中國四川的成都雙流國際機場。國泰表示，這是依照標準程序採取的預防措施，飛機已安全降落，機上所有乘客與機組員都平安。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg/1280px-CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_%2853112916392%29.jpg" alt="國泰航空空中巴士 A350-1000" loading="lazy"><figcaption>國泰航空空中巴士 A350-1000（資料照，2023 年 8 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:CATHAY_PACIFIC_AIRBUS_A350-1000_B-LXD_(53112916392).jpg">simon butler from halesowen, uk / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
 
 ## 飛到蘭州附近掉頭
 
