@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261227-beirut-airport-suspension-hezbollah-protests-card.jpg"
+share_image: "/assets/img/social/20261227-beirut-airport-suspension-hezbollah-protests-card.jpg"
 title: "貝魯特機場週日停飛 6 小時 真主黨支持者封鎖機場道路"
 slug: 20261227-beirut-airport-suspension-hezbollah-protests
 section: news
 category: industry
 date: 2026-12-27 08:50:41 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261227-beirut-airport-suspension-hezbollah-protests.jpg"
-image: "/assets/img/covers/20261227-beirut-airport-suspension-hezbollah-protests.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg/1280px-Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg/1280px-Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg"
 excerpt: "黎巴嫩真主黨支持者 26 日封鎖通往貝魯特機場的道路，機場當局宣布 27 日上午 6 時至中午所有航班暫停起降，中東航空取消 36 班。"
 description: "黎巴嫩貝魯特哈里里國際機場因真主黨支持者封路抗議，12 月 27 日上午暫停所有航班 6 小時，中東航空取消 36 班，機組員與員工無法抵達機場。"
 photo_query: "Middle East Airlines Airbus A321|Middle East Airlines Airbus A320|Middle East Airlines"
@@ -26,6 +28,8 @@ social_x: "貝魯特機場 12 月 27 日上午停飛 6 小時，真主黨支持�
 ---
 
 黎巴嫩首都貝魯特的哈里里國際機場（Rafic Hariri International Airport, BEY）將在 12 月 27 日（週日）上午 6 時至中午 12 時（當地時間，台灣時間中午 12 時至下午 6 時）暫停所有進出港航班。黎巴嫩民航局與貝魯特機場 26 日晚間發表聯合聲明指出，抗議民眾封鎖通往機場的道路，機組員、航空公司員工與機場工作人員無法抵達工作地點，因此必須停飛。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg/1280px-Gen%C3%A8ve_%28GVA%29_-_Brussels_Airlines_%28A319%29_x_Middle_East_Airlines_Airbus_%28A321-271NX_T7-ME1%29_-_2025-05-07.jpg" alt="中東航空空中巴士 A321neo" loading="lazy"><figcaption>中東航空空中巴士 A321neo（資料照，2025 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_(GVA)_-_Brussels_Airlines_(A319)_x_Middle_East_Airlines_Airbus_(A321-271NX_T7-ME1)_-_2025-05-07.jpg">Sjenghai / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 封路逾 6 小時 旅客步行進出航廈
 
