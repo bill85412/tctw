@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-rocaf-gca-radar-replacement-tender-card.jpg"
+share_image: "/assets/img/social/20261227-rocaf-gca-radar-replacement-tender-card.jpg"
 title: "空軍 9 座機場航管雷達換裝 83 億招標 明年 1 月開標"
 slug: 20261227-rocaf-gca-radar-replacement-tender
 section: news
