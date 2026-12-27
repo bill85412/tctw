@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-air-france-af91-miami-takeoff-clearance-cancelled-card.jpg"
+share_image: "/assets/img/social/20261227-air-france-af91-miami-takeoff-clearance-cancelled-card.jpg"
 title: "法航 777 邁阿密跑道上漏接塔台呼叫 起飛許可遭取消排到最後"
 slug: 20261227-air-france-af91-miami-takeoff-clearance-cancelled
 section: news
