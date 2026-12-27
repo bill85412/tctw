@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-nepal-simrik-air-h125-dolakha-crash-card.jpg"
+share_image: "/assets/img/social/20261227-nepal-simrik-air-h125-dolakha-crash-card.jpg"
 title: "尼泊爾 Simrik Air 直升機多拉卡墜毀 機上 4 人全數罹難"
 slug: 20261227-nepal-simrik-air-h125-dolakha-crash
 section: news
