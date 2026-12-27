@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-american-aa2407-sfo-windshear-fresno-diversion-card.jpg"
+share_image: "/assets/img/social/20261227-american-aa2407-sfo-windshear-fresno-diversion-card.jpg"
 title: "美航飛舊金山遇風切重飛 轉降佛雷斯諾 舊金山機場暴風雨大延誤"
 slug: 20261227-american-aa2407-sfo-windshear-fresno-diversion
 section: news
