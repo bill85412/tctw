@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-faa-miami-deep-water-reroute-special-operations-card.jpg"
+share_image: "/assets/img/social/20261227-faa-miami-deep-water-reroute-special-operations-card.jpg"
 title: "FAA 以「特殊行動」為由 邁阿密國際抵達航班繞海路再延長一天"
 slug: 20261227-faa-miami-deep-water-reroute-special-operations
 section: news
