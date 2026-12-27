@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-uk-airlines-gps-spoofing-2355-incidents-card.jpg"
+share_image: "/assets/img/social/20261227-uk-airlines-gps-spoofing-2355-incidents-card.jpg"
 title: "英國 6 家航空公司一年遇 GPS 欺騙 2,355 次 約 1,500 次在俄羅斯邊境附近"
 slug: 20261227-uk-airlines-gps-spoofing-2355-incidents
 section: news
