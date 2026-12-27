@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261227-united-ua869-777-too-heavy-to-taxi-sfo-hong-kong-card.jpg"
+share_image: "/assets/img/social/20261227-united-ua869-777-too-heavy-to-taxi-sfo-hong-kong-card.jpg"
 title: "聯航 777 加油後超過滑行重量上限 舊金山飛香港延誤近 8 小時"
 slug: 20261227-united-ua869-777-too-heavy-to-taxi-sfo-hong-kong
 section: news
