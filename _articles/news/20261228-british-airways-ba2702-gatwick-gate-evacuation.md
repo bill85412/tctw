@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-british-airways-ba2702-gatwick-gate-evacuation-card.jpg"
+share_image: "/assets/img/social/20261228-british-airways-ba2702-gatwick-gate-evacuation-card.jpg"
 title: "英航 A321 蓋威克登機門前緊急疏散 旅客不帶行李下機 原因未公布"
 slug: 20261228-british-airways-ba2702-gatwick-gate-evacuation
 section: news
