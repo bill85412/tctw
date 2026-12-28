@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-rand-usaf-iran-war-lessons-learned-china-card.jpg"
+share_image: "/assets/img/social/20261228-rand-usaf-iran-war-lessons-learned-china-card.jpg"
 title: "美國空軍機密研究：伊朗戰爭初期彈藥用量達預估 2 倍 恐難應付對中作戰"
 slug: 20261228-rand-usaf-iran-war-lessons-learned-china
 section: news
