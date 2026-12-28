@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-delta-dl84-767-400er-flap-emergency-paris-card.jpg"
+share_image: "/assets/img/social/20261228-delta-dl84-767-400er-flap-emergency-paris-card.jpg"
 title: "達美 767-400ER 亞特蘭大飛巴黎 進場後緣襟翼故障宣告緊急"
 slug: 20261228-delta-dl84-767-400er-flap-emergency-paris
 section: news
