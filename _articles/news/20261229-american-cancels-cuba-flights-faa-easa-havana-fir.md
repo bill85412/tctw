@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-american-cancels-cuba-flights-faa-easa-havana-fir-card.jpg"
+share_image: "/assets/img/social/20261229-american-cancels-cuba-flights-faa-easa-havana-fir-card.jpg"
 title: "美航取消古巴 24 班 FAA 禁令延長 歐盟建議避飛至 1 月 4 日"
 slug: 20261229-american-cancels-cuba-flights-faa-easa-havana-fir
 section: news
