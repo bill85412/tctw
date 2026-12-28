@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-american-aa1700-737-gear-retract-dfw-return-card.jpg"
+share_image: "/assets/img/social/20261229-american-aa1700-737-gear-retract-dfw-return-card.jpg"
 title: "美航 737 起落架收不起來 達拉斯飛紐華克班機約 40 分鐘折返"
 slug: 20261229-american-aa1700-737-gear-retract-dfw-return
 section: news
