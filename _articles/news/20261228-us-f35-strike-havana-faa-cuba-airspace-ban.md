@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-us-f35-strike-havana-faa-cuba-airspace-ban-card.jpg"
+share_image: "/assets/img/social/20261228-us-f35-strike-havana-faa-cuba-airspace-ban-card.jpg"
 title: "美軍 F-35 空襲哈瓦那港 FAA 禁美籍航機進入古巴空域"
 slug: 20261228-us-f35-strike-havana-faa-cuba-airspace-ban
 section: news
