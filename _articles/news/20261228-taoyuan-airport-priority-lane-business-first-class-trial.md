@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-taoyuan-airport-priority-lane-business-first-class-trial-card.jpg"
+share_image: "/assets/img/social/20261228-taoyuan-airport-priority-lane-business-first-class-trial-card.jpg"
 title: "桃園機場出境優先通道擴大試辦 頭等艙、商務艙旅客 12/31 起適用"
 slug: 20261228-taoyuan-airport-priority-lane-business-first-class-trial
 section: news
