@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-american-phoenix-summer-2027-vancouver-jackson-hole-card.jpg"
+share_image: "/assets/img/social/20261229-american-phoenix-summer-2027-vancouver-jackson-hole-card.jpg"
 title: "美航鳳凰城明夏擴班 新飛溫哥華、傑克森霍爾 倫敦線換 777-300ER"
 slug: 20261229-american-phoenix-summer-2027-vancouver-jackson-hole
 section: news
