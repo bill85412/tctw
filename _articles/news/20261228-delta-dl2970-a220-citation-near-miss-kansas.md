@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-delta-dl2970-a220-citation-near-miss-kansas-card.jpg"
+share_image: "/assets/img/social/20261228-delta-dl2970-a220-citation-near-miss-kansas-card.jpg"
 title: "達美 A220 堪薩斯上空與公務機接近 垂直間隔僅約 700 呎"
 slug: 20261228-delta-dl2970-a220-citation-near-miss-kansas
 section: news
