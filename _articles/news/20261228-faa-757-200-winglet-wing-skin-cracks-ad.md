@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-faa-757-200-winglet-wing-skin-cracks-ad-card.jpg"
+share_image: "/assets/img/social/20261228-faa-757-200-winglet-wing-skin-cracks-ad-card.jpg"
 title: "波音 757-200 翼下裂紋 13 起 FAA 令裝小翼機加做檢查"
 slug: 20261228-faa-757-200-winglet-wing-skin-cracks-ad
 section: news
