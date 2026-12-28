@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-delta-dl768-737-900er-smoke-return-lax-card.jpg"
+share_image: "/assets/img/social/20261228-delta-dl768-737-900er-smoke-return-lax-card.jpg"
 title: "達美 737-900ER 洛杉磯飛納許維爾 駕駛艙出現煙霧 起飛 48 分鐘折返"
 slug: 20261228-delta-dl768-737-900er-smoke-return-lax
 section: news
