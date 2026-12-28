@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-delta-dl2041-a220-slide-ohare-jet-bridge-card.jpg"
+share_image: "/assets/img/social/20261228-delta-dl2041-a220-slide-ohare-jet-bridge-card.jpg"
 title: "達美 A220 耶誕節芝加哥逃生滑梯彈進空橋 飛西雅圖晚近 15 小時"
 slug: 20261228-delta-dl2041-a220-slide-ohare-jet-bridge
 section: news
