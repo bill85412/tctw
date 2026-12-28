@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-taichung-airport-runway-damage-starlux-diversion-card.jpg"
+share_image: "/assets/img/social/20261228-taichung-airport-runway-damage-starlux-diversion-card.jpg"
 title: "台中機場跑道破損封閉 40 分鐘 星宇高松返台班機轉降桃園"
 slug: 20261228-taichung-airport-runway-damage-starlux-diversion
 section: news
