@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-norway-f35-qra-scrambles-doubled-russian-violations-card.jpg"
+share_image: "/assets/img/social/20261228-norway-f35-qra-scrambles-doubled-russian-violations-card.jpg"
 title: "挪威戰機今年緊急升空 91 次 比去年多一倍 俄機兩度闖入領空"
 slug: 20261228-norway-f35-qra-scrambles-doubled-russian-violations
 section: news
