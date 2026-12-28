@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-delta-dl155-a330-boston-go-arounds-detroit-card.jpg"
+share_image: "/assets/img/social/20261229-delta-dl155-a330-boston-go-arounds-detroit-card.jpg"
 title: "達美 A330 都柏林飛波士頓兩度重飛 回報高度表故障轉降底特律"
 slug: 20261229-delta-dl155-a330-boston-go-arounds-detroit
 section: news
