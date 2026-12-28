@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-china-airlines-shinyeh-inflight-menu-card.jpg"
+share_image: "/assets/img/social/20261228-china-airlines-shinyeh-inflight-menu-card.jpg"
 title: "華航攜手米其林一星欣葉・鐘菜 明年元旦起日本線、越洋商務艙供應台菜"
 slug: 20261228-china-airlines-shinyeh-inflight-menu
 section: news
