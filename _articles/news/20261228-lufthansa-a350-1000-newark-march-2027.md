@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-lufthansa-a350-1000-newark-march-2027-card.jpg"
+share_image: "/assets/img/social/20261228-lufthansa-a350-1000-newark-march-2027-card.jpg"
 title: "漢莎 A350-1000 明年 3 月飛紐華克 慕尼黑每日一班"
 slug: 20261228-lufthansa-a350-1000-newark-march-2027
 section: news
