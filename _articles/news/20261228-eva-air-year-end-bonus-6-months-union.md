@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-eva-air-year-end-bonus-6-months-union-card.jpg"
+share_image: "/assets/img/social/20261228-eva-air-year-end-bonus-6-months-union-card.jpg"
 title: "長榮航空年終獎金 6 個月 連兩年下滑 企業工會：失望"
 slug: 20261228-eva-air-year-end-bonus-6-months-union
 section: news
