@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261228-american-airlines-wheelchair-battery-key-miami-jfk-card.jpg"
+share_image: "/assets/img/social/20261228-american-airlines-wheelchair-battery-key-miami-jfk-card.jpg"
 title: "美航邁阿密飛紐約 輪椅電池鑰匙找不到 機長廣播三度點名輪椅"
 slug: 20261228-american-airlines-wheelchair-battery-key-miami-jfk
 section: news
