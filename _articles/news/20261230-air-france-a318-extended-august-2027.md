@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-air-france-a318-extended-august-2027-card.jpg"
+share_image: "/assets/img/social/20261230-air-france-a318-extended-august-2027-card.jpg"
 title: "法航最後 4 架 A318 再延役 班表排到 2027 年 8 月 28 日"
 slug: 20261230-air-france-a318-extended-august-2027
 section: news
