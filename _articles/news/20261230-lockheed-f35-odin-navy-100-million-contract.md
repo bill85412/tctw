@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-lockheed-f35-odin-navy-100-million-contract-card.jpg"
+share_image: "/assets/img/social/20261230-lockheed-f35-odin-navy-100-million-contract-card.jpg"
 title: "F-35 維修資訊系統 ODIN 再升級 洛馬獲美國海軍 1 億美元合約"
 slug: 20261230-lockheed-f35-odin-navy-100-million-contract
 section: news
