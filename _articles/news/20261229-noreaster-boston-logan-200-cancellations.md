@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-noreaster-boston-logan-200-cancellations-card.jpg"
+share_image: "/assets/img/social/20261229-noreaster-boston-logan-200-cancellations-card.jpg"
 title: "東北風暴襲美東 波士頓洛根機場逾 200 班取消 約每 5 班停飛 1 班"
 slug: 20261229-noreaster-boston-logan-200-cancellations
 section: news
