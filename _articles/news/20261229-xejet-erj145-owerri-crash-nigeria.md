@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-xejet-erj145-owerri-crash-nigeria-card.jpg"
+share_image: "/assets/img/social/20261229-xejet-erj145-owerri-crash-nigeria-card.jpg"
 title: "奈及利亞 XE Jet ERJ-145 奧韋里進場墜毀 機上 5 人 4 死 1 生還"
 slug: 20261229-xejet-erj145-owerri-crash-nigeria
 section: news
