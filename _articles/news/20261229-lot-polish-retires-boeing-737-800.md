@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-lot-polish-retires-boeing-737-800-card.jpg"
+share_image: "/assets/img/social/20261229-lot-polish-retires-boeing-737-800-card.jpg"
 title: "波蘭航空告別波音 737-800 7 架累計載客 732 萬人次"
 slug: 20261229-lot-polish-retires-boeing-737-800
 section: news
