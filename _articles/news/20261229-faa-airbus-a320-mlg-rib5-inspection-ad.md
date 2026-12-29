@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-faa-airbus-a320-mlg-rib5-inspection-ad-card.jpg"
+share_image: "/assets/img/social/20261229-faa-airbus-a320-mlg-rib5-inspection-ad-card.jpg"
 title: "FAA 令 29 架空巴 A320 系列 主起落架肋板強制特別檢查 12/29 生效"
 slug: 20261229-faa-airbus-a320-mlg-rib5-inspection-ad
 section: news
