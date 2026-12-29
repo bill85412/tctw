@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-faa-21-air-65000-fine-drug-alcohol-testing-card.jpg"
+share_image: "/assets/img/social/20261229-faa-21-air-65000-fine-drug-alcohol-testing-card.jpg"
 title: "FAA 擬罰 21 Air 6.5 萬美元 11 名機組員、教官未列入隨機藥檢"
 slug: 20261229-faa-21-air-65000-fine-drug-alcohol-testing
 section: news
