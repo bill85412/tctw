@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-air-france-af90-miami-threat-security-sweep-card.jpg"
+share_image: "/assets/img/social/20261229-air-france-af90-miami-threat-security-sweep-card.jpg"
 title: "法航 777 巴黎飛邁阿密 接獲潛在威脅 停機場遠端搜查"
 slug: 20261229-air-france-af90-miami-threat-security-sweep
 section: news
