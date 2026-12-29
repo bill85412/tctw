@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-porter-pilot-deal-finances-losses-card.jpg"
+share_image: "/assets/img/social/20261229-porter-pilot-deal-finances-losses-card.jpg"
 title: "波特航空機師首份合約待表決 去年虧近 4 億加幣 財務壓力受關注"
 slug: 20261229-porter-pilot-deal-finances-losses
 section: news
