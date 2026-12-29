@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-qantas-sydney-las-vegas-qf55-launch-card.jpg"
+share_image: "/assets/img/social/20261229-qantas-sydney-las-vegas-qf55-launch-card.jpg"
 title: "澳航雪梨直飛拉斯維加斯開航 每週 3 班波音 787-9"
 slug: 20261229-qantas-sydney-las-vegas-qf55-launch
 section: news
