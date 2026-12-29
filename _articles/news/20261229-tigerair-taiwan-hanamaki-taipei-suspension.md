@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-tigerair-taiwan-hanamaki-taipei-suspension-card.jpg"
+share_image: "/assets/img/social/20261229-tigerair-taiwan-hanamaki-taipei-suspension-card.jpg"
 title: "台灣虎航花卷－台北線 明年 3 月 28 日起停飛 岩手縣爭取冬季復航"
 slug: 20261229-tigerair-taiwan-hanamaki-taipei-suspension
 section: news
