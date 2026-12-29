@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-taoyuan-airport-baggage-claim-delay-ground-staff-card.jpg"
+share_image: "/assets/img/social/20261229-taoyuan-airport-baggage-claim-delay-ground-staff-card.jpg"
 title: "桃機一、二航廈行李提領大延誤 機場公司：地勤人力調配不足"
 slug: 20261229-taoyuan-airport-baggage-claim-delay-ground-staff
 section: news
