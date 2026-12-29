@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-lufthansa-cabin-crew-reject-ufo-deal-card.jpg"
+share_image: "/assets/img/social/20261229-lufthansa-cabin-crew-reject-ufo-deal-card.jpg"
 title: "漢莎空服員否決勞資協議 66% 反對 2027 年凍薪方案"
 slug: 20261229-lufthansa-cabin-crew-reject-ufo-deal
 section: news
