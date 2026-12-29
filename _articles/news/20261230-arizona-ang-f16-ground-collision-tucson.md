@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-arizona-ang-f16-ground-collision-tucson-card.jpg"
+share_image: "/assets/img/social/20261230-arizona-ang-f16-ground-collision-tucson-card.jpg"
 title: "兩架 F-16 土桑機場滑行相撞起火 飛行員接受醫療評估"
 slug: 20261230-arizona-ang-f16-ground-collision-tucson
 section: news
