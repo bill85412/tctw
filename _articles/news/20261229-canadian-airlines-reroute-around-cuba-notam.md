@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-canadian-airlines-reroute-around-cuba-notam-card.jpg"
+share_image: "/assets/img/social/20261229-canadian-airlines-reroute-around-cuba-notam-card.jpg"
 title: "加航、波特航空繞開古巴空域 多倫多飛牙買加多飛近 1 小時"
 slug: 20261229-canadian-airlines-reroute-around-cuba-notam
 section: news
