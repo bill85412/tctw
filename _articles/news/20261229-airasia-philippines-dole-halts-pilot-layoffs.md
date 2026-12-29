@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-airasia-philippines-dole-halts-pilot-layoffs-card.jpg"
+share_image: "/assets/img/social/20261229-airasia-philippines-dole-halts-pilot-layoffs-card.jpg"
 title: "菲律賓亞洲航空擬裁 96 名機師 勞工部介入暫停裁員、禁止罷工"
 slug: 20261229-airasia-philippines-dole-halts-pilot-layoffs
 section: news
