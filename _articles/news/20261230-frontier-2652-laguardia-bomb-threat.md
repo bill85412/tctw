@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-frontier-2652-laguardia-bomb-threat-card.jpg"
+share_image: "/assets/img/social/20261230-frontier-2652-laguardia-bomb-threat-card.jpg"
 title: "邊疆航空底特律飛紐約接獲炸彈威脅 拉瓜地亞清艙搜查無異狀"
 slug: 20261230-frontier-2652-laguardia-bomb-threat
 section: news
