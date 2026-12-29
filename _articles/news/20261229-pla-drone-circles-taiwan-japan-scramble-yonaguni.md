@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261229-pla-drone-circles-taiwan-japan-scramble-yonaguni-card.jpg"
+share_image: "/assets/img/social/20261229-pla-drone-circles-taiwan-japan-scramble-yonaguni-card.jpg"
 title: "共軍無人機繞台一圈約 7.5 小時 日本同日也緊急升空"
 slug: 20261229-pla-drone-circles-taiwan-japan-scramble-yonaguni
 section: news
 category: military
 date: 2026-12-29 15:55:53 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261229-pla-drone-circles-taiwan-japan-scramble-yonaguni.jpg"
-image: "/assets/img/covers/20261229-pla-drone-circles-taiwan-japan-scramble-yonaguni.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/4/4a/PLA_WL-10_Drone_Flying_Over_East_China_Sea_2024-05-27_Non-Cropped.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/PLA_WL-10_Drone_Flying_Over_East_China_Sea_2024-05-27_Non-Cropped.jpg"
 excerpt: "國防部 12 月 29 日公布，共軍一架無人機 28 日上午 8 時 45 分至下午 4 時 10 分繞行台灣一圈；日本統合幕僚監部同日也說，一架研判為中國的無人機飛經與那國島與台灣之間，航空自衛隊戰機緊急升空。"
 description: "共軍無人機 12 月 28 日繞台一圈約 7 個半小時，國防部偵獲共機 7 架次、共艦 6 艘；日本統合幕僚監部同日稱疑似中國無人機穿越與那國島與台灣之間，航空自衛隊緊急升空。"
 photo_query: "PLA TB-001|Tengden TB-001|PLA drone|PLA UAV"
@@ -26,6 +28,8 @@ social_x: "共軍無人機 12 月 28 日繞台一圈約 7.5 小時，日本同�
 ---
 
 國防部 12 月 29 日（星期二）上午公布，從 28 日上午 6 時到 29 日上午 6 時，共偵獲共機 7 架次、共艦 6 艘在台灣周邊活動，其中 5 架次逾越台灣海峽中線，進入北部、中部、西南及東部空域。其中一架共軍無人機（UAV, Unmanned Aerial Vehicle）在 28 日（星期一）上午 8 時 45 分至下午 4 時 10 分之間繞行台灣一圈，歷時約 7 小時 25 分。同一天，日本防衛省統合幕僚監部也公布，一架研判屬於中國的無人機飛經與那國島與台灣之間，航空自衛隊派戰機緊急升空應對。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/PLA_WL-10_Drone_Flying_Over_East_China_Sea_2024-05-27_Non-Cropped.jpg" alt="中國解放軍無人機" loading="lazy"><figcaption>中國解放軍無人機（資料照，2024 年 5 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:PLA_WL-10_Drone_Flying_Over_East_China_Sea_2024-05-27_Non-Cropped.jpg">日本防衛省・統合幕僚監部 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 三批次活動，一架無人機環台
 
