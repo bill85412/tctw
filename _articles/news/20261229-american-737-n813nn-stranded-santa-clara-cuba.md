@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261229-american-737-n813nn-stranded-santa-clara-cuba-card.jpg"
+share_image: "/assets/img/social/20261229-american-737-n813nn-stranded-santa-clara-cuba-card.jpg"
 title: "美航 737 滯留古巴聖克拉拉 空域禁令下飛不回邁阿密"
 slug: 20261229-american-737-n813nn-stranded-santa-clara-cuba
 section: news
