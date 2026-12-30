@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-taoyuan-airport-baggage-delay-minister-ground-handlers-mutual-aid-card.jpg"
+share_image: "/assets/img/social/20261230-taoyuan-airport-baggage-delay-minister-ground-handlers-mutual-aid-card.jpg"
 title: "桃機行李延誤後續 交長陳世凱要求三家地勤業者建立互援機制"
 slug: 20261230-taoyuan-airport-baggage-delay-minister-ground-handlers-mutual-aid
 section: news
