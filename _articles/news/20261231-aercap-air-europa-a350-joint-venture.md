@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-aercap-air-europa-a350-joint-venture-card.jpg"
+share_image: "/assets/img/social/20261231-aercap-air-europa-a350-joint-venture-card.jpg"
 title: "Air Europa 與 AerCap 合資 最多融資 17 架 A350-900"
 slug: 20261231-aercap-air-europa-a350-joint-venture
 section: news
