@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-spicejet-suspension-extended-january-21-card.jpg"
+share_image: "/assets/img/social/20261231-spicejet-suspension-extended-january-21-card.jpg"
 title: "香料航空停飛再延到 1 月 21 日 董事長稱航權與時段仍保留"
 slug: 20261231-spicejet-suspension-extended-january-21
 section: news
