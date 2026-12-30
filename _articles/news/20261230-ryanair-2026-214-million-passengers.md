@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-ryanair-2026-214-million-passengers-card.jpg"
+share_image: "/assets/img/social/20261230-ryanair-2026-214-million-passengers-card.jpg"
 title: "瑞安航空 2026 年載客估逾 2.14 億人次 新開 145 條航線"
 slug: 20261230-ryanair-2026-214-million-passengers
 section: news
