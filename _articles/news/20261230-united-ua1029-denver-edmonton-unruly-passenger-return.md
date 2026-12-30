@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-united-ua1029-denver-edmonton-unruly-passenger-return-card.jpg"
+share_image: "/assets/img/social/20261230-united-ua1029-denver-edmonton-unruly-passenger-return-card.jpg"
 title: "聯航丹佛飛艾德蒙頓 酒醉乘客失控折返 航管：戰機已待命"
 slug: 20261230-united-ua1029-denver-edmonton-unruly-passenger-return
 section: news
