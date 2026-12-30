@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-tsa-precheck-touchless-id-most-airlines-card.jpg"
+share_image: "/assets/img/social/20261230-tsa-precheck-touchless-id-most-airlines-card.jpg"
 title: "TSA PreCheck 免出示證件通道擴大到多數大型航空公司"
 slug: 20261230-tsa-precheck-touchless-id-most-airlines
 section: news
