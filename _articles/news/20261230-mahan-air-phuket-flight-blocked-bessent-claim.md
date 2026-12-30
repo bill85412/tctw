@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-mahan-air-phuket-flight-blocked-bessent-claim-card.jpg"
+share_image: "/assets/img/social/20261230-mahan-air-phuket-flight-blocked-bessent-claim-card.jpg"
 title: "馬漢航空普吉返德黑蘭班機遭擋 美財長稱與泰國合作讓班機停飛"
 slug: 20261230-mahan-air-phuket-flight-blocked-bessent-claim
 section: news
