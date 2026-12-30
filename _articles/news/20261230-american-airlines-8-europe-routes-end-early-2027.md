@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-american-airlines-8-europe-routes-end-early-2027-card.jpg"
+share_image: "/assets/img/social/20261230-american-airlines-8-europe-routes-end-early-2027-card.jpg"
 title: "美航明年夏季 8 條歐洲航線提早收班 費城 3 線最多"
 slug: 20261230-american-airlines-8-europe-routes-end-early-2027
 section: news
