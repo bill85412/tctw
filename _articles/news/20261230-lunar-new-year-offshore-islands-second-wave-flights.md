@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-lunar-new-year-offshore-islands-second-wave-flights-card.jpg"
+share_image: "/assets/img/social/20261230-lunar-new-year-offshore-islands-second-wave-flights-card.jpg"
 title: "春節離島第二波加班機 澎湖、金門再釋 13,054 席 1/5 晚間 6 點開訂"
 slug: 20261230-lunar-new-year-offshore-islands-second-wave-flights
 section: news
