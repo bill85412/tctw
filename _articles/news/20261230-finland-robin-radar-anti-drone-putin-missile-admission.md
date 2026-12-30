@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-finland-robin-radar-anti-drone-putin-missile-admission-card.jpg"
+share_image: "/assets/img/social/20261230-finland-robin-radar-anti-drone-putin-missile-admission-card.jpg"
 title: "芬蘭 8,000 萬歐元購反無人機雷達 普丁承認飛彈因故障越境"
 slug: 20261230-finland-robin-radar-anti-drone-putin-missile-admission
 section: news
