@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261230-icelandair-four-more-a321xlr-card.jpg"
+share_image: "/assets/img/social/20261230-icelandair-four-more-a321xlr-card.jpg"
 title: "冰島航空再加訂 4 架 A321XLR 確認訂單增至 17 架"
 slug: 20261230-icelandair-four-more-a321xlr
 section: news
 category: industry
 date: 2026-12-30 23:53:08 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261230-icelandair-four-more-a321xlr.jpg"
-image: "/assets/img/covers/20261230-icelandair-four-more-a321xlr.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg/1280px-Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg/1280px-Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg"
 excerpt: "冰島航空 12 月 30 日宣布行使購買權，向空巴加訂 4 架 A321XLR，確認訂單增至 17 架；首架預計 2029 年加入機隊，新增的 4 架在 2031、2032 年交機。"
 description: "冰島航空行使購買權加訂 4 架空巴 A321XLR，確認訂單增至 17 架，首架預計 2029 年交機；A321XLR 航程較長，冰島航空表示有助開拓新航點。"
 photo_query: "Icelandair A321|Icelandair Airbus|TF-IAA|TF-IAB|TF-IAC|TF-IAD|TF-IAE"
@@ -26,6 +28,8 @@ social_x: "冰島航空行使購買權加訂 4 架 A321XLR，確認訂單增至 
 ---
 
 冰島航空（Icelandair）12 月 30 日（星期三）宣布，行使與空中巴士（Airbus）協議中的購買權，再加訂 4 架 A321XLR 客機，讓這款長程窄體客機的確認訂單由 13 架增加到 17 架。冰島航空表示，首架 A321XLR 預計 2029 年加入機隊，這次新增的 4 架則預計在 2031 年與 2032 年交機。雙方沒有公布交易金額。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg/1280px-Airbus_A321-271NX_%28c-n_12359%2C_TF-IAB%29_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg" alt="冰島航空空巴 A321LR" loading="lazy"><figcaption>冰島航空空巴 A321LR（資料照，2025 年 6 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_A321-271NX_(c-n_12359,_TF-IAB)_2025-06-20_Andre_Gerwing_Collection_ID_024045.jpg">André Gerwing / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 25 架協議：13 架確認、12 架購買權
 
