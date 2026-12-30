@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-aer-lingus-164-hijack-state-papers-ira-card.jpg"
+share_image: "/assets/img/social/20261230-aer-lingus-164-hijack-state-papers-ira-card.jpg"
 title: "愛爾蘭航空 1981 年劫機案檔案公開 劫機者與 IRA 人士有往來"
 slug: 20261230-aer-lingus-164-hijack-state-papers-ira
 section: news
