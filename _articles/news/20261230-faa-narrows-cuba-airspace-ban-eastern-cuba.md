@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-faa-narrows-cuba-airspace-ban-eastern-cuba-card.jpg"
+share_image: "/assets/img/social/20261230-faa-narrows-cuba-airspace-ban-eastern-cuba-card.jpg"
 title: "FAA 放寬古巴空域禁令 哈瓦那解禁、東部仍禁飛 美航古巴航班停到元旦"
 slug: 20261230-faa-narrows-cuba-airspace-ban-eastern-cuba
 section: news
