@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261230-pobeda-737-gear-collapse-kaliningrad-card.jpg"
+share_image: "/assets/img/social/20261230-pobeda-737-gear-collapse-kaliningrad-card.jpg"
 title: "勝利航空 737 加里寧格勒落地起落架斷裂 機場關閉逾 3 小時"
 slug: 20261230-pobeda-737-gear-collapse-kaliningrad
 section: news
 category: safety
 date: 2026-12-30 12:49:50 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261230-pobeda-737-gear-collapse-kaliningrad.jpg"
-image: "/assets/img/covers/20261230-pobeda-737-gear-collapse-kaliningrad.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pobeda%2C_RA-73225%2C_Boeing_737-8MC_%2852288105635%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pobeda%2C_RA-73225%2C_Boeing_737-8MC_%2852288105635%29.jpg"
 excerpt: "俄羅斯廉航勝利航空一架波音 737-800 從聖彼得堡飛抵加里寧格勒時，左主起落架斷裂、左引擎觸地，機上無人受傷；只有一條跑道的赫拉布羅沃機場關閉約 3 個半小時。"
 description: "勝利航空 DP587 波音 737-800 在加里寧格勒落地後左主起落架斷裂，無人受傷，赫拉布羅沃機場關閉約 3.5 小時，俄國運輸檢察署與調查委員會已介入調查。"
 photo_query: "Pobeda Boeing 737-8MC|Pobeda Boeing 737"
@@ -26,6 +28,8 @@ social_x: "勝利航空 737-800 加里寧格勒落地左主起落架斷裂，無
 ---
 
 俄羅斯廉價航空勝利航空（Pobeda）一架波音 737-800，12 月 29 日（星期二）下午執飛 DP587 班機，從聖彼得堡飛抵加里寧格勒（Kaliningrad）赫拉布羅沃機場（Khrabrovo）時，落地後左主起落架斷裂，左側引擎接觸跑道，飛機無法自行滑回停機位。當地州長表示機上無人受傷，也沒有燃油外洩或起火；這座只有一條跑道的機場因此關閉約 3 個半小時。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Pobeda%2C_RA-73225%2C_Boeing_737-8MC_%2852288105635%29.jpg" alt="勝利航空波音 737-800" loading="lazy"><figcaption>勝利航空波音 737-800（資料照，2022 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Pobeda,_RA-73225,_Boeing_737-8MC_(52288105635).jpg">Anna Zvereva / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></figcaption></figure>
 
 ## 落地後起落架斷裂 引擎觸地
 
