@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-turkey-s400-left-country-f35-letter-card.jpg"
+share_image: "/assets/img/social/20261230-turkey-s400-left-country-f35-letter-card.jpg"
 title: "土耳其國防部：俄製 S-400 已撤離國境 致函美方盼重返 F-35"
 slug: 20261230-turkey-s400-left-country-f35-letter
 section: news
