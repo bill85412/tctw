@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261230-united-ua2496-ohare-device-fire-passenger-burned-card.jpg"
+share_image: "/assets/img/social/20261230-united-ua2496-ohare-device-fire-passenger-burned-card.jpg"
 title: "聯航芝加哥飛多倫多班機 起飛前電子設備起火 1 名旅客燒傷送醫"
 slug: 20261230-united-ua2496-ohare-device-fire-passenger-burned
 section: news
