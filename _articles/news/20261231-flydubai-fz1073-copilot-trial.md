@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-flydubai-fz1073-copilot-trial-card.jpg"
+share_image: "/assets/img/social/20261231-flydubai-fz1073-copilot-trial-card.jpg"
 title: "杜拜航空 FZ1073 駕駛艙攻擊案 副機師被移送審判"
 slug: 20261231-flydubai-fz1073-copilot-trial
 section: news
