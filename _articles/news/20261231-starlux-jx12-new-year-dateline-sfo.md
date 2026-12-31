@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-starlux-jx12-new-year-dateline-sfo-card.jpg"
+share_image: "/assets/img/social/20261231-starlux-jx12-new-year-dateline-sfo-card.jpg"
 title: "星宇 JX12 元旦 00:05 桃園起飛 落地舊金山仍是 12 月 31 日"
 slug: 20261231-starlux-jx12-new-year-dateline-sfo
 section: news
