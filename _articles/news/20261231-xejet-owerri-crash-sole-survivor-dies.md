@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-xejet-owerri-crash-sole-survivor-dies-card.jpg"
+share_image: "/assets/img/social/20261231-xejet-owerri-crash-sole-survivor-dies-card.jpg"
 title: "奈及利亞 ERJ-145 墜機唯一生還副機師不治 5 人全罹難"
 slug: 20261231-xejet-owerri-crash-sole-survivor-dies
 section: news
