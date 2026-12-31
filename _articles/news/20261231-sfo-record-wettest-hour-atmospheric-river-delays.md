@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-sfo-record-wettest-hour-atmospheric-river-delays-card.jpg"
+share_image: "/assets/img/social/20261231-sfo-record-wettest-hour-atmospheric-river-delays-card.jpg"
 title: "舊金山機場 1 小時降雨創紀錄 大氣河襲灣區 單日 183 班取消"
 slug: 20261231-sfo-record-wettest-hour-atmospheric-river-delays
 section: news
