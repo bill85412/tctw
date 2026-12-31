@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-ukraine-f16-su35-kill-marking-belgium-card.jpg"
+share_image: "/assets/img/social/20261231-ukraine-f16-su35-kill-marking-belgium-card.jpg"
 title: "烏克蘭 F-16 機身現 Su-35 擊落標誌 比利時完修後返國"
 slug: 20261231-ukraine-f16-su35-kill-marking-belgium
 section: news
