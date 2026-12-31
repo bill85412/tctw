@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261231-airbus-2026-deliveries-850-december-rush-card.jpg"
+share_image: "/assets/img/social/20261231-airbus-2026-deliveries-850-december-rush-card.jpg"
 title: "空巴今年交機估逾 850 架 落在目標下緣 擬告別年底衝刺"
 slug: 20261231-airbus-2026-deliveries-850-december-rush
 section: news
 category: industry
 date: 2026-12-31 10:44:23 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261231-airbus-2026-deliveries-850-december-rush.jpg"
-image: "/assets/img/covers/20261231-airbus-2026-deliveries-850-december-rush.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg/1280px-Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg/1280px-Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg"
 excerpt: "彭博引述知情人士報導，空中巴士 2026 年交機量可望超過 850 架，落在約 870 架目標的下緣；空巴也計畫在未來兩年調整生產排程，擺脫每年 12 月集中交機的模式。"
 description: "空中巴士 2026 年交機量估逾 850 架，落在約 870 架目標下緣，12 月單月交機須創紀錄；空巴計畫調整生產排程，告別年底交機衝刺。"
 photo_query: "Airbus Industrie A321|Airbus Industrie A350|Airbus Industrie"
@@ -26,6 +28,8 @@ social_x: "空巴今年交機估逾 850 架，落在約 870 架目標下緣，�
 ---
 
 彭博（Bloomberg）12 月 30 日引述知情人士報導，歐洲飛機製造商空中巴士（Airbus）2026 年全年交機量可望超過 850 架，達到年度目標區間的下緣；12 月的交機潮幫空巴追回了落後進度。不過報導也指出，在年底交機節奏快、最後幾天仍可能出狀況的情況下，最終數字仍有變數。空巴尚未公布全年正式數字。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg/1280px-Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_%28MEL_YMML%29_%2855482809183%29.jpg" alt="空中巴士公司塗裝客機" loading="lazy"><figcaption>空中巴士公司塗裝客機（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Airbus_Industrie_F-WULR_Airbus_A350-1041_Melbourne_International_Airport_(MEL_YMML)_(55482809183).jpg">Mitchul Hope / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 目標約 870 架、上下 20 架
 
