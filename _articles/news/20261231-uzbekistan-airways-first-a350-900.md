@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-uzbekistan-airways-first-a350-900-card.jpg"
+share_image: "/assets/img/social/20261231-uzbekistan-airways-first-a350-900-card.jpg"
 title: "烏茲別克航空接收首架 A350-900 中亞第一家 338 座"
 slug: 20261231-uzbekistan-airways-first-a350-900
 section: news
