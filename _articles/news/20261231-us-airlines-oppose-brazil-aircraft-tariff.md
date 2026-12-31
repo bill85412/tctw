@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261231-us-airlines-oppose-brazil-aircraft-tariff-card.jpg"
+share_image: "/assets/img/social/20261231-us-airlines-oppose-brazil-aircraft-tariff-card.jpg"
 title: "美國擬課巴西飛機 10% 關稅 美國航空業者聯手反對"
 slug: 20261231-us-airlines-oppose-brazil-aircraft-tariff
 section: news
 category: industry
 date: 2026-12-31 09:53:26 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261231-us-airlines-oppose-brazil-aircraft-tariff.jpg"
-image: "/assets/img/covers/20261231-us-airlines-oppose-brazil-aircraft-tariff.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg"
 excerpt: "美國貿易代表署提議對巴西進口的整架飛機加徵 10% 關稅，美國航空業公會、美國航空與達美航空在意見截止日表態反對；美航估計到 2030 年將多付逾 1.2 億美元。"
 description: "美國貿易代表署 USTR 擬依 301 條款對巴西整架飛機課 10% 關稅，美國航空業者與 Embraer 反對，稱 E175 區域客機成本將上升、交機恐受影響。"
 photo_query: "American Eagle Embraer 175|American Eagle E175|American Airlines Embraer 175"
@@ -26,6 +28,8 @@ social_x: "美國擬對巴西整架飛機課 10% 關稅，美國航空業者聯�
 ---
 
 美國政府提議對從巴西進口的整架飛機加徵 10% 關稅，美國航空業 12 月 30 日（星期三）聯手表態反對。美國航空業公會（A4A, Airlines for America）、區域航空協會（RAA, Regional Airline Association）與多家航空公司向美國貿易代表署（USTR, Office of the United States Trade Representative）提交聯名意見，表示關稅只會墊高美國業者購買區域客機的成本，還可能讓各地社區等待中的交機受到影響。美國航空估計，這項關稅到 2030 年將讓公司多付超過 1.2 億美元。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg/1280px-American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg" alt="美國鷹航空 Embraer 175" loading="lazy"><figcaption>美國鷹航空 Embraer 175（資料照，2026 年 7 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:American_Eagle_Embraer_175_N113HQ_on_final_approach_to_Boston_July_2026.jpg">4300streetcar / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
 
 ## 取消豁免、改課 10%
 
