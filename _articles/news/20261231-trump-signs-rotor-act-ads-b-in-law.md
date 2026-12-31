@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-trump-signs-rotor-act-ads-b-in-law-card.jpg"
+share_image: "/assets/img/social/20261231-trump-signs-rotor-act-ads-b-in-law-card.jpg"
 title: "川普簽署 ROTOR 飛安法 2031 年底前須加裝 ADS-B In"
 slug: 20261231-trump-signs-rotor-act-ads-b-in-law
 section: news
