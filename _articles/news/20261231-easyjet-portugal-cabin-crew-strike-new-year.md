@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-easyjet-portugal-cabin-crew-strike-new-year-card.jpg"
+share_image: "/assets/img/social/20261231-easyjet-portugal-cabin-crew-strike-new-year-card.jpg"
 title: "易捷航空葡萄牙空服員跨年罷工 5 天 預先取消 280 班"
 slug: 20261231-easyjet-portugal-cabin-crew-strike-new-year
 section: news
