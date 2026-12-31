@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-new-chitose-34-cancellations-new-year-blizzard-card.jpg"
+share_image: "/assets/img/social/20270101-new-chitose-34-cancellations-new-year-blizzard-card.jpg"
 title: "新千歲機場除夕大雪 34 班停飛 北海道元旦起恐現暴風雪"
 slug: 20270101-new-chitose-34-cancellations-new-year-blizzard
 section: news
