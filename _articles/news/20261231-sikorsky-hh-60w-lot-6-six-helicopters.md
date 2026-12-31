@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20261231-sikorsky-hh-60w-lot-6-six-helicopters-card.jpg"
+share_image: "/assets/img/social/20261231-sikorsky-hh-60w-lot-6-six-helicopters-card.jpg"
 title: "美空軍 2.93 億美元加購 6 架 HH-60W 戰鬥搜救直升機"
 slug: 20261231-sikorsky-hh-60w-lot-6-six-helicopters
 section: news
 category: military
 date: 2026-12-31 20:55:59 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20261231-sikorsky-hh-60w-lot-6-six-helicopters.jpg"
-image: "/assets/img/covers/20261231-sikorsky-hh-60w-lot-6-six-helicopters.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg/1280px-56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg/1280px-56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg"
 excerpt: "美國國防部 12 月 30 日公布，賽考斯基獲得約 2.93 億美元合約修改案，為美國空軍生產第 6 批 6 架 HH-60W「快樂綠巨人 II」戰鬥搜救直升機，預計 2028 年 10 月完成。"
 description: "美國空軍以約 2.93 億美元向賽考斯基加購 6 架 HH-60W 戰鬥搜救直升機，屬全速率量產第 6 批，合約累計金額增至約 67.8 億美元；HH-60W 今年 4 月曾在伊朗救回被擊落的 F-15E 飛行員。"
 photo_query: "HH-60W Jolly Green II|HH-60W"
@@ -26,6 +28,8 @@ social_x: "美空軍 2.93 億美元向賽考斯基加購 6 架 HH-60W 戰鬥搜�
 ---
 
 美國國防部 12 月 30 日（星期三）公布合約，洛克希德馬丁（Lockheed Martin）旗下的賽考斯基（Sikorsky）獲得一份 2 億 9,322 萬 1,280 美元（約 2.93 億美元）的合約修改案，為美國空軍生產 6 架 HH-60W「快樂綠巨人 II」（Jolly Green II）戰鬥搜救直升機，以及相關的系統工程與專案管理支援。這批屬於全速率量產第 6 批（Lot 6），是空軍行使合約中的選購權。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg/1280px-56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_%289769450%29.jpg" alt="美國空軍 HH-60W 快樂綠巨人 II 戰鬥搜救直升機" loading="lazy"><figcaption>美國空軍 HH-60W 快樂綠巨人 II 戰鬥搜救直升機（資料照，2026 年）｜照片：<a href="https://commons.wikimedia.org/wiki/File:56th_Expeditionary_Rescue_Squadron_deploys_HH-60W_Jolly_Green_II_to_East_Africa_(9769450).jpg">U.S. Air Force photo by Master Sgt. Carlin Leslie / Wikimedia Commons</a>，Public domain</figcaption></figure>
 
 ## 合約內容
 
