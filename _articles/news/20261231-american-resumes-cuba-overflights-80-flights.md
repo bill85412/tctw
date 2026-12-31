@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-american-resumes-cuba-overflights-80-flights-card.jpg"
+share_image: "/assets/img/social/20261231-american-resumes-cuba-overflights-80-flights-card.jpg"
 title: "美航恢復飛越古巴 單日逾 80 班 往返古巴航班仍停到 1 月 2 日"
 slug: 20261231-american-resumes-cuba-overflights-80-flights
 section: news
