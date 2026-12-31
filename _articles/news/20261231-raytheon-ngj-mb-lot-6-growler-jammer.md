@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-raytheon-ngj-mb-lot-6-growler-jammer-card.jpg"
+share_image: "/assets/img/social/20261231-raytheon-ngj-mb-lot-6-growler-jammer-card.jpg"
 title: "美海軍 5.48 億美元訂 12 套咆哮者新干擾莢艙 2 套給澳洲"
 slug: 20261231-raytheon-ngj-mb-lot-6-growler-jammer
 section: news
