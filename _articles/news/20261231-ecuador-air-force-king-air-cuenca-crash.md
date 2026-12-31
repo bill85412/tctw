@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-ecuador-air-force-king-air-cuenca-crash-card.jpg"
+share_image: "/assets/img/social/20261231-ecuador-air-force-king-air-cuenca-crash-card.jpg"
 title: "厄瓜多空軍 King Air 昆卡機場落地失事 2 死 3 傷"
 slug: 20261231-ecuador-air-force-king-air-cuenca-crash
 section: news
