@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-turkish-airlines-a350-1000-a350f-order-change-card.jpg"
+share_image: "/assets/img/social/20270101-turkish-airlines-a350-1000-a350f-order-change-card.jpg"
 title: "土耳其航空改訂單 25 架 A350-900 換成 -1000 貨機版增 10 架"
 slug: 20270101-turkish-airlines-a350-1000-a350f-order-change
 section: news
