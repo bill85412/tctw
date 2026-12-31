@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-egyptair-ms985-jfk-false-bomb-threat-card.jpg"
+share_image: "/assets/img/social/20261231-egyptair-ms985-jfk-false-bomb-threat-card.jpg"
 title: "埃及航空開羅飛紐約接獲假炸彈威脅 甘迺迪機場搜查無異狀"
 slug: 20261231-egyptair-ms985-jfk-false-bomb-threat
 section: news
