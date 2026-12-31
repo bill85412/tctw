@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-cathay-cx584-sapporo-medical-diversion-taoyuan-card.jpg"
+share_image: "/assets/img/social/20261231-cathay-cx584-sapporo-medical-diversion-taoyuan-card.jpg"
 title: "國泰香港飛札幌 CX584 乘客需緊急醫療 轉降桃園機場"
 slug: 20261231-cathay-cx584-sapporo-medical-diversion-taoyuan
 section: news
