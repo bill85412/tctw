@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-trump-signs-supersonic-sam-act-law-card.jpg"
+share_image: "/assets/img/social/20261231-trump-signs-supersonic-sam-act-law-card.jpg"
 title: "川普簽署超音速航空法 FAA 須兩年內訂出陸上超音速規則"
 slug: 20261231-trump-signs-supersonic-sam-act-law
 section: news
