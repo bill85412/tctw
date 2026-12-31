@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20261231-southwest-wn4653-new-orleans-san-diego-battery-fire-card.jpg"
+share_image: "/assets/img/social/20261231-southwest-wn4653-new-orleans-san-diego-battery-fire-card.jpg"
 title: "西南航空紐奧良飛聖地牙哥 降落前手機行動電源起火 2 人輕傷"
 slug: 20261231-southwest-wn4653-new-orleans-san-diego-battery-fire
 section: news
