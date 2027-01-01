@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-san-diego-airport-storm-ground-stops-phoenix-diversions-card.jpg"
+share_image: "/assets/img/social/20270102-san-diego-airport-storm-ground-stops-phoenix-diversions-card.jpg"
 title: "聖地牙哥機場元旦雷雨兩度地面停飛 多班改降鳳凰城"
 slug: 20270102-san-diego-airport-storm-ground-stops-phoenix-diversions
 section: news
