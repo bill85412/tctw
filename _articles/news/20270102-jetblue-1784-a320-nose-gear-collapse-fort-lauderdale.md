@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-jetblue-1784-a320-nose-gear-collapse-fort-lauderdale-card.jpg"
+share_image: "/assets/img/social/20270102-jetblue-1784-a320-nose-gear-collapse-fort-lauderdale-card.jpg"
 title: "捷藍 A320 前起落架塌陷 羅德岱堡機場全面關閉"
 slug: 20270102-jetblue-1784-a320-nose-gear-collapse-fort-lauderdale
 section: news
