@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-cathay-cx407-taoyuan-hong-kong-10-hour-delay-card.jpg"
+share_image: "/assets/img/social/20270101-cathay-cx407-taoyuan-hong-kong-10-hour-delay-card.jpg"
 title: "國泰 CX407 桃園飛香港元旦延誤逾 10 小時 班機需維修"
 slug: 20270101-cathay-cx407-taoyuan-hong-kong-10-hour-delay
 section: news
