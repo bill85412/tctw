@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-breeze-mx1934-raleigh-cockpit-smoke-card.jpg"
+share_image: "/assets/img/social/20270102-breeze-mx1934-raleigh-cockpit-smoke-card.jpg"
 title: "微風航空 A220 進場時駕駛艙冒煙 平安降落羅利機場"
 slug: 20270102-breeze-mx1934-raleigh-cockpit-smoke
 section: news
