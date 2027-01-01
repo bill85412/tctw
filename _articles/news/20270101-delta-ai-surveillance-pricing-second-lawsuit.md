@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-delta-ai-surveillance-pricing-second-lawsuit-card.jpg"
+share_image: "/assets/img/social/20270101-delta-ai-surveillance-pricing-second-lawsuit-card.jpg"
 title: "達美航空再遭集體訴訟 佛州夫婦控 AI 依搜尋紀錄「看人訂價」"
 slug: 20270101-delta-ai-surveillance-pricing-second-lawsuit
 section: news
