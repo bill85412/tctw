@@ -53,7 +53,7 @@ featured: false
 
 襟翼沿滑軌或連桿向後移動，再逐漸向下偏轉。後移讓機翼的有效弦長和面積增加，下偏則增加彎度。從客艙看出去，最明顯的線索就是後緣伸得更遠了。
 
-![](/assets/img/Screenshot%202027-01-01%20at%204.09.08%20PM.png)
+<figure><img src="/assets/img/Screenshot%202027-01-01%20at%204.09.08%20PM.png" alt=""><figcaption>富勒式襟翼 Fowler Flap</figcaption></figure>
 
 同一片襟翼可以有兩個名稱。「開縫式」描述氣流有沒有通道，「富勒式」描述翼面怎麼移動。能向後伸展、又留有縫隙的設計，就稱為開縫式富勒襟翼。
 
