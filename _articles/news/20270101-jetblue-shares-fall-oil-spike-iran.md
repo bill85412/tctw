@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-jetblue-shares-fall-oil-spike-iran-card.jpg"
+share_image: "/assets/img/social/20270101-jetblue-shares-fall-oil-spike-iran-card.jpg"
 title: "油價單日漲約 6% 捷藍航空股價重挫 13% 美國航空股齊跌"
 slug: 20270101-jetblue-shares-fall-oil-spike-iran
 section: news
