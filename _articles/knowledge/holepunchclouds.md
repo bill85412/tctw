@@ -21,8 +21,6 @@ featured: false
 
 <figure><img src="/assets/img/Screenshot%202027-01-01%20at%2010.28.52%20PM.png" alt=""><figcaption>2008 年 8 月 17 日，攝於奧地利 Linz 附近。可以清楚看見洞口中央向下延伸的降水幡。Photo by H. Raab／Wikimedia Commons，CC BY-SA 3.0</figcaption></figure>
 
-***
-
 ## 低於零度的水，為什麼還沒結冰？
 
 要了解穿洞雲的形成，首先必須認識一個飛行員相當熟悉的氣象名詞。
@@ -32,8 +30,6 @@ featured: false
 我們從小就知道水的冰點是 0°C，但在大氣中，即使溫度已經降至零下，水滴仍然有可能維持液態。這是因為水滴結冰通常需要冰核（Ice Nuclei）的協助，例如空氣中的某些微小塵埃或其他懸浮粒子。當水滴缺乏合適的冰核時，即使環境溫度低至 −15°C、−20°C，甚至接近 −40°C，仍有可能以液態存在。
 
 對飛行員而言，這些過冷水滴也是造成航空器積冰（Aircraft Icing）的重要因素。而它們同時也是形成穿洞雲的關鍵。
-
-***
 
 ## 飛機如何在雲層中打出一個洞？
 
@@ -74,8 +70,6 @@ featured: false
 
 這也是 Fallstreak Hole 名稱的由來。
 
-***
-
 ## 為什麼有些是圓形，有些卻是長條形？
 
 這與飛機穿越雲層的角度有著密切的關係。
@@ -89,8 +83,6 @@ featured: false
 此外，雲層厚度、環境溫度及水平風切等因素，也會影響空洞最終的形狀與大小。
 
 <figure><img src="/assets/img/Screenshot%202027-01-01%20at%2010.45.32%20PM.png" alt=""><figcaption>不同形狀的穿洞雲</figcaption></figure>
-
-***
 
 ## 沒有飛機，也會形成穿洞雲嗎？
 
