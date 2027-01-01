@@ -15,7 +15,7 @@ featured: false
 
 你是否曾經抬頭望向天空，發現一整片平坦的雲層中，突然出現一個巨大的圓形缺口？洞口中央甚至還垂掛著一縷如同瀑布般的白色雲絲。這種奇特的景象過去經常被人們誤認為 UFO 造訪地球所留下的痕跡。然而，真正造成這種現象的，很可能是一架剛剛飛過的飛機。
 
-這種現象稱為 **Fallstreak Hole 或 Hole-Punch Cloud（穿洞雲）**，世界氣象組織（WMO）則將其正式命名為 **Cavum (拉丁文中腔室、空腔的意思)**。
+這種現象稱為 **Fallstreak Hole 或 Hole-Punch Cloud（穿洞雲）**，世界氣象組織（WMO）則將其正式命名為 **Cavum** (拉丁文中腔室、空腔的意思)。
 
 穿洞雲主要出現在高積雲（Altocumulus）及卷積雲（Cirrocumulus），偶爾也會出現在層積雲（Stratocumulus）中。
 
