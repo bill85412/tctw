@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-faa-air-space-intelligence-warrant-10-percent-stake-card.jpg"
+share_image: "/assets/img/social/20270101-faa-air-space-intelligence-warrant-10-percent-stake-card.jpg"
 title: "FAA 取得 AI 航管新創 ASI 認股權 美國政府最多可持股 10%"
 slug: 20270101-faa-air-space-intelligence-warrant-10-percent-stake
 section: news
