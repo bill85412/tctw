@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-starlux-kaohsiung-kobe-okinawa-launch-a330neo-songshan-card.jpg"
+share_image: "/assets/img/social/20270101-starlux-kaohsiung-kobe-okinawa-launch-a330neo-songshan-card.jpg"
 title: "星宇高雄神戶、沖繩線元旦開航 A330neo 新機首降松山"
 slug: 20270101-starlux-kaohsiung-kobe-okinawa-launch-a330neo-songshan
 section: news
