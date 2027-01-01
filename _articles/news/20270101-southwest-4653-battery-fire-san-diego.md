@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-southwest-4653-battery-fire-san-diego-card.jpg"
+share_image: "/assets/img/social/20270101-southwest-4653-battery-fire-san-diego-card.jpg"
 title: "西南航空飛聖地牙哥 手機充電設備起火冒煙 2 名旅客輕傷"
 slug: 20270101-southwest-4653-battery-fire-san-diego
 section: news
