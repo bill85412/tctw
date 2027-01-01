@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-united-737-miami-runway-8l-braking-ungrooved-card.jpg"
+share_image: "/assets/img/social/20270101-united-737-miami-runway-8l-braking-ungrooved-card.jpg"
 title: "聯航 737 落地邁阿密 8L 跑道 機師反映煞車不佳 跑道仍未刻溝"
 slug: 20270101-united-737-miami-runway-8l-braking-ungrooved
 section: news
