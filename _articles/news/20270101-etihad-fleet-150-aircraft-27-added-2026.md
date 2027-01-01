@@ -1,12 +1,14 @@
 ---
+ig_image: "/assets/img/social/20270101-etihad-fleet-150-aircraft-27-added-2026-card.jpg"
+share_image: "/assets/img/social/20270101-etihad-fleet-150-aircraft-27-added-2026-card.jpg"
 title: "阿提哈德航空機隊達 150 架創新高 2026 年新增 27 架"
 slug: 20270101-etihad-fleet-150-aircraft-27-added-2026
 section: news
 category: industry
 date: 2027-01-01 10:54:01 +0800
 author: "真航線編輯部"
-thumb: "/assets/img/covers/20270101-etihad-fleet-150-aircraft-27-added-2026.jpg"
-image: "/assets/img/covers/20270101-etihad-fleet-150-aircraft-27-added-2026.jpg"
+thumb: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg/1280px-Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg/1280px-Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg"
 excerpt: "阿提哈德航空跨年夜接收一架空巴 A350-1000，機隊達到 150 架、創公司新高；2026 年全年新增 27 架飛機，其中 20 架在第四季加入。"
 description: "阿提哈德航空機隊達 150 架創新高，2026 年新增 27 架飛機，含 12 架廣體客機、14 架 A320 系列與 1 架貨機，全年新增 15 個航點。"
 photo_query: "Etihad A350-1041|Etihad Airbus A350-1000|Etihad Airways"
@@ -25,6 +27,8 @@ social: |
 social_x: "阿提哈德航空機隊達 150 架創新高，2026 年新增 27 架飛機，20 架在第四季加入。#阿提哈德航空"
 ---
 阿聯的阿提哈德航空（Etihad Airways）在 2026 年最後一天，也就是 12 月 31 日，接收一架空巴 A350-1000 廣體客機，機隊總數因此達到 150 架。阿提哈德表示，這是公司成立以來最大的機隊規模。
+
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg/1280px-Etihad_Airways_A350-1041%2C_A6-XWL%2C_MSN_762_%2811_2025%29%2C_as_EY_2_New_York_%28JFK%29_-_Abu_Dhabi_%28AUH%29%2C_Flight_time_11_33_%2855082822682%29.jpg" alt="阿提哈德航空客機" loading="lazy"><figcaption>阿提哈德航空客機（資料照，2026 年 2 月）｜照片：<a href="https://commons.wikimedia.org/wiki/File:Etihad_Airways_A350-1041,_A6-XWL,_MSN_762_(11_2025),_as_EY_2_New_York_(JFK)_-_Abu_Dhabi_(AUH),_Flight_time_11_33_(55082822682).jpg">Charles from Port Chester, New York / Wikimedia Commons</a>，<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></figcaption></figure>
 
 ## 一年新增 27 架　七成以上集中在第四季
 
