@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-zelensky-100-new-f16-gripen-february-card.jpg"
+share_image: "/assets/img/social/20270101-zelensky-100-new-f16-gripen-february-card.jpg"
 title: "澤倫斯基：烏克蘭洽購 100 架新 F-16 獅鷲戰機 2 月抵達"
 slug: 20270101-zelensky-100-new-f16-gripen-february
 section: news
