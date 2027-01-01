@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270101-india-bharatiya-vayuyan-niyam-replaces-aircraft-rules-1937-card.jpg"
+share_image: "/assets/img/social/20270101-india-bharatiya-vayuyan-niyam-replaces-aircraft-rules-1937-card.jpg"
 title: "印度新航空規則元旦上路 取代沿用近 90 年的 1937 年舊規則"
 slug: 20270101-india-bharatiya-vayuyan-niyam-replaces-aircraft-rules-1937
 section: news
