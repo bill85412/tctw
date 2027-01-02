@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-emirates-dubai-check-in-suspended-missile-alerts-card.jpg"
+share_image: "/assets/img/social/20270102-emirates-dubai-check-in-suspended-missile-alerts-card.jpg"
 title: "伊朗飛彈警報響徹阿聯 阿聯酋航空暫停杜拜出發航班報到"
 slug: 20270102-emirates-dubai-check-in-suspended-missile-alerts
 section: news
