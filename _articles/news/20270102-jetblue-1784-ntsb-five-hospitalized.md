@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-jetblue-1784-ntsb-five-hospitalized-card.jpg"
+share_image: "/assets/img/social/20270102-jetblue-1784-ntsb-five-hospitalized-card.jpg"
 title: "捷藍 A320 前起落架事件後續 NTSB 介入調查 5 名旅客送醫"
 slug: 20270102-jetblue-1784-ntsb-five-hospitalized
 section: news
