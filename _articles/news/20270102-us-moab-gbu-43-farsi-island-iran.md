@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-us-moab-gbu-43-farsi-island-iran-card.jpg"
+share_image: "/assets/img/social/20270102-us-moab-gbu-43-farsi-island-iran-card.jpg"
 title: "美軍 MC-130 對伊朗法爾西島投下 MOAB 炸彈 2017 年來首次實戰"
 slug: 20270102-us-moab-gbu-43-farsi-island-iran
 section: news
