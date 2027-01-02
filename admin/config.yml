@@ -161,6 +161,7 @@ collections:
           - { label: "航空攝影", value: "photography" }
           - { label: "航空活動", value: "events" }
           - { label: "模擬飛行", value: "sim" }
+          - { label: "航空故事", value: "stories" }
       - { name: date, label: "發布日期", widget: datetime, hint: "預設是現在，新的文章排前面" }
       - { name: author, label: "作者", widget: string, default: "Bill Lin", required: false, hint: "留空會顯示「真航線編輯部」" }
       - { name: thumb, label: "封面圖", widget: image, required: false, hint: "首頁、清單縮圖，也是分享到 FB / LINE 時的預覽圖" }

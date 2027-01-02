@@ -22,6 +22,7 @@
     - { t: 航空攝影, url: /fanzone/photography/ }
     - { t: 航空活動, url: /fanzone/events/ }
     - { t: 模擬飛行, url: /fanzone/sim/ }
+    - { t: 航空故事, url: /fanzone/stories/ }
 - label: 旅行好物
   url: /shop/
 - label: 關於我們
