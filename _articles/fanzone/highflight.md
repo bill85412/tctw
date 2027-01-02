@@ -20,7 +20,7 @@ featured: true
 > **_You have not dreamed of – wheeled and soared and swung_**
 > **_High in the sunlit silence. Hov'ring there,_**
 > **_I've chased the shouting wind along, and flung_**
-> **_My eager craft through footless halls of air...._**
+> **_My eager craft through footless halls of air..._**
 >
 > **_Up, up the long, delirious, burning blue_**
 > **_I've topped the wind-swept heights with easy grace_**
