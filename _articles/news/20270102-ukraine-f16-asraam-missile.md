@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-ukraine-f16-asraam-missile-card.jpg"
+share_image: "/assets/img/social/20270102-ukraine-f16-asraam-missile-card.jpg"
 title: "烏克蘭 F-16 首度被拍到掛載英製 ASRAAM 空對空飛彈"
 slug: 20270102-ukraine-f16-asraam-missile
 section: news
