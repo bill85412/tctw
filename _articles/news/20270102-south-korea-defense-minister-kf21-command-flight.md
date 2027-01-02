@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-south-korea-defense-minister-kf21-command-flight-card.jpg"
+share_image: "/assets/img/social/20270102-south-korea-defense-minister-kf21-command-flight-card.jpg"
 title: "南韓國防部長元旦搭 KF-21 指揮飛行 8 架戰機護航巡視防務"
 slug: 20270102-south-korea-defense-minister-kf21-command-flight
 section: news
