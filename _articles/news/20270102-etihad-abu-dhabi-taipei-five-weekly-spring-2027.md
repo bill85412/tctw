@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-etihad-abu-dhabi-taipei-five-weekly-spring-2027-card.jpg"
+share_image: "/assets/img/social/20270102-etihad-abu-dhabi-taipei-five-weekly-spring-2027-card.jpg"
 title: "阿提哈德台北線 3 月 28 日起減為每週 5 班 787-9 執飛到 8 月"
 slug: 20270102-etihad-abu-dhabi-taipei-five-weekly-spring-2027
 section: news
