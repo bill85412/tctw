@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-starlux-jx101-prague-reroute-iran-card.jpg"
+share_image: "/assets/img/social/20270102-starlux-jx101-prague-reroute-iran-card.jpg"
 title: "美以再襲伊朗 星宇 JX101 飛布拉格改航避開伊朗周邊"
 slug: 20270102-starlux-jx101-prague-reroute-iran
 section: news
