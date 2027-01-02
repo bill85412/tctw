@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-lufthansa-air-france-ba-suspend-middle-east-flights-card.jpg"
+share_image: "/assets/img/social/20270102-lufthansa-air-france-ba-suspend-middle-east-flights-card.jpg"
 title: "漢莎、法航、英航暫停中東航線 漢莎杜拜等 6 城停到 1 月 4 日"
 slug: 20270102-lufthansa-air-france-ba-suspend-middle-east-flights
 section: news
