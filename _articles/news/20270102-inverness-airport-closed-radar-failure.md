@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-inverness-airport-closed-radar-failure-card.jpg"
+share_image: "/assets/img/social/20270102-inverness-airport-closed-radar-failure-card.jpg"
 title: "蘇格蘭印威內斯機場疑雷達故障關閉 易捷班機改降格拉斯哥"
 slug: 20270102-inverness-airport-closed-radar-failure
 section: news
