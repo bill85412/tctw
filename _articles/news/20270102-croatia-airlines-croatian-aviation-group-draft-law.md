@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-croatia-airlines-croatian-aviation-group-draft-law-card.jpg"
+share_image: "/assets/img/social/20270102-croatia-airlines-croatian-aviation-group-draft-law-card.jpg"
 title: "克羅埃西亞航空擬與 7 家機場公司組國營集團 法案草案出爐"
 slug: 20270102-croatia-airlines-croatian-aviation-group-draft-law
 section: news
