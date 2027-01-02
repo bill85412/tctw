@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270103-qatar-airways-cancels-most-doha-flights-card.jpg"
+share_image: "/assets/img/social/20270103-qatar-airways-cancels-most-doha-flights-card.jpg"
 title: "卡達航空取消 2 日多數飛杜哈航班 僅倫敦、巴黎等 6 地照飛"
 slug: 20270103-qatar-airways-cancels-most-doha-flights
 section: news
