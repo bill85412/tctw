@@ -8,7 +8,7 @@ author: Bill Lin
 thumb: /assets/img/High_Flight_-_John_Gillespie_Magee,_Jr_poem_manuscript_(LOC_markings_removed).jpg
 excerpt: 這是航空界非常著名的一首詩 —《High Flight》（高空飛翔），由加拿大皇家空軍飛行員 John Gillespie Magee Jr. 於 1941 年創作，被許多飛行員視為「飛行員之詩」（The Pilot's Poem）。
 description: 1941年，19歲的加拿大皇家空軍飛行員 John Gillespie Magee Jr. 在三萬英尺高空構思了《High Flight》（高空飛翔）。這首十四行詩描繪了飛行的自由、喜悅與對蒼穹的敬畏，成為航空史上的經典之作。本文收錄中英文對照翻譯，並介紹創作背景與詩句意境。
-featured: false
+featured: true
 ---
 
 這是航空界非常著名的一首詩 —**《High Flight》（高空飛翔）**，由加拿大皇家空軍飛行員 John Gillespie Magee Jr. 於 1941 年創作，被許多飛行員視為「飛行員之詩」（The Pilot's Poem）。
