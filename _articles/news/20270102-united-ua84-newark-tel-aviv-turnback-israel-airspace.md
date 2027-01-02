@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-united-ua84-newark-tel-aviv-turnback-israel-airspace-card.jpg"
+share_image: "/assets/img/social/20270102-united-ua84-newark-tel-aviv-turnback-israel-airspace-card.jpg"
 title: "聯航飛特拉維夫航班遇以色列封空 787-10 大西洋上空折返"
 slug: 20270102-united-ua84-newark-tel-aviv-turnback-israel-airspace
 section: news
