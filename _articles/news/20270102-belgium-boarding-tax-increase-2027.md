@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-belgium-boarding-tax-increase-2027-card.jpg"
+share_image: "/assets/img/social/20270102-belgium-boarding-tax-increase-2027-card.jpg"
 title: "比利時登機稅元旦調漲 長程每人 10 歐元、中程 7 歐元"
 slug: 20270102-belgium-boarding-tax-increase-2027
 section: news
