@@ -1,4 +1,6 @@
 ---
+ig_image: "/assets/img/social/20270102-qatar-airways-cancels-flights-doha-check-in-paused-card.jpg"
+share_image: "/assets/img/social/20270102-qatar-airways-cancels-flights-doha-check-in-paused-card.jpg"
 title: "卡達航空取消伊拉克等 6 地航班 倫敦、巴黎、達拉斯也受影響"
 slug: 20270102-qatar-airways-cancels-flights-doha-check-in-paused
 section: news
