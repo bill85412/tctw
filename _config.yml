@@ -15,6 +15,11 @@ timezone: Asia/Taipei
 future: true
 logo: /assets/img/logo-dark.png
 
+# ── 內文換行：後台編輯器按一次換行，網站就照樣換行 ──
+kramdown:
+  input: GFM
+  hard_wrap: true
+
 # ── SEO：自動產生 meta/OG/JSON-LD 與 sitemap.xml ──
 plugins:
   - jekyll-seo-tag

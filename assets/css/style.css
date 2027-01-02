@@ -13,8 +13,8 @@
     --cyan:#48C9E6;       /* PFD 天空 / 技術資料 */
     --ground:#7B5A3A;     /* PFD 地面 */
     --green:#5FD69A;      /* 正常 / 準點 */
-    --font-zh:'Noto Sans TC',sans-serif;
-    --font-dsp:'Space Grotesk','Noto Sans TC',sans-serif;
+    --font-zh:'TC Apos','Noto Sans TC',sans-serif;
+    --font-dsp:'Space Grotesk','TC Apos','Noto Sans TC',sans-serif;
     --font-mono:'IBM Plex Mono',ui-monospace,monospace;
     --wrap:1180px;
   }
@@ -479,3 +479,14 @@
   .trip-intro{text-align:center}
 }
 @media(max-width:480px){.trip-box{padding:18px 6px}}
+
+/* ── 英文撇號：中文字型會把 ’ 畫成全形（I’ ve），改用系統英文字型 ── */
+@font-face{font-family:'TC Apos';font-weight:400;src:local('Helvetica Neue'),local('Arial'),local('Roboto'),local('Liberation Sans');unicode-range:U+2019}
+@font-face{font-family:'TC Apos';font-weight:700;src:local('Helvetica Neue Bold'),local('HelveticaNeue-Bold'),local('Arial Bold'),local('Arial-BoldMT'),local('Roboto Bold'),local('Roboto-Bold'),local('Liberation Sans Bold');unicode-range:U+2019}
+@font-face{font-family:'TC Quote';font-weight:400;src:local('Helvetica Neue'),local('Arial'),local('Roboto'),local('Liberation Sans');unicode-range:U+2018-2019,U+201C-201D}
+@font-face{font-family:'TC Quote';font-weight:700;src:local('Helvetica Neue Bold'),local('HelveticaNeue-Bold'),local('Arial Bold'),local('Arial-BoldMT'),local('Roboto Bold'),local('Roboto-Bold'),local('Liberation Sans Bold');unicode-range:U+2018-2019,U+201C-201D}
+
+/* ── 引言區塊 ── */
+.article-body>blockquote{margin:24px 0;padding:2px 0 2px 20px;border-left:3px solid var(--line-strong);font-family:'TC Quote',var(--font-zh)}
+.article-body>blockquote p{text-align:left}
+.article-body>blockquote p:last-child{margin-bottom:0}
